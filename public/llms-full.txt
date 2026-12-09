@@ -307,7 +307,7 @@ Zůstanou tvoje. Před zrušením si je vyexportuješ, a když si přeješ úče
 
 ## Průvodce pronájmem — plné znění
 
-Následuje 27 návodů v plném znění.
+Následuje 37 návodů v plném znění.
 
 ---
 
@@ -642,6 +642,314 @@ Evidenční list je dokument sjednaný k bytu. Předpis plateb je to, co z něj 
 Opřeno o: praxe podle zákona č. 67/2013 Sb. a § 2235 a násl. občanského zákoníku
 
 Stav k 1. 10. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Co pronajímatel nesmí účtovat nájemníkovi: fond oprav, správa, pojištění domu
+
+Adresa: https://www.housio.app/blog/co-nelze-uctovat-najemnikovi
+Téma: Nájemné a jeho změny
+Shrnutí: Fond oprav, odměna správce, pojištění domu ani daň z nemovitosti nejsou služby a do záloh nájemníka nepatří. Proč to tak je, jak rozdělit předpis od SVJ, jak ty náklady legálně dostat do nájemného a co hrozí, když to uděláš špatně.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Každý měsíc ti od SVJ přijde předpis na pár tisíc a nabízí se ho celý přeposlat nájemníkovi jako „služby“. Jenže část z těch peněz jsou náklady, které nese vlastník, a do záloh nájemníka nepatří. Neznamená to, že je musíš platit ze svého. Jen je potřeba je mít ve správné kolonce.
+
+Co si z toho odnést
+
+- Nájemník platí jen dvě věci: nájemné a zálohy na služby. Nic dalšího po něm chtít nesmíš.
+- Fond oprav, odměna správce, pojištění domu, daň z nemovitých věcí ani revize nejsou služby.
+- Tyhle náklady můžeš legálně zahrnout do výše nájemného. Nejlépe hned při uzavření smlouvy.
+- Nejvyšší soud v roce 2025 potvrdil, že fond oprav není služba, ale může být součástí sjednaného (pod)nájemného.
+- Když ho účtuješ jako službu, riskuješ spor o vrácení a chybné vyúčtování.
+
+## Co jsou služby a co náklady vlastníka
+
+Služby spojené s užíváním bytu vyjmenovává § 3 zákona č. 67/2013 Sb. Jsou to zejména:
+
+- dodávka tepla a centralizované poskytování teplé vody,
+- dodávka vody a odvádění odpadních vod,
+- provoz výtahu,
+- osvětlení a úklid společných prostor v domě,
+- odvoz odpadních vod a čištění jímek,
+- umožnění příjmu rozhlasového a televizního signálu,
+- provoz a čištění komínů,
+- odvoz komunálního odpadu.
+
+Výčet je demonstrativní, takže si můžete ujednat i další služby. Musí to ale být opravdu služba, kterou nájemník spotřebovává, ne náklad na vlastnictví domu. Zákon k tomu v § 2 písm. d) výslovně říká, že nákladem na služby nejsou revize zařízení a součástí domu, odpisy domu a další podobné položky.
+
+| Služba, může do záloh | Náklad vlastníka, do záloh nepatří |
+| --- | --- |
+| Teplo a teplá voda | Příspěvek do fondu oprav (na správu domu) |
+| Studená voda a stočné | Odměna správce, odměny výboru SVJ |
+| Výtah (provoz) | Pojištění domu |
+| Úklid a osvětlení společných prostor | Daň z nemovitých věcí |
+| Odvoz odpadu | Revize, odpisy, opravy domu |
+| Společná anténa, komín | Náklady na vyhotovení a doručení vyúčtování |
+
+Poslední položka vpravo je taky ze zákona: podle § 7 odst. 4 zákona č. 67/2013 Sb. se náklady na vyhotovení a doručení vyúčtování nesmějí zahrnout do nákladů na služby. Pokud za vyúčtování platíš firmě, je to tvůj náklad.
+
+## Proč to nejde „přidat do záloh“
+
+Rozhodující je § 2251 občanského zákoníku. Nájemník platí nájemné a společně s ním zálohy nebo náklady na služby, které zajišťuješ. A odstavec 2 dodává, že pronajímatel nesmí požadovat po nájemci jiná plnění, ať ve formě vkladu, nebo jinak.
+
+Nájemník ti tedy může platit jen dvě kategorie peněz:
+
+- Nájemné, jehož výši si sjednáte. Jsou to tvoje peníze, nic z nich nevyúčtováváš a daníš je.
+- Zálohy na služby, které jednou ročně vyúčtuješ podle skutečných nákladů. Přeplatek vracíš, nedoplatek vybíráš.
+
+Fond oprav, správa domu a pojištění nejsou spotřeba nájemníka, ale péče o majetek, který vlastníš ty. Patří k tomu i tvá povinnost podle § 2257 OZ udržovat byt a dům ve stavu způsobilém k užívání. Nájemník platí jen běžnou údržbu a drobné opravy.
+
+Daň z nemovitých věcí platí ze zákona vlastník. Přeúčtovat ji nájemníkovi jako zvláštní platbu nejde ze stejného důvodu jako fond oprav.
+
+## Jak rozdělit předpis od SVJ
+
+Předpis záloh od společenství nebo správce obvykle obsahuje obojí naráz. Část jsou příspěvky na správu domu podle § 1180 OZ, část zálohy na služby. Nařízení vlády č. 366/2013 Sb. přitom mezi smlouvy, které se uzavírají v rámci správy domu, výslovně řadí i pojištění domu.
+
+Spočítáno na příkladu
+
+Měsíční předpis od SVJ: 4 200 Kč.
+
+Náklady vlastníka: fond oprav 1 800 + odměna správce a výboru 250 + pojištění domu 150 = 2 200 Kč. Ty zůstávají na tobě, ročně 26 400 Kč.
+
+Služby: teplo 1 200 + voda 500 + výtah 100 + úklid 120 + osvětlení a anténa 80 = 2 000 Kč. To jsou zálohy, které chceš po nájemníkovi a jednou ročně mu je vyúčtuješ.
+
+Když nájemník platí 15 000 Kč nájemné a 2 000 Kč zálohy, vychází to čistě. Fond oprav a správa jsou v nájemném schované tak, jak si je spočítáš. Nájemník má ve smlouvě jasně řečeno, co platí.
+
+Když SVJ změní zálohy na služby, můžeš změnit zálohy nájemníkovi. Podle§ 4 odst. 4 zákona č. 67/2013 Sb. to jde v míře odpovídající změně ceny služby nebo z jiných oprávněných důvodů, a to nejdřív od měsíce po doručení písemného, řádně odůvodněného oznámení. Na zvýšení fondu oprav se tohle pravidlo nevztahuje, protože to služba není. Jak sestavit vyúčtování, popisuje článek o vyúčtování služeb.
+
+## Co k fondu oprav řekl Nejvyšší soud
+
+Nejvyšší soud se tématem zabýval v rozsudku ze dne 6. 11. 2025, sp. zn. 26 Cdo 331/2025. Šlo o podnájem družstevního bytu. Podnájemníci platili vedle podnájemného i zálohy, ve kterých byl schovaný fond oprav a platby družstvu na provoz domu. Později je žalovali zpátky a soudy prvního i druhého stupně jim vyhověly s tím, že nejde o služby.
+
+Nejvyšší soud jejich rozsudky zrušil a věc vrátil k novému projednání. Z odůvodnění:
+
+- Úhrady do fondu oprav a na provoz domu nejsou služby ve smyslu zákona č. 67/2013 Sb., přestože je výčet služeb demonstrativní.
+- Pokud si to strany sjednají, mohou být součástí podnájemného, nikoli úhrady za služby.
+- Nesprávné označení ve smlouvě samo o sobě neznamená, že je ujednání neplatné. Rozhoduje skutečná vůle stran, tedy jestli podnájemníci věděli, že fond oprav platí.
+
+Na tohle pozor
+
+Rozsudek se týká podnájmu družstevního bytu, kde mají strany větší smluvní volnost. U běžného nájmu bytu od vlastníka platí navíc zákaz jiných plateb podle § 2251 OZ. Z rozsudku si proto neber, že „když se to špatně nazve, nic se neděje“. Ber si z něj, že fond oprav do služeb nepatří a že bezpečná cesta je mít ho výslovně v nájemném.
+
+## Jak to legálně promítnout do nájemného
+
+### Při nové smlouvě
+
+U nové smlouvy je výše nájemného věcí dohody. Spočítej si roční náklady vlastníka, tedy fond oprav, správu, pojištění, daň z nemovitých věcí a rezervu na opravy, a promítni je do částky, kterou chceš. Jak dojít k rozumnému číslu, rozebírá článek o výši nájemného a návratnost ověříš v kalkulačce výnosu z pronájmu.
+
+Co napsat
+
+„Nájemné činí 15 000 Kč měsíčně. Nájemné zahrnuje i náklady pronajímatele na správu domu, zejména příspěvek do fondu oprav, odměnu správce a pojištění domu. Vedle nájemného platí nájemce měsíční zálohy na služby ve výši 2 000 Kč, které pronajímatel vyúčtuje podle zákona č. 67/2013 Sb.“
+
+Rozepsat složky nájemného ve smlouvě nemusíš. Když to uděláš, má nájemník jasno, za co platí, a předejdeš pozdějším dohadům. Fond oprav ale nikdy nedávej do tabulky záloh na služby.
+
+### Během nájmu
+
+Když SVJ zvedne fond oprav během běžící smlouvy, nemůžeš si rozdíl jednoduše připsat do záloh. Zbývají cesty ke zvýšení nájemného:
+
+- Doložka ve smlouvě. Podle § 2248 OZ si můžete sjednat každoroční zvyšování nájemného, typicky o inflaci. Proto se vyplatí ji mít.
+- Návrh podle § 2249 OZ. Pokud zvyšování nemáte ujednané ani vyloučené, můžeš písemně navrhnout zvýšení až do výše srovnatelného nájemného v místě, nejvýš však o 20 % za tři roky a nejdřív 12 měsíců po posledním zvýšení.
+- Po stavebních úpravách podle § 2250 OZ. Když úpravy trvale zlepšují byt nebo dům nebo šetří energii, můžete se dohodnout na zvýšení nejvýš o 10 % účelně vynaložených nákladů ročně.
+- Dohoda. Vysvětli nájemníkovi, co se změnilo, a sepište dodatek.
+
+Podrobný postup včetně lhůt najdeš v článku o zvýšení nájmu.
+
+## Co hrozí, když to účtuješ jako službu
+
+- Nárok na vrácení. Co nájemník zaplatil bez právního důvodu, může požadovat zpět jako bezdůvodné obohacení podle § 2991 OZ. Promlčecí lhůta je tři roky od chvíle, kdy se o tom dozvěděl nebo dozvědět měl, nejdéle však deset let od obohacení. Při úmyslném obohacení až patnáct let (§ 629 a § 638 OZ).
+- Chybné vyúčtování. Vyúčtování služeb musí obsahovat skutečné náklady po jednotlivých službách. Fond oprav v něm nemá co dělat a nájemník proti vyúčtování může vznést námitky podle § 8 zákona č. 67/2013 Sb.
+- Zmatek v daních. Peníze na fond oprav jsou tvůj příjem z nájmu a fond oprav, který SVJ zaplatíš, je tvůj výdaj. Když je máš mezi zálohami, snadno se to v přiznání poplete. Jak se fond oprav uplatňuje, vysvětluje článek o skutečných výdajích u pronájmu.
+
+Pokud jsi fond oprav dosud účtoval v zálohách, oprav to od příštího zúčtovacího období. Dohodni se s nájemníkem na dodatku, kde se celková částka nezmění, jen se fond oprav přesune ze záloh do nájemného. Nájemník nic nepřiplatí a ty máš smlouvu v pořádku.
+
+V Housiu
+
+V Housiu má každá měsíční platba předpis s nájemným a zálohami zvlášť. Roční vyúčtování služeb pak počítá jen se zálohami a vyjde jako doklad pro nájemníka, včetně doporučené nové zálohy na další rok.
+
+## Časté dotazy
+
+**Může pronajímatel chtít po nájemníkovi fond oprav?**
+
+Jako zálohu na služby ne. Fond oprav je příspěvek vlastníka na správu domu, ne služba spojená s užíváním bytu. Pronajímatel ale může tenhle svůj náklad zohlednit ve výši nájemného, které si s nájemníkem sjedná.
+
+**Patří pojištění domu do vyúčtování služeb?**
+
+Ne. Pojištění domu je součástí správy domu, kterou platí vlastník. Zákon o službách ho mezi služby neřadí a do vyúčtování nájemníkovi nepatří. Pronajímatel ho může jen promítnout do nájemného.
+
+**Můžu nájemníkovi zvýšit nájem, když SVJ zvedne fond oprav?**
+
+Jednostranně jen podle pravidel zvyšování nájemného. Buď podle inflační nebo jiné doložky ve smlouvě, nebo návrhem podle § 2249 občanského zákoníku, nejvýš o 20 % za tři roky a do výše srovnatelného nájemného. Jinak jde jen o dohodu.
+
+**Může nájemník chtít zpátky fond oprav, který platil v zálohách?**
+
+Může to zkusit jako vydání bezdůvodného obohacení. Obecná promlčecí lhůta je tři roky od chvíle, kdy se o tom dozvěděl, nejdéle deset let. Soud ale zkoumá, co strany ve skutečnosti ujednaly, nejen jak platbu nazvaly.
+
+**Kdo platí revize v domě, nájemník, nebo pronajímatel?**
+
+Zákon o službách výslovně říká, že revize zařízení a součástí domu nejsou nákladem na služby. Do záloh na služby je tedy nedáš. Revize jsou náklad vlastníka a do nájmu se mohou promítnout jen přes výši nájemného.
+
+Opřeno o: § 2247, § 2249, § 2251 a § 2257 občanského zákoníku (zákon č. 89/2012 Sb.) · § 2 a § 3 zákona č. 67/2013 Sb., o službách spojených s užíváním bytů · § 10 nařízení vlády č. 366/2013 Sb., o správě domu a pozemku · rozsudek Nejvyššího soudu ze dne 6. 11. 2025, sp. zn. 26 Cdo 331/2025 · § 629, § 638 a § 2991 občanského zákoníku
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Garance nájemného od státu: vyplatí se pronajmout přes kontaktní místo pro bydlení?
+
+Adresa: https://www.housio.app/blog/garance-najemneho
+Téma: Nájemné a jeho změny
+Shrnutí: Od roku 2026 platí zákon o podpoře bydlení a s ním bydlení s garancí: pověřený poskytovatel ti ručí za nájemné, služby i škody, když pronajmeš domácnosti v bytové nouzi. Jak to funguje doopravdy, kolik ručení kryje, jaké má háčky a jak začít.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+„Stát ti zaručí nájemné.“ Tak se o zákonu o podpoře bydlení psalo od chvíle, kdy vznikl jeho první návrh. Pravda je o něco složitější. Garance existuje, ale nedává ji úřad a nedostaneš ji za každého nájemníka. Tady je, jak bydlení s garancí funguje od roku 2026, co z něj máš a kdy se vyplatí.
+
+Co si z toho odnést
+
+- Zákon o podpoře bydlení č. 175/2025 Sb. platí od 1. 1. 2026, velká novela č. 129/2026 Sb. od 1. 9. 2026.
+- Ručení nedává kontaktní místo, ale pověřený poskytovatel: obec, sociální služba nebo realitní či správcovská firma.
+- Ručení kryje nájemné, služby, škody i náhradu za nevyklizený byt, celkem nejméně dvojnásobek nejvyššího přípustného nájemného.
+- Platíš za to nižším nájemným (strop), delší vazbou a povinností hlásit dluhy do 15 dnů.
+
+## Co je bydlení s garancí
+
+Zákon o podpoře bydlení zavádí několik „bytových podpůrných opatření“ pro domácnosti v bytové nouzi. Dvě z nich, které ministerstvo pro místní rozvoj souhrnně nazývá bydlení s garancí, počítají se soukromými byty:
+
+| | Bydlení s ručením | Podnájemní bydlení |
+| --- | --- | --- |
+| Komu pronajímáš | přímo domácnosti v evidenci | poskytovateli, ten byt dá do podnájmu domácnosti |
+| Tvoje smlouvy | smlouva o spolupráci s poskytovatelem + nájemní smlouva s domácností | nájemní smlouva s poskytovatelem |
+| Kdo ti platí nájem | nájemník přímo, nebo přes poskytovatele (podle dohody) | poskytovatel |
+| Minimální délka | spolupráce 2 roky, nájem na dobu určitou aspoň 1 rok | nájem poskytovateli na dobu určitou aspoň 2 roky |
+| Jistota pro tebe | ručení poskytovatele | nájemcem je poskytovatel, ne domácnost |
+
+Nájemníkem není kdokoli. Jde o domácnost, která má v evidenci zapsanou potřebu bytového podpůrného opatření. Od září 2026 o zápisu rozhoduje Úřad práce ČR a předchází mu poradenství na kontaktním místě pro bydlení. K domácnosti navíc často patří asistence v bydlení: sociální pracovník, který s ní dlouhodobě řeší, aby bydlení udržela.
+
+## Kdo ti ručí: ne kontaktní místo, ale poskytovatel
+
+Tady se plete nejvíc věcí. Kontaktní místo pro bydlení je obecní úřad obce s rozšířenou působností (od 1. 9. 2026 všech, v Praze 22 úřadů městských částí). Radí komukoli, kdo má s bydlením problém, a koordinuje podpůrná opatření. Byty ale samo neprovozuje a nájemné ti negarantuje.
+
+Ručí ti poskytovatel, tedy osoba s pověřením od krajského úřadu. Podle zákona to může být registrovaný poskytovatel sociálních služeb, realitní nebo správcovská firma s aspoň tříletou praxí v oboru, obec, městská část nebo kraj. Pověření s větším rozsahem (od 11 bytů) mají obce a kraje a zkušení poskytovatelé.
+
+Poskytovatel na to dostává od kraje příspěvky ze státních peněz a z nich kryje i výpadky a škody. „Garance od státu“ je tedy garance od poskytovatele, kterou stát financuje. Pro tebe z toho plyne praktická věc: ručení je jen tak pevné jako poskytovatel, se kterým podepisuješ.
+
+Na tohle pozor
+
+Sám se jako soukromý pronajímatel do systému přihlásit nemůžeš. Byt do evidence bytů zapisuje poskytovatel, s tvým písemným souhlasem. Bez poskytovatele v tvém okrese žádná garance není.
+
+## Co ručení kryje a kolik
+
+Smlouva o spolupráci zavazuje poskytovatele uhradit ti dluhy podporované osoby (§ 42 zákona o podpoře bydlení):
+
+- nájemné,
+- náklady na služby (zálohy, nedoplatek z vyúčtování),
+- náhradu podle § 2295 občanského zákoníku, tedy částku ve výši nájemného za dobu, kdy nájemník po skončení nájmu byt neodevzdal,
+- škodu na bytě nebo jeho vybavení.
+
+### Výše ručení
+
+Zákon určuje jen minimum: v souhrnu nejméně dvojnásobek nejvyššího přípustného nájemného platného ke dni uzavření smlouvy o spolupráci. Víc si s poskytovatelem sjednat můžeš, záleží na jeho podmínkách. Ručení se navíc vztahuje jen na tu část dluhu, kterou nepokryje kauce nebo pojištění. Poskytovatel ručí i za dluhy vzniklé za trvání smlouvy, když už skončila.
+
+Spočítáno na příkladu
+
+Byt 50 m² v okrese, kde nejvyšší přípustné nájemné vychází na 260 Kč/m² (číslo je jen ilustrační, skutečné zveřejňuje MMR). Strop nájemného je 13 000 Kč. Zákonné minimum ručení je 26 000 Kč. Nájemník přestane platit, dluh za tři měsíce je 39 000 Kč a máš kauci 26 000 Kč. Nejprve se započte kauce, zbylých 13 000 Kč uhradí poskytovatel.
+
+### Pozor na 15 dnů
+
+Když nájemník platí přímo tobě, smlouva o spolupráci tě musí zavazovat oznámit poskytovateli každé prodlení s platbou a každou stížnost nejpozději do 15 dnů (§ 43). Když to nestihneš, ručení se sníží o částku, se kterou byl nájemník v prodlení. Do 15 dnů musíš hlásit i změnu výše nájemného. Kdo platby kontroluje jednou za čtvrt roku, o část garance přijde.
+
+## Podmínky: strop nájemného a délka smluv
+
+### Nejvyšší přípustné nájemné
+
+Nájemné nesmí při podpisu smlouvy přesáhnout nejvyšší přípustné nájemné(§ 9). Spočítá se jako podlahová plocha bytu krát údaj o výši nájemného, který ministerstvo pro místní rozvoj určuje aspoň jednou ročně z nabídkových cen nájmů nebo z cenové mapy nájemného ministerstva financí. Údaje jsou pro jednotlivé obvody obcí s rozšířenou působností a velikostní kategorie bytů, Praha má jeden údaj. Zveřejňuje je MMR na svém webu.
+
+Strop se má blížit místně obvyklému nájemnému. U bytu, který je na trhu nadprůměrný, ale dostaneš méně, než bys dostal volně. Porovnej si to s tím, co ukazuje článek o výši nájemného.
+
+### Zvyšování nájemného
+
+- v prvním roce nájmu nájemné zvýšit nesmíš,
+- po celou dobu smlouvy o spolupráci nesmí nájemné stoupnout nad nejvyšší přípustné nájemné,
+- jinak platí běžná pravidla zvyšování nájmu podle občanského zákoníku.
+
+### Byt a délka smluv
+
+- byt musí splňovat základní funkční standardy a projít kontrolou na místě,
+- nesmíš dlužit na fondu oprav a službách vůči SVJ nebo správci domu,
+- umístění bytu nesmí prohlubovat sociální vyloučení v lokalitě,
+- smlouva o spolupráci nejméně na 2 roky nebo na dobu neurčitou, nájem na dobu určitou nejméně na 1 rok,
+- u podnájemního bydlení nájem poskytovateli na dobu určitou nejméně na 2 roky.
+
+## Postup krok za krokem
+
+- Zjisti, kdo ve tvém okrese bydlení s garancí poskytuje. Zeptej se na kontaktním místě pro bydlení na úřadě obce s rozšířenou působností nebo na krajském úřadě, který pověření uděluje.
+- Domluv si podmínky. Bydlení s ručením, nebo podnájemní bydlení? Jaká výše ručení, kdo zajišťuje opravy, platí nájemník přímo tobě, nebo přes poskytovatele? To všechno má smlouva o spolupráci upravit.
+- Zápis bytu do evidence. Podává ho poskytovatel s tvým písemným souhlasem, fotkami a údaji o bytě. Doložíš bezdlužnost vůči SVJ. Následuje kontrola podkladů a bytu na místě. Byt v tu chvíli nemusí být prázdný.
+- Výběr domácnosti. Poskytovatel ti bezplatně zprostředkuje nájemníka z evidence, ve spolupráci s kontaktním místem a asistencí.
+- Podpis smluv. Smlouva o spolupráci s poskytovatelem a nájemní smlouva s domácností, nebo u podnájemního bydlení nájemní smlouva s poskytovatelem. Projdi si i běžné náležitosti nájemní smlouvy.
+- Nájem běží. Hlídáš platby a do 15 dnů hlásíš prodlení i stížnosti. Poskytovatel tě do 15 dnů informuje o problémech, o kterých se dozví jinak, a o vyřízení stížností do 5 pracovních dnů.
+
+Na tohle pozor
+
+Systém je nový. Poskytovatelé žádají o pověření od ledna 2026 a ministerstvo samo počítalo s tím, že první domácnosti se do bytů nastěhují nejdřív v září 2026. V řadě okresů proto poskytovatel teprve začíná, nebo ještě není. Konkrétní podmínky, které se od zákona liší podle poskytovatele, si nech potvrdit písemně.
+
+## Plusy a minusy pro malého pronajímatele
+
+| Co získáš | Co za to dáš |
+| --- | --- |
+| ručení za nájemné, služby, škody a nevyklizený byt | nájemné nejvýš do stropu, první rok bez zvýšení |
+| nájemníka ti bezplatně najde poskytovatel | nájemníka si nevybíráš úplně volně, jde o domácnost v bytové nouzi |
+| asistence, která s domácností řeší problémy dřív, než přeroste v dluh | vazba aspoň na 1 až 2 roky |
+| u podnájemního bydlení jednáš jen s poskytovatelem | povinnost hlásit prodlení a stížnosti do 15 dnů, jinak se ručení snižuje |
+| stabilní nájem bez hledání nových nájemníků | ručení má strop, u velké škody nemusí stačit |
+
+### Kdy to dává smysl
+
+- byt je spíš průměrný a tržní nájemné se od stropu moc neliší,
+- stojí prázdný nebo se v něm často střídají nájemníci,
+- chceš stabilní nájem na roky a nevadí ti spolupráce se sociálním pracovníkem,
+- v okrese působí poskytovatel, kterému věříš.
+
+### Kdy spíš ne
+
+- nadstandardní byt, u kterého strop výrazně srazí nájemné,
+- byt, který budeš do dvou let potřebovat pro sebe nebo na prodej,
+- nemáš kapacitu platby hlídat a dluhy hlásit včas.
+
+Ať se rozhodneš jakkoli, základ zůstává stejný: prověřit nájemníka, mít rozumnou kauci a vědět, co dělat, když nájemník neplatí. Garance riziko snižuje, ale nepřebírá za tebe správu bytu.
+
+V Housiu
+
+Lhůta 15 dnů na nahlášení dluhu je přesně místo, kde se garance ztrácí. Housio ti u každého nájmu vede předpis plateb a historii dluhu měsíc po měsíci a v placených tarifech tě e-mailem upozorní, když nájem nepřijde. Na nahlášení poskytovateli pak máš čísla po ruce.
+
+## Časté dotazy
+
+**Ručí mi za nájemné přímo stát?**
+
+Ne přímo. Ručí ti pověřený poskytovatel, se kterým uzavřeš smlouvu o spolupráci. Může to být obec, poskytovatel sociálních služeb nebo realitní či správcovská firma s pověřením od kraje. Stát poskytovatele financuje příspěvky přes kraj.
+
+**Kolik ručení pokryje?**
+
+Zákon stanoví minimum: celkem nejméně dvojnásobek nejvyššího přípustného nájemného platného při podpisu smlouvy o spolupráci. Víc si můžete s poskytovatelem ujednat. Ručení kryje jen tu část dluhu, kterou nepokryje kauce nebo pojištění.
+
+**Můžu si za byt říct tržní nájemné?**
+
+Jen do nejvyššího přípustného nájemného. To počítá ministerstvo pro místní rozvoj z nabídkových cen nebo cenové mapy nájemného alespoň jednou ročně a zveřejňuje ho na svém webu. V prvním roce nájmu nájemné zvýšit nesmíš a po dobu smlouvy o spolupráci nesmí stoupnout nad strop.
+
+**Na jak dlouho se zavazuju?**
+
+U bydlení s ručením se smlouva o spolupráci uzavírá nejméně na dva roky nebo na dobu neurčitou a nájemní smlouva na dobu určitou nejméně na rok. U podnájemního bydlení pronajímáš byt poskytovateli na dobu určitou nejméně na dva roky.
+
+**Co když nájemník nezaplatí a já to poskytovateli neohlásím?**
+
+Smlouva o spolupráci tě musí zavazovat hlásit prodlení s platbou a stížnosti nejpozději do 15 dnů. Když to nestihneš, ručení se sníží o částku, se kterou byl nájemník v prodlení. Hlídat platby je proto podmínka, ne doporučení.
+
+**Kde zjistím, kdo v mém okrese bydlení s garancí poskytuje?**
+
+Na kontaktním místě pro bydlení, které je od září 2026 na obecním úřadě každé obce s rozšířenou působností, v Praze na úřadech městských částí. Pověření poskytovatelům uděluje krajský úřad, takže informaci má i kraj.
+
+Opřeno o: zákon č. 175/2025 Sb., o podpoře bydlení, zejména § 9 a § 41 až § 53 · zákon č. 129/2026 Sb., novela zákona o podpoře bydlení (účinná od 1. 9. 2026) · MMR: Krokovník Bydlení s garancí; stránka Zákon o podpoře bydlení na mmr.gov.cz · § 2295 občanského zákoníku
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 
 ---
 
@@ -1652,6 +1960,159 @@ Stav k 7. 10. 2026. Text je praktický průvodce, ne právní ani daňové porad
 
 ---
 
+# Trvalý pobyt nájemníka: smí ho mít, jak zjistit, kdo je hlášen, a jak ho zrušit
+
+Adresa: https://www.housio.app/blog/trvaly-pobyt-najemnika
+Téma: Kdo v bytě bydlí
+Shrnutí: Nájemník se může k trvalému pobytu přihlásit i bez tvého souhlasu, stačí mu nájemní smlouva. Co to pro tebe znamená, jak zjistit, kdo je na adrese hlášen, a jak trvalý pobyt bývalého nájemníka zrušit, když se odstěhoval a nepřehlásil.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Nájemník se před rokem odstěhoval, ale na adresu bytu mu dál chodí obálky z banky a jednou zazvonil exekutor. Trvalý pobyt je jedna z nejvíc nepochopených věcí v nájmu: pronajímatelé se ho bojí víc, než je třeba, a přitom ho po skončení nájmu zapomínají řešit. Co trvalý pobyt doopravdy znamená, kdo ho smí mít a jak se ho zbavit.
+
+Co si z toho odnést
+
+- Trvalý pobyt je evidenční údaj. Nájemníkovi nedává žádné právo v bytě zůstat.
+- K přihlášení mu stačí nájemní smlouva, tvůj souhlas nepotřebuje.
+- Kdo je na adrese hlášen, ti na písemnou žádost sdělí ohlašovna. Evidence je ale vedená k domu, ne k bytu.
+- Po skončení nájmu můžeš navrhnout zrušení trvalého pobytu. Poplatek je 100 Kč za osobu.
+
+## Co trvalý pobyt znamená a co ne
+
+Trvalý pobyt je adresa, kterou o sobě občan vede v evidenci obyvatel. Úřady na ni doručují, podle ní se určuje třeba místně příslušný úřad nebo volební okrsek. Každý může mít jen jedno místo trvalého pobytu, a to v budově s číslem popisným nebo evidenčním, která je určená k bydlení, ubytování nebo rekreaci.
+
+Pro pronajímatele je nejdůležitější jedna věta zákona. § 10 odst. 2 zákona o evidenci obyvatel říká, že z přihlášení k trvalému pobytu nevyplývají žádná práva k objektu ani k jeho vlastníkovi.
+
+| Trvalý pobyt nájemníka… | Ano, nebo ne |
+| --- | --- |
+| dává mu právo v bytě bydlet po skončení nájmu | ne, to určuje jen nájemní smlouva |
+| brání ti byt prodat nebo znovu pronajmout | ne |
+| znamená, že ručíš za jeho dluhy | ne |
+| přitahuje na adresu jeho poštu, úřední obálky a případně exekutora | ano |
+| zmizí sám, když se nájemník odstěhuje | ne, dokud se nepřihlásí jinam nebo ho nezrušíš |
+
+Strach, že nájemník s trvalým pobytem „nepůjde vystěhovat“, je tedy zbytečný. Když nájem skončí a nájemník neodchází, řešíš to stejně jako u kohokoli jiného, třeba přes rozkaz k vyklizení. Trvalý pobyt na tom nic nemění.
+
+## Přihlášení: nájemní smlouva stačí
+
+Kdo se na ohlašovně přihlašuje k trvalému pobytu, musí doložit, že je k bytu oprávněný. Možnosti jsou podle § 10 odst. 6 tři:
+
+- je vlastník, což si úřad může ověřit v katastru,
+- má doklad o oprávnění byt užívat, u nájemníka je to platná nájemní smlouva,
+- má souhlas oprávněné osoby, buď s úředně ověřeným podpisem, nebo potvrzený přímo na přihlašovacím tiskopisu před úředníkem.
+
+Nájemník na smlouvě se tedy přihlásí sám a nemusí se tě ptát. Tvůj souhlas není potřeba. Jinak je to u lidí, kteří ve smlouvě nejsou, třeba u partnerky nebo dospělého dítěte nájemníka. Ti potřebují souhlas „oprávněné osoby“, a tou je pro tento účel i sám nájemník, protože byt oprávněně užívá.
+
+Na tohle pozor
+
+Kvůli tomu se může stát, že na adrese tvého bytu je hlášen člověk, o kterém nevíš. Zákon sice ukládá ohlašovně, aby vlastníkovi objektu do 15 dnů oznámila změnu v počtu osob přihlášených se souhlasem oprávněné osoby. Evidence ale vede pobyt k domu, ne k bytu, a kdo v bytovém domě vlastní jen jednotku, se o přihlášení v praxi často nedozví.
+
+Kdo všechno smí v bytě s nájemníkem bydlet a kdy ti to musí oznámit, rozebírá článek Kdo všechno smí v bytě bydlet. Oznamovací povinnost podle občanského zákoníku platí bez ohledu na to, jestli se ten člověk přihlásil k trvalému pobytu.
+
+## Jak zjistit, kdo je na adrese hlášen
+
+Vlastník objektu může na ohlašovně písemně požádat o sdělení, kdo je na adrese objektu hlášen k trvalému pobytu (§ 10 odst. 8). Ohlašovnou je obecní úřad podle adresy domu, ve větších městech úřad městské části nebo obvodu.
+
+- Forma: volná písemná žádost se jménem, datem narození a adresou žadatele a označením ohlašovny.
+- Podání: osobně, poštou, datovou schránkou nebo e-mailem s uznávaným elektronickým podpisem.
+- Doložení vlastnictví: není potřeba, pokud si ho úřad ověří zdarma v katastru.
+- Co dostaneš: jméno, příjmení a datum narození každého hlášeného občana ČR.
+- Poplatek: 30 Kč za první stránku výpisu, 10 Kč za každou další započatou.
+- Doručení: výpis zasílaný poštou chodí do vlastních rukou.
+
+### Háček: evidence zná dům, ne byt
+
+Trvalý pobyt se dnes eviduje k adrese domu, ne ke konkrétní bytové jednotce. U rodinného domu je to jednoduché. U bytu v činžáku ale výpis ukáže všechny hlášené v celém domě a podle ombudsmana, který na problém upozorňoval v lednu 2026, o výpis za bytový dům v praxi smí žádat jen zástupce SVJ. Vlastník jednotky se ke svým údajům sám často nedostane.
+
+Ministerstvo financí a ministerstvo pro místní rozvoj připravují zavedení samostatné evidenční jednotky „byt“ v registru adres, díky které by šel pobyt evidovat ke konkrétnímu bytu. Ke konci roku 2026 ale v provozu není a termín známý není. Do té doby je nejlepší cesta domluva s výborem SVJ, případně dotaz přímo na ohlašovně, jak u vašeho domu postupují.
+
+Na tohle pozor
+
+Výpis obsahuje jen občany ČR. Jestli jsou na adrese hlášeni cizinci, ohlašovna neví. S tím se obracíš na odbor azylové a migrační politiky ministerstva vnitra.
+
+## Zrušení trvalého pobytu po skončení nájmu
+
+Trvalý pobyt se „neodhlašuje“. Zanikne tím, že se člověk přihlásí na jinou adresu. Když to bývalý nájemník neudělá, zůstane hlášený u tebe klidně roky. Pak můžeš podat návrh na zrušení údaje o místu trvalého pobytu podle § 12 zákona o evidenci obyvatel.
+
+### Musí platit obě podmínky zároveň
+
+- Užívací právo zaniklo, tedy nájem skončil (uplynutím doby, výpovědí, dohodou).
+- Dotyčný byt skutečně neužívá, nebydlí tam, nemá tam věci.
+
+Návrh může podat vlastník bytu nebo domu. Obě podmínky musíš doložit ty, ohlašovna je sama nezjišťuje. Rozhoduje ve správním řízení a bývalý nájemník je jeho účastníkem.
+
+### Co přiložit
+
+- doklad o skončení nájmu: smlouvu na dobu určitou, která uplynula, doručenou výpověď, nebo dohodu o skončení nájmu,
+- doklad, že byt neužívá: podepsaný předávací protokol s vrácenými klíči, novou nájemní smlouvu s někým jiným, případně čestná prohlášení sousedů nebo nového nájemníka,
+- doklad o vlastnictví, pokud si ho úřad nemůže zdarma ověřit v katastru,
+- správní poplatek 100 Kč za každou osobu uvedenou v návrhu.
+
+Když ohlašovna návrhu vyhoví, přesune člověku trvalý pobyt na adresu sídla ohlašovny s označením „adresa úřadu“. Úřední písemnosti si pak vyzvedává tam. Návrh jde podat kdykoli, lhůta na to není.
+
+Spočítáno na příkladu
+
+Nájem bytu skončil 31. května, nájemník s partnerkou předali klíče a podepsali předávací protokol. V září zjistíš, že oba jsou na adrese pořád hlášení. Podáš jeden návrh na obě osoby, přiložíš smlouvu na dobu určitou do 31. 5., předávací protokol a novou nájemní smlouvu od června. Poplatek zaplatíš 200 Kč.
+
+## Pošta a exekutor na adrese bývalého nájemníka
+
+Dokud trvalý pobyt nezrušíš, adresa tvého bytu je pro úřady, banky a věřitele adresou toho člověka. Prakticky to znamená:
+
+- Obálky do schránky. Cizí poštu neotvírej a nevyhazuj. Vrať ji s poznámkou „adresát se odstěhoval“ nebo „adresát neznámý“.
+- Exekutor. Movité věci může sepsat tam, kde se dlužník zdržuje, a trvalý pobyt je pro něj první stopa. Byt ti nevezme, nábytek a spotřebiče, které patří tobě, ale sepsat může.
+- Obrana: když exekutor sepíše tvoje věci, podáš u něj návrh na vyškrtnutí věci ze soupisu do 30 dnů ode dne, kdy ses o soupisu dozvěděl (§ 68 exekučního řádu). Vlastnictví doložíš fakturami, kupní smlouvou nebo soupisem vybavení v předávacím protokolu. Když exekutor nevyhoví, zbývá vylučovací žaloba u soudu.
+
+Nejlepší obrana je přitom rychlá: zrušit trvalý pobyt hned po skončení nájmu a schovávat si doklady o tom, co v bytě patří tobě.
+
+## Co si ujednat ve smlouvě
+
+Zakázat nájemníkovi přihlášení k trvalému pobytu nemá smysl. Ohlašovna k němu potřebuje jen nájemní smlouvu a zákaz ve smlouvě ji nezajímá. Smysl má upravit, co se stane na konci nájmu, a mít podklady pro případný návrh na zrušení.
+
+Co napsat
+
+„Nájemce je povinen písemně oznámit pronajímateli každou osobu, která se na adrese bytu přihlásí k trvalému pobytu. Nejpozději do 30 dnů od skončení nájmu je nájemce povinen zajistit změnu místa trvalého pobytu svého i všech osob, které se na adrese bytu přihlásily s jeho souhlasem. Pokud tak neučiní, uhradí pronajímateli správní poplatky spojené s návrhem na zrušení údaje o místu trvalého pobytu.“
+
+- Soupis vybavení. V předávacím protokolu na začátku nájmu sepiš vybavení, které patří tobě. Hodí se to i proti exekutorovi.
+- Kontakt po skončení nájmu. Nech si od odcházejícího nájemníka novou adresu nebo aspoň e-mail. Usnadní to vyúčtování služeb i vrácení jistoty.
+- Dohoda o skončení nájmu. Když nájem končí dohodou, napiš do ní datum předání bytu a výslovně, že nájemník ke dni předání byt přestal užívat. Ohlašovna pak má obě podmínky na jednom papíře.
+
+Smluvní pokutu za nepřehlášení zvaž opatrně: smlouva s nájemníkem je spotřebitelská a nepřiměřená pokuta neobstojí. Náhrada skutečně zaplacených poplatků je bezpečnější.
+
+V Housiu
+
+V Housiu máš u každého nájemníka kontakty i trvalou adresu a bývalí nájemníci se po skončení nájmu nemažou. Když za rok řešíš zrušení trvalého pobytu nebo dopis od exekutora, najdeš u bytu historii nájemníků, smlouvy i dokumenty, které k návrhu potřebuješ.
+
+## Časté dotazy
+
+**Může se nájemník přihlásit k trvalému pobytu bez souhlasu pronajímatele?**
+
+Ano. Na ohlašovně stačí, když předloží doklad o oprávnění byt užívat, typicky nájemní smlouvu. Tvůj souhlas potřebuje jen ten, kdo takový doklad nemá, třeba partner nájemníka, který na smlouvě není.
+
+**Dává trvalý pobyt nájemníkovi právo v bytě bydlet?**
+
+Ne. Zákon o evidenci obyvatel výslovně říká, že z přihlášení k trvalému pobytu nevyplývají žádná práva k objektu ani k jeho vlastníkovi. Jestli smí v bytě bydlet, rozhoduje nájemní smlouva, ne údaj v evidenci obyvatel.
+
+**Jak zjistím, kdo má v mém bytě trvalý pobyt?**
+
+Písemnou žádostí na ohlašovně, tedy na obecním úřadě podle adresy domu. Ohlašovna vlastníkovi objektu sdělí jméno a datum narození občanů ČR hlášených na adrese. Poplatek je 30 Kč za první stránku výpisu a 10 Kč za každou další. Evidence ale vede pobyt k domu, ne ke konkrétnímu bytu.
+
+**Kolik stojí zrušení trvalého pobytu bývalého nájemníka?**
+
+Správní poplatek je 100 Kč za každou osobu uvedenou v návrhu. Návrh podáváš na ohlašovně a musíš doložit, že nájem skončil a že dotyčný byt skutečně neužívá.
+
+**Může exekutor zabavit moje věci v bytě, kde má dlužník trvalý pobyt?**
+
+Exekutor může sepsat movité věci v místě, kde se dlužník zdržuje. Když sepíše tvoje věci, máš 30 dnů od doby, kdy ses o soupisu dozvěděl, na návrh na vyškrtnutí věci ze soupisu. Vlastnictví dokládáš třeba kupní smlouvou nebo fakturou.
+
+**Můžu nájemníkovi ve smlouvě zakázat přihlásit se k trvalému pobytu?**
+
+Účinně ne. Ohlašovna k přihlášení potřebuje jen doklad o oprávnění byt užívat a tím je nájemní smlouva. Rozumnější je ujednat, že se nájemník po skončení nájmu bez odkladu přihlásí jinam.
+
+Opřeno o: § 10 a § 12 zákona č. 133/2000 Sb., o evidenci obyvatel · zákon č. 634/2004 Sb., o správních poplatcích (poplatek za zrušení údaje o místu trvalého pobytu) · Portál veřejné správy: Sdělení údajů na žádost vlastníka objektu; Zrušení údaje o místu trvalého pobytu na návrh · § 68 zákona č. 120/2001 Sb., exekuční řád
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
 # Výpověď z nájmu bytu: důvody, lhůty a co v ní nesmí chybět
 
 Adresa: https://www.housio.app/blog/vypoved-z-najmu
@@ -2056,7 +2517,7 @@ Co si z toho odnést
 | 30. 4. 2027 | doručit vyúčtování služeb za rok 2026 | kdo vybírá zálohy na služby |
 | 3. 5. 2027 | přiznání k dani z příjmů elektronicky | kdo podává přes datovou schránku nebo portál |
 | 31. 5. 2027 | splatnost daně z nemovitých věcí | všichni vlastníci |
-| 1. 7. 2027 | přiznání s daňovým poradcem | kdo včas uplatnil plnou moc |
+| 1. 7. 2027 | přiznání s daňovým poradcem | kdo podává přes daňového poradce nebo advokáta |
 
 Na tohle pozor
 
@@ -2254,6 +2715,510 @@ Stav k 1. 10. 2026. Text je praktický průvodce, ne právní ani daňové porad
 
 ---
 
+# Skutečné výdaje u pronájmu: co si odečíst a jaké doklady schovat
+
+Adresa: https://www.housio.app/blog/vydaje-z-pronajmu
+Téma: Daně a vyúčtování
+Shrnutí: Kdy skutečné výdaje porazí 30% paušál, co přesně si od nájemného smíš odečíst, jak je to s fondem oprav a technickým zhodnocením, jak dlouho držet doklady a co když bytů máš víc nebo je vlastníte ve dvou.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Paušál je pohodlný: odečteš 30 % a nic nedokládáš. Jenže kdo má hypotéku, odepisuje byt nebo letos měnil kotel, platí s paušálem zbytečně vyšší daň. Tenhle článek jde do hloubky jen u výdajů. Základy, tedy kdy podat přiznání a jak funguje § 9, najdeš v článku o daních z pronájmu.
+
+Co si z toho odnést
+
+- Skutečné výdaje se vyplatí, jakmile jsou vyšší než 30 % příjmů. S hypotékou a odpisy to bývá skoro vždy.
+- Příspěvek do fondu oprav je výdaj v roce, kdy ho zaplatíš. Výjimkou je část, která jde na technické zhodnocení.
+- Úpravy nad 80 000 Kč, které byt zhodnocují, se neodečítají hned, ale odepisují.
+- Doklady drž aspoň tři roky po lhůtě pro přiznání. K odpisům po celou dobu odpisování.
+- Paušál a skutečné výdaje nejde kombinovat u různých bytů. Volíš jednou za všechny.
+
+## Kdy se skutečné výdaje vyplatí
+
+Podle § 9 odst. 4 ZDP si můžeš místo prokázaných výdajů odečíst 30 % příjmů z nájmu, nejvýše 600 000 Kč za rok. Pravidlo je tedy jednoduché: když jsou tvoje skutečné výdaje za rok vyšší než 30 % nájemného, vyplatí se je uplatnit.
+
+Paušál má dva háčky, o kterých se moc nemluví:
+
+- Pokrývá úplně všechno. Podle § 9 odst. 5 ZDP jsou v něm zahrnuté veškeré výdaje spojené s nájmem. Nejde k paušálu přidat úroky ani velkou opravu.
+- Odpisy v paušálních letech propadnou. Podle § 26 odst. 8 ZDP je v roce s paušálem vedeš jen evidenčně. Ten rok odpisu se ti ztratí a odpisování se o něj neprodlouží.
+
+Spočítáno na příkladu
+
+Byt 2+kk za 2 000 000 Kč, nájemné 15 000 Kč měsíčně, tedy 180 000 Kč ročně.
+
+Paušál: výdaje 54 000 Kč, základ daně 126 000 Kč, daň 15 % = 18 900 Kč.
+
+Skutečné výdaje: odpis (rovnoměrně, 3,4 % ve druhém a dalších letech) 68 000 + úroky z hypotéky 40 000 + fond oprav 18 000 + opravy 6 000 + pojištění 3 000 + daň z nemovitých věcí 1 200 = 136 200 Kč. Základ daně 43 800 Kč, daň 15 % = 6 570 Kč.
+
+Rozdíl je přes 12 000 Kč za jediný rok. Bez hypotéky a bez odpisu by ale skutečné výdaje dělaly jen 28 200 Kč a paušál by jasně vyhrál.
+
+Svoje čísla si můžeš projet v kalkulačce daně z pronájmu a odpis spočítat v kalkulačce odpisů. Pozor, že zvolený způsob už v podaném přiznání zpětně měnit nejde.
+
+## Co si můžeš odečíst
+
+Obecně platí, že výdajem je to, co jsi vynaložil na dosažení, zajištění a udržení příjmů z nájmu. U běžného bytu jde hlavně o tohle:
+
+| Výdaj | Na co si dát pozor |
+| --- | --- |
+| Úroky z hypotéky nebo úvěru na pronajímaný byt | Jen úroky, ne splátky jistiny. Potvrzení ti každý rok pošle banka. |
+| Odpisy bytu | Pátá odpisová skupina, 30 let. Pozemek se neodepisuje. |
+| Příspěvky do fondu oprav a na správu domu | Výdaj při zaplacení, kromě části na technické zhodnocení. Víc níž. |
+| Opravy a údržba, které platíš ty | Ne drobné opravy, které platí nájemník. |
+| Pojištění bytu a odpovědnosti | Jen pojištění, které se týká pronajímaného bytu. |
+| Daň z nemovitých věcí | Za pronajímaný byt, v roce zaplacení. |
+| Odměna správci, provize realitce, inzerce | Pokud se týkají nájmu, ne prodeje bytu. |
+| Poplatky za účet k nájmu, cesty k bytu, poštovné | Musíš umět doložit souvislost s nájmem. |
+
+### Co výdajem není
+
+- Služby přeúčtované nájemníkovi. Když vybíráš zálohy na vodu, teplo nebo úklid a vyúčtuješ je podle skutečných nákladů, nejsou podle pokynu GFŘ D-59 ani tvým příjmem, ani výdajem. Nedávej je tedy do výdajů, i když je SVJ účtuje tobě.
+- Splátky jistiny. Peníze na koupi bytu se do výdajů promítají přes odpisy.
+- Vybavení a úpravy pro vlastní potřebu. Když v bytě část roku bydlíš sám, výdaje se poměrně krátí.
+
+Na tohle pozor
+
+Úroky z hypotéky si nemůžeš odečíst dvakrát. Odpočet úroků od základu daně podle§ 15 ZDP je určený pro vlastní bydlení, a když byt používáš k nájmu, jde podle zákona uplatnit jen poměrně. Úroky za dobu nájmu patří do výdajů z nájmu, a to jen při skutečných výdajích. S paušálem z nich nemáš nic.
+
+## Fond oprav: výdaj už při zaplacení
+
+Kolem fondu oprav koluje dodnes spousta protichůdných rad. Dřív se opravdu tvrdilo, že výdajem je až oprava, kterou z fondu zaplatí společenství. Dnes platí pokyn Generálního finančního ředitelství GFŘ D-59, konkrétně jeho část k § 9 odst. 3:
+
+- Platby vlastníka jednotky na provozní výdaje, tedy do fondu oprav a na účet společenství, jsou u poplatníka bez účetnictví daňovým výdajem v okamžiku úhrady. Fond oprav zaplacený v roce 2026 patří do přiznání za rok 2026.
+- Pokud jsou platby nebo jejich část určené na technické zhodnocení společných částí, třeba na zateplení nebo nový výtah, jsou výdajem až po jeho dokončení, a to přes odpisy.
+- Když se peníze, které jsi už uplatnil jako provozní výdaj, nakonec použijí na technické zhodnocení, snížíš si výdaje v roce, kdy bylo zhodnocení dokončeno. O svůj podíl na něm se zvýší vstupní cena bytu.
+
+V praxi to znamená sledovat, co společenství schválí. Když shromáždění odhlasuje zateplení financované z fondu, je to signál, že se tě bod o snížení výdajů týká. Správce ti obvykle řekne, jaký podíl na akci připadá na tvou jednotku.
+
+Na tohle pozor
+
+Předpis od SVJ míchá dvě různé věci: příspěvky na správu domu, které jsou tvým nákladem vlastníka, a zálohy na služby, které přeúčtuješ nájemníkovi. Do výdajů patří jen ta první část. Proč fond oprav nepatří do záloh nájemníka, rozebírám v článku o tom, co pronajímatel nesmí účtovat nájemníkovi.
+
+## Oprava, nebo technické zhodnocení
+
+Tohle je místo, kde se v přiznáních chybuje nejčastěji. Opravu odečteš celou v roce, kdy jsi ji zaplatil. Technické zhodnocení se rozpouští do odpisů na desítky let.
+
+| | Oprava | Technické zhodnocení |
+| --- | --- | --- |
+| Co se děje | Odstraňuje se opotřebení nebo poškození, věc se vrací do původního stavu. | Nástavba, přístavba, stavební úprava, rekonstrukce nebo modernizace. |
+| Příklad | Výměna prasklého umyvadla za obdobné, nová omítka, oprava střešní krytiny. | Přestavba koupelny se změnou dispozice, nové rozvody, zateplení, klimatizace. |
+| Daňově | Výdaj v roce zaplacení. | Nad 80 000 Kč zvyšuje vstupní cenu a odepisuje se. |
+
+§ 33 ZDP definuje rekonstrukci jako zásah, který mění účel nebo technické parametry majetku, a modernizaci jako rozšíření vybavenosti nebo použitelnosti. Hranice 80 000 Kč se počítá v úhrnu u jednotlivého majetku, tedy u bytu. Pokud výdaje na zhodnocení 80 000 Kč nepřesáhnou, můžeš si vybrat: odečíst je hned jako výdaj, nebo je přičíst ke vstupní ceně a odepisovat.
+
+Spočítáno na příkladu
+
+Mezi nájemníky vyměníš v koupelně vanu za stejně velkou, přidáš nové obklady místo popraskaných a vymaluješ. Celkem 70 000 Kč. To je oprava a odečteš ji letos celou.
+
+Kdybys vanu nahradil sprchovým koutem, přesunul umyvadlo a vedl nové rozvody za 150 000 Kč, mění se technické parametry a jde o technické zhodnocení. Do výdajů se dostane jen přes odpisy, rozložené do zbytku odpisové doby bytu.
+
+Hranice bývá u stavebních prací sporná. Smíšené faktury proto nech rozepsat po položkách, ať jde oddělit, co je oprava a co zhodnocení. U velké akce můžeš finanční úřad požádat o závazné posouzení podle § 33a ZDP, zda jde o technické zhodnocení. Dostaneš tak jistotu dřív, než pošleš přiznání.
+
+## Evidence a jak dlouho držet doklady
+
+Kdo uplatňuje skutečné výdaje, musí podle § 9 odst. 6 ZDP vést:
+
+- záznamy o příjmech a výdajích v časovém sledu,
+- evidenci majetku, který odepisuje,
+- evidenci tvorby a použití rezervy na opravy, pokud ji tvoří,
+- v roce, kdy nájem skončí, evidenci pohledávek a dluhů.
+
+Nemusí to být nic složitého, stačí přehledná tabulka. Ke každému výdaji ale potřebuješ doklad, ze kterého je vidět, co, kdy, za kolik a pro který byt.
+
+### Jak dlouho doklady schovávat
+
+Podle § 97 odst. 5 daňového řádu se záznamy a doklady drží do uplynutí lhůty pro stanovení daně. Ta podle § 148 daňového řádu činí tři roky a začíná běžet dnem, kdy uplynula lhůta pro podání přiznání. Za určitých okolností, třeba po dodatečném přiznání nebo při daňové kontrole, se prodlužuje, nejdéle však na deset let.
+
+| Doklad | Kolik let schovávat |
+| --- | --- |
+| Faktury za opravy, pojištění, daň z nemovitých věcí, fond oprav | Aspoň 3 roky po lhůtě pro podání přiznání, raději déle. |
+| Potvrzení banky o úrocích | Stejně jako ostatní výdaje daného roku. |
+| Kupní smlouva, doklady ke vstupní ceně a technickému zhodnocení | Po celou dobu odpisování a pak ještě do konce lhůty za poslední rok odpisu. |
+| Nájemní smlouvy, výpisy s nájemným | Aspoň 3 roky po lhůtě pro podání přiznání. |
+
+U odpisů jde prakticky o desítky let, protože byt se odepisuje 30 let a vstupní cenu musíš umět doložit kdykoli během té doby. Elektronické kopie stačí, pokud jsou čitelné a kompletní.
+
+## Víc bytů, manželé a spoluvlastníci
+
+### Víc bytů
+
+Všechny příjmy z nájmu podle § 9 tvoří jeden dílčí základ daně. Proto nejde u jednoho bytu uplatnit paušál a u druhého skutečné výdaje. Vybíráš jednou za všechno. Má-li jeden byt hypotéku a druhý je splacený, rozhoduje součet. Výdaje přitom eviduj po bytech. Až budeš jeden prodávat nebo řešit, jestli se vyplatí, budeš to potřebovat.
+
+### Manželé ve společném jmění
+
+Patří-li byt do společného jmění manželů, zdaňují se příjmy z nájmu podle§ 9 odst. 2 ZDP jen u jednoho z manželů. Ten uvede celý příjem i všechny výdaje. Nájem se mezi manžele nedělí napůl.
+
+### Podílové spoluvlastnictví
+
+Když byt vlastníš třeba se sourozencem nebo s partnerem mimo manželství, zdaňuje každý svůj díl. Podle § 12 odst. 2 ZDP platí: pokud příjmy a výdaje nerozdělíte podle spoluvlastnických podílů, můžete uplatnit výdaje jen v prokázané výši, tedy ne paušálem. Nejjednodušší je dělit všechno podle podílů na listu vlastnictví.
+
+Spočítáno na příkladu
+
+Bratři vlastní byt napůl. Nájemné 200 000 Kč ročně, skutečné výdaje 90 000 Kč. Každý přizná 100 000 Kč příjmů a 45 000 Kč výdajů. Kdyby se dohodli, že starší si vezme 60 % nájmu, ale výdaje dál dělí napůl, přijdou o možnost paušálu.
+
+V Housiu
+
+V Housiu zapisuješ výdaje ke konkrétnímu bytu s fakturou a kategorií a na konci roku je stáhneš do Excelu spolu s přijatými platbami. Hodí se to jako podklad pro přiznání nebo pro účetní, hlavně když bytů máš víc.
+
+## Časté dotazy
+
+**Můžu u jednoho bytu uplatnit paušál a u druhého skutečné výdaje?**
+
+Ne. Příjmy z nájmu podle § 9 tvoří jeden dílčí základ daně a způsob uplatnění výdajů volíš pro všechny pronajímané nemovitosti dohromady. Pro další rok ho změnit můžeš, zpětně v podaném přiznání ne.
+
+**Je příspěvek do fondu oprav daňový výdaj?**
+
+Ano. Podle pokynu GFŘ D-59 jsou platby vlastníka jednotky na provozní výdaje, tedy do fondu oprav a na účet společenství, u toho, kdo nevede účetnictví, daňovým výdajem v okamžiku úhrady. Část použitá na technické zhodnocení se ale uplatní až odpisy.
+
+**Kde je hranice mezi opravou a technickým zhodnocením?**
+
+Oprava vrací věc do původního stavu. Technické zhodnocení je nástavba, přístavba, stavební úprava, rekonstrukce nebo modernizace. Pokud výdaje na něj u jednoho majetku v úhrnu převýší 80 000 Kč, nejdou do výdajů hned, ale zvyšují vstupní cenu a odepisují se.
+
+**Jak dlouho musím schovávat účtenky za opravy?**
+
+Minimálně do konce lhůty pro stanovení daně za daný rok. Ta činí tři roky od uplynutí lhůty pro podání přiznání a za určitých okolností se prodlužuje, nejdéle na deset let. Doklady ke koupi bytu a k technickému zhodnocení drž po celou dobu odpisování.
+
+**Pronajímáme byt se ženou ve společném jmění. Kdo podává přiznání?**
+
+Příjmy z nájmu ze společného jmění manželů se podle § 9 odst. 2 zákona o daních z příjmů zdaňují jen u jednoho z manželů. Ten uvede celý příjem i všechny výdaje. Který z vás to bude, si určíte sami, druhý z manželů pak nájem nepřiznává.
+
+Opřeno o: § 9, § 12, § 26 odst. 8 a § 33 zákona č. 586/1992 Sb., o daních z příjmů · pokyn GFŘ D-59, část k § 9 odst. 3 · § 97 odst. 5 a § 148 daňového řádu (zákon č. 280/2009 Sb.)
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Podklady pro účetní: jak předat pronájmy za rok bez chaosu
+
+Adresa: https://www.housio.app/blog/podklady-pro-ucetni
+Téma: Daně a vyúčtování
+Shrnutí: Příjmy po bytech a měsících, nájemné odděleně od záloh, výdaje s doklady, odpisy, úroky z hypotéky a spoluvlastnické podíly. Co účetní k přiznání z pronájmu potřebuje, jak to dát do jedné tabulky a do kdy to poslat.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Účetní ti přiznání z pronájmu udělá za hodinu, nebo za tři. Rozdíl není v tom, jak je šikovná, ale v tom, co jí pošleš. Krabice účtenek a výpis z účtu znamenají, že bude dohledávat, ptát se a účtovat si to. Tabulka po bytech a měsících s přiloženými doklady znamená, že jen zkontroluje a vyplní.
+
+Co si z toho odnést
+
+- Příjmy dej po bytech a měsících a nájemné odděl od záloh na služby.
+- Výdaje s doklady, vstupní cenu bytu kvůli odpisům a potvrzení banky o úrocích.
+- Napiš, kdo je vlastník a v jakém podílu. U manželů, kdo z nich bude pronájem danit.
+- S poradcem máš na přiznání za rok 2026 čas do 1. 7. 2027, podklady ale chce dřív.
+
+## Co účetní potřebuje vědět
+
+Příjmy z pronájmu bytu jsou příjmy podle § 9 zákona o daních z příjmů. Účetní z nich potřebuje spočítat dílčí základ daně a k tomu musí znát odpovědi na pár otázek. Čím víc jich dostane rovnou, tím méně se bude ptát:
+
+- Které byty jsi v roce pronajímal, od kdy a do kdy. Prázdné měsíce taky.
+- Kolik ti skutečně přišlo na nájemném, po bytech a po měsících.
+- Jak řešíš služby: zálohy s ročním vyúčtováním, paušál, nebo si energie platí nájemník sám.
+- Jaké výdaje máš a čím je doložíš.
+- Kdy a za kolik jsi byt pořídil a jestli se odpisuje. U nového bytu kupní smlouvu.
+- Úroky z hypotéky na pořízení bytu, s potvrzením banky.
+- Kdo je vlastník a jestli máš spoluvlastníka.
+- Co se změnilo proti loňsku: nový byt, prodej, rekonstrukce, nový nájemník.
+
+Z toho účetní rozhodne i o tom, jestli se ti letos víc vyplatí 30% výdajový paušál, nebo skutečné výdaje. Bez čísel to neví ani ona.
+
+## Příjmy: nájemné zvlášť, zálohy zvlášť
+
+Daní se to, co ti v roce skutečně přišlo, ne to, co ti nájemník dlužil. Nájemné zaplacené v lednu 2027 za prosinec 2026 patří do příjmů roku 2027. Účetní proto potřebuje vidět, kdy platba opravdu dorazila, ne jen předpis.
+
+### Zálohy na služby
+
+Tady vzniká nejvíc nejasností. Finanční správa ve svém výkladu (pokyn GFŘ D-59) říká, že zálohy na služby, které vybíráš, platíš z nich dodavatelům a po roce je vyúčtuješ se skutečnými náklady, do příjmů nezahrnuješ. Náklady na tyto služby pak nejsou ani tvým výdajem. Obojí jde mimo přiznání.
+
+- Zálohy s ročním vyúčtováním: do příjmů nepatří, ale účetní chce vidět, že je máš oddělené od nájemného. Přeplatek, který nájemníkovi vracíš, a nedoplatek, který doplácí, se týkají služeb, ne nájemného.
+- Paušál za služby bez vyúčtování: už nejde o zálohy. Obvykle se bere jako součást příjmu a náklady na služby jako výdaj. Jak přesně to u tebe udělat, rozhodne účetní.
+- Služby, které poskytuješ sám (třeba úklid nebo internet za cenu, kterou si určuješ ty): podle stejného pokynu jsou zálohy na ně tvým příjmem.
+
+Na tohle pozor
+
+Když v tabulce máš jen „přišlo 18 500 Kč“, účetní neví, kolik z toho je nájemné. Pošli rozpis: nájemné 13 000 Kč, zálohy 5 500 Kč. Rozpis plyne z předpisu ve smlouvě nebo z evidenčního listu.
+
+### Co do příjmů nepatří
+
+- Kauce. Je to vratná jistota. Příjmem se stane až část, kterou si oprávněně ponecháš, třeba na dlužné nájemné.
+- Vrácené přeplatky od SVJ nebo dodavatelů, které patří nájemníkovi.
+- Splátka dluhu z minulého roku do příjmů patří, ale do roku, kdy přišla. Napiš to k ní, ať účetní neřeší, proč ti v lednu přišly dvě platby.
+
+## Výdaje, odpisy a úroky
+
+Pokud uplatňuješ skutečné výdaje, výdaj bez dokladu nemáš. U každého potřebuje účetní datum, částku, k jakému bytu patří a co to bylo. Typicky:
+
+- opravy a údržba s fakturou nebo účtenkou,
+- pojištění bytu a odpovědnosti z vlastnictví,
+- daň z nemovitých věcí,
+- platby SVJ a odměna správci (které z plateb SVJ jsou výdaj, posoudí účetní),
+- revize, inzerce, poplatky za vedení účtu na nájem,
+- vybavení bytu (pračka, lednice) s fakturou.
+
+Velké stavební úpravy jsou zvláštní případ. Co je technické zhodnocení, nejde do výdajů najednou, ale zvyšuje vstupní cenu a odpisuje se. Kde je hranice mezi opravou a zhodnocením, nech posoudit účetní. Pošli jí proto fakturu celou, ne jen součet.
+
+### Odpisy
+
+Odpis bývá největší výdaj, a paušál ho nezohledňuje. Účetní potřebuje vstupní cenu bytu: kupní smlouvu, náklady spojené s pořízením a doklady k pozdějšímu technickému zhodnocení. V dalších letech už jen informaci, že se nic nezměnilo, a loňskou zůstatkovou cenu. Pokud pronajímáš první rok, napiš, od kdy. Pokud jsi byt měl dřív, než jsi ho začal pronajímat, upozorni ji na to, vstupní cena se pak určuje jinak. Odhad si uděláš v kalkulačce odpisů.
+
+### Úroky z hypotéky
+
+Výdajem jsou jen úroky z úvěru na pořízení pronajímaného bytu, ne splátka jistiny. Banka vystavuje potvrzení o zaplacených úrocích za kalendářní rok, obvykle začátkem roku a často jen v internetovém bankovnictví. Stáhni ho a přilož. Když jedna hypotéka financovala dva byty nebo i vlastní bydlení, napiš to, úroky se pak musí rozdělit.
+
+## Spoluvlastníci a manželé
+
+Kdo je vlastníkem, mění, kdo daní a kolik. Napiš to účetní hned v první větě, ne až když se zeptá.
+
+| Situace | Kdo daní | Co účetní potřebuje |
+| --- | --- | --- |
+| Byt ve společném jmění manželů | jen jeden z manželů, celé příjmy i výdaje | kdo z vás to bude |
+| Podílové spoluvlastnictví (třeba sourozenci) | každý svůj podíl | velikost podílů a jestli se příjmy a výdaje dělí podle nich |
+| Byt vlastníš sám | ty | nic navíc |
+
+U manželů to říká § 9 odst. 2 ZDP: příjmy z nájmu ze společného jmění se zdaňují jen u jednoho z nich. U spoluvlastníků platí § 12 odst. 2 ZDP: pokud si příjmy a výdaje nerozdělí podle spoluvlastnických podílů, můžou uplatnit jen prokázané výdaje, ne paušál. Když tedy bratr inkasuje celý nájem a ty platíš opravy, řekni to účetní dopředu.
+
+## Jak postavit tabulku
+
+Nejlíp funguje jeden sešit se třemi listy. Nemusí být hezký, musí být úplný.
+
+### List 1: příjmy
+
+| Byt | Měsíc | Den platby | Nájemné | Zálohy na služby | Poznámka |
+| --- | --- | --- | --- | --- | --- |
+| 2+kk Brno | leden 2026 | 3. 1. | 13 000 | 5 500 | |
+| 2+kk Brno | únor 2026 | 4. 2. | 13 000 | 5 500 | |
+| 2+kk Brno | leden 2026 | 8. 1. | 13 000 | 5 500 | doplatek za prosinec 2025, patří do příjmů 2026 |
+| 1+kk Praha | březen 2026 | 5. 3. | 11 500 | 3 000 | první měsíc nájmu |
+
+### List 2: výdaje
+
+| Byt | Datum | Dodavatel | Co | Kategorie | Částka | Doklad |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2+kk Brno | 14. 3. 2026 | instalatér | výměna baterie | oprava | 2 800 | F2026-031.pdf |
+| 2+kk Brno | 20. 5. 2026 | finanční úřad | daň z nemovitých věcí | daň | 1 940 | výpis |
+| 1+kk Praha | 1. 6. 2026 | pojišťovna | pojištění bytu | pojištění | 3 200 | pojistka.pdf |
+
+### List 3: jednou za život
+
+Vstupní cena a datum zařazení každého bytu, zůstatková cena z loňska, hypotéka a podíly vlastníků. Tenhle list se mění zřídka, ale účetní ho potřebuje vidět pokaždé.
+
+Spočítáno na příkladu
+
+Doklady pojmenuj tak, aby šly najít podle tabulky: 2026-03-14 Brno instalater 2800.pdf. Účetní pak nemusí otevírat dvacet souborů s názvem scan0001.pdf, aby našla jednu fakturu.
+
+## Nejčastější chyby
+
+- Nájemné a zálohy v jednom čísle. Účetní pak buď odhaduje, nebo zdaní i zálohy.
+- Předpis místo skutečných plateb. Nájemník, který tři měsíce neplatil, ti nájemné nepřinesl a nedaní se.
+- Kauce v příjmech. Přijatá jistota není příjem, vrácená není výdaj.
+- Celá splátka hypotéky jako výdaj. Výdajem je jen úrok.
+- Soukromé nákupy mezi výdaji. Lednice do vlastní kuchyně nejde do výdajů jen proto, že je na stejné faktuře.
+- Chybějící změny. Prodaný byt, nový nájemník nebo rekonstrukce, o kterých se účetní dozví až v červnu.
+- Podklady na poslední chvíli. Poradce má lhůtu do července, ale termín si určuje sám a v červnu už nové klienty nebere.
+
+## Termíny a e-mail účetní
+
+Přiznání za rok 2026 se podává do 1. 4. 2027 papírově a do 3. 5. 2027 elektronicky. Když ho podává daňový poradce, prodlužuje se lhůta podle § 136 odst. 2 daňového řádu na šest měsíců po konci roku, tedy do 1. 7. 2027.
+
+- Musí ho podat poradce. Prodloužená lhůta platí jen pro přiznání, které podá poradce, kterého jsi zmocnil. Poradcem se tu myslí daňový poradce nebo advokát. Účetní bez tohoto oprávnění ti ji nezajistí. Kdo ti přiznání jen připraví a podáš ho sám, má lhůtu 1. 4., případně 3. 5. elektronicky.
+- Plná moc už nemusí být na úřadě do 1. dubna. Tohle pravidlo platilo do roku 2020. Dnes stačí, že přiznání nepodáš v základní lhůtě a podá ho poradce. Plnou moc přesto podepiš na jaře, ať se s tebou poradce počítá.
+- Podklady posílej dřív než v červnu. Rozumný termín je březen až duben. Na vyúčtování služeb od SVJ nečekej. Zálohy, které nájemníkům vyúčtováváš, do přiznání stejně nevstupují.
+
+Lhůty si pro jistotu ověř v daňovém kalendáři Finanční správy. Kdy co přichází na přelomu roku, je v článku o uzávěrce roku pronajímatele, výpočet paušálu proti skutečným výdajům v článku o daních z pronájmu a v kalkulačce daně z pronájmu.
+
+Co napsat
+
+Předmět: Podklady k přiznání 2026 – pronájem bytů
+
+Dobrý den, posílám podklady k příjmům z nájmu za rok 2026. V příloze je tabulka se třemi listy (příjmy po bytech a měsících, výdaje s odkazem na doklady, vstupní ceny a hypotéka), složka s doklady a potvrzení banky o úrocích.
+
+Pronajímám dva byty: 2+kk Brno celý rok, 1+kk Praha od 1. 3. 2026 (koupen v únoru, kupní smlouva v příloze). U obou vybírám zálohy na služby a vyúčtovávám je, v tabulce jsou odděleně od nájemného. Byt v Brně máme se ženou ve společném jmění, danit ho budu já. Jiné změny proti loňsku nejsou.
+
+Prosím o porovnání paušálu a skutečných výdajů. Plnou moc posílám podepsanou. Kdyby něco chybělo, dejte vědět. Děkuji.
+
+V Housiu
+
+Housio u každého bytu vede měsíční platby s předpisem, kde je nájemné a zálohy zvlášť, a výdaje s fakturou, dodavatelem a kategorií. Export do Excelu dá platby, výdaje, smlouvy, nájemníky a pojištění do samostatných listů, za celé portfolio nebo za jeden byt. Tabulku pro účetní tak nemusíš skládat ručně.
+
+## Časté dotazy
+
+**Patří zálohy na služby do příjmů z pronájmu?**
+
+Zpravidla ne. Podle výkladu Finanční správy (pokyn GFŘ D-59) se zálohy, které pronajímatel jen přeposílá dodavatelům a po roce vyúčtuje se skutečnými náklady, do příjmů nezahrnují a náklady na tyto služby nejsou výdajem. Jiné je to u paušálu za služby bez vyúčtování nebo u služeb, které poskytuješ sám.
+
+**Do kdy musím dát účetní podklady, když přiznání podává daňový poradce?**
+
+Zákonná lhůta je u poradce šest měsíců po konci roku, za rok 2026 tedy do 1. července 2027. Přiznání ale musí opravdu podat poradce, kterého jsi zmocnil. Termín pro podklady si domluv s ním, obvykle chce mít všechno nejpozději v květnu.
+
+**Musí být plná moc pro poradce na finančním úřadě do 1. dubna?**
+
+Od roku 2021 už ne. Prodloužená lhůta platí, když přiznání nepodáš v základní lhůtě a následně ho podá poradce, kterého jsi zmocnil. Plnou moc ale podepiš včas a nenechávej to na poslední chvíli, poradce s ní musí počítat.
+
+**Jak se daní pronájem bytu, který mají manželé ve společném jmění?**
+
+Příjmy z nájmu ze společného jmění manželů se podle § 9 odst. 2 zákona o daních z příjmů zdaňují jen u jednoho z nich. Manželé si vyberou, kdo to bude, a ten uvede celé příjmy i výdaje. U podílového spoluvlastnictví se příjmy a výdaje dělí podle podílů.
+
+**Stačí účetní poslat výpisy z banky?**
+
+Jako doklad ano, jako podklad ne. Z výpisu nepozná, která platba patří ke kterému bytu, kolik z ní je nájemné a kolik zálohy a jestli nejde o vrácenou kauci. Účetní to pak skládá sama a platíš jí za to.
+
+Opřeno o: § 9 a § 12 zákona č. 586/1992 Sb., o daních z příjmů · § 136 zákona č. 280/2009 Sb., daňový řád · pokyn GFŘ D-59 (výklad k zálohám na služby u nájmu)
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Daň z nemovitých věcí u pronajímaného bytu: kdy podat přiznání a kolik zaplatíš
+
+Adresa: https://www.housio.app/blog/dan-z-nemovitych-veci
+Téma: Daně a vyúčtování
+Shrnutí: Přiznání podáváš jen po změně, v roce 2027 do 1. února. Zaplatit musíš do 31. května, vyšší daň ve dvou splátkách. Jak se daň z bytu počítá, proč ji od roku 2024 platíš skoro dvojnásobnou a proč ji nemůžeš dát nájemníkovi do vyúčtování.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Daň z nemovitých věcí je nejmenší daň, kterou jako pronajímatel platíš, a možná právě proto se na ni zapomíná. Přiznání se podává jen jednou, pak roky nic, a když se pak objeví nový byt nebo prodej, nikdo si nepamatuje, jak to funguje. Od roku 2024 navíc daň není zanedbatelná. U bytu ve velkém městě jsou to dnes klidně stovky až nízké tisíce korun ročně za každý byt.
+
+Co si z toho odnést
+
+- Platí ji vlastník podle stavu k 1. lednu, i když byt pronajímá.
+- Přiznání jen po změně: koupě, prodej, dar, dědictví. Na rok 2027 do 1. února 2027.
+- Splatnost do 31. 5. 2027, daň nad 5 000 Kč ve dvou splátkách (31. 5. a 30. 11.).
+- Inflační koeficient je pro rok 2027 pořád 1,0. Výši ale mění obce místními koeficienty.
+- Nájemníkovi ji nevyúčtuješ jako službu. U skutečných výdajů si ji odečteš z daně z příjmů.
+
+## Kdo daň platí a podle jakého stavu
+
+Poplatníkem daně ze staveb a jednotek je vlastník (§ 8 zákona č. 338/1992 Sb.). Že byt pronajímáš, na tom nic nemění. Finanční úřad zajímáš ty, ne nájemník.
+
+Daň se stanoví podle stavu k 1. lednu daného roku (§ 13b). Z toho plynou dvě věci, které pronajímatele často překvapí:
+
+- Když byt prodáš v březnu, platíš daň za celý rok ty. Kupující začne platit až od dalšího roku. Někdy se to v kupní smlouvě vyrovnává, ze zákona ale ne.
+- Když byt koupíš v průběhu roku, za tento rok daň neplatíš. Přiznání podáš až do konce ledna následujícího roku.
+
+Kdo je vlastník, rozhoduje katastr. Při koupi tedy zápis vkladu do katastru, ne podpis kupní smlouvy. Podrobněji je heslo daň z nemovitých věcí v encyklopedii.
+
+## Kdy přiznání podat a kdy ne
+
+Přiznání se podává jen když se něco změní. Jakmile ho jednou podáš, daň se v dalších letech stanoví ve výši poslední známé daně a nemusíš dělat nic kromě placení (§ 13a).
+
+| Situace | Podat přiznání? |
+| --- | --- |
+| Koupil jsi byt (vklad zapsán v roce 2026) | ano, do 1. 2. 2027 |
+| Prodal jsi byt a v kraji ti zůstávají jiné nemovitosti | ano, pokud se mění daň — ověř na svém finančním úřadě |
+| Dostal jsi byt darem nebo zdědil | ano, do 31. ledna roku po nabytí |
+| Obec změnila místní koeficient | ne, úřad daň přepočítá sám |
+| Změnila se sazba v zákoně nebo inflační koeficient | ne |
+| Nic se nezměnilo | ne |
+
+Když se ve stejném obvodu finančního úřadu změní jen něco, dáváš dílčí přiznání jen ke změněné části, ne všechno znovu. Přiznání podáš na tiskopise papírově, nebo elektronicky přes portál Moje daně.
+
+Na tohle pozor
+
+Koupě na přelomu roku. Když jsi návrh na vklad podal v prosinci, ale katastr ho zapsal až v lednu, platí zvláštní lhůta: přiznání podáváš do konce třetího měsíce po měsíci, kdy byl vklad zapsán (§ 13a odst. 11). Přesné podmínky si ověř na svém finančním úřadě.
+
+U spoluvlastnictví stačí, když přiznání podá jeden ze spoluvlastníků. Pokud ale podá přiznání jen za svůj podíl, musí ho podat každý spoluvlastník zvlášť.
+
+## Termíny v roce 2027
+
+| Termín | Co | Proč zrovna tento den |
+| --- | --- | --- |
+| 1. 2. 2027 | přiznání na rok 2027 | zákonný 31. leden je neděle, lhůta se posouvá na pondělí |
+| 31. 5. 2027 | daň do 5 000 Kč celá, vyšší daň první polovina | § 15 zákona o dani z nemovitých věcí |
+| 30. 11. 2027 | druhá polovina daně nad 5 000 Kč | § 15 zákona o dani z nemovitých věcí |
+
+Posun lhůty plyne z § 33 odst. 4 daňového řádu: když poslední den lhůty připadne na sobotu, neděli nebo svátek, je posledním dnem nejbližší následující pracovní den. Daň nad 5 000 Kč můžeš zaplatit najednou i celou do 31. května.
+
+Povinnost zaplatit včas máš, i když ti od finančního úřadu žádná složenka nepřijde. Ostatní termíny přelomu roku, od odečtů měřidel po přiznání k dani z příjmů, najdeš v článku uzávěrka roku pronajímatele.
+
+## Jak se daň z bytu počítá
+
+U bytu v osobním vlastnictví (zákon mluví o jednotce) se daň skládá z pěti čísel:
+
+- Upravená podlahová plocha: podlahová plocha bytu krát 1,22, když k bytu patří podíl na pozemku, jinak krát 1,20 (§ 10 odst. 3).
+- Sazba: pro byty 3,50 Kč za m² (§ 11 odst. 1).
+- Koeficient podle velikosti obce: od 1,0 v obci do 1 000 obyvatel přes 3,5 ve městech nad 50 000 obyvatel a statutárních městech po 4,5 v Praze. Obec ho smí vyhláškou zvýšit o jednu kategorii, Praha až na 5,0 (§ 11 odst. 4 a 5).
+- Místní koeficient: obec ho může stanovit od 0,5 do 5,0. Když ho nestanoví, je 1,0 (§ 12).
+- Inflační koeficient: pro rok 2027 je 1,0 (§ 11f).
+
+Spočítáno na příkladu
+
+Byt 2+kk s podlahovou plochou 55 m² a podílem na pozemku. Upravená plocha je 55 × 1,22 = 67,1 m². Základ je 67,1 × 3,50 Kč = 234,85 Kč a pak se násobí koeficienty.
+
+| Kde byt stojí | Koeficienty | Daň za rok (zhruba) |
+| --- | --- | --- |
+| Obec s 8 000 obyvateli, bez místního koeficientu | 1,6 × 1,0 | 376 Kč |
+| Statutární město, bez místního koeficientu | 3,5 × 1,0 | 822 Kč |
+| Praha, bez místního koeficientu | 4,5 × 1,0 | 1 057 Kč |
+| Praha, místní koeficient 2,0 | 4,5 × 2,0 | 2 114 Kč |
+
+Jsou to modelové obce. Jaký koeficient platí v té tvé, zjistíš z obecně závazné vyhlášky obce (najdeš ji ve Sbírce právních předpisů územních samosprávných celků na sbirkapp.gov.cz) nebo se zeptej na finančním úřadě. Když máš víc bytů, počítá se každý zvlášť a daně se pak sčítají.
+
+## Co se změnilo od roku 2024 a co čekat v roce 2027
+
+### Konsolidační balíček: skoro dvojnásobek
+
+Zákon č. 349/2023 Sb., známý jako konsolidační balíček, zvýšil od roku 2024 sazby daně z nemovitých věcí v průměru na 1,8násobek. U bytů šla sazba ze 2 Kč na 3,50 Kč za m². Stejný byt v Praze, který dřív stál 600 Kč ročně, tak dnes při stejných koeficientech stojí přes 1 050 Kč. Inkaso daně se mezi lety 2023 a 2024 zhruba zdvojnásobilo.
+
+### Inflační koeficient: zatím 1,0
+
+Balíček zavedl i inflační koeficient, který má daň automaticky zvedat podle růstu cen. Počítá se z indexu spotřebitelských cen za květen vůči květnu 2023, zaokrouhluje se na jedno desetinné místo dolů a nemůže klesnout. Pro rok 2024 byl ze zákona 1,0 a ministerstvo financí v červenci 2026 oznámilo, že i pro rok 2027 zůstává 1,0. Z inflace tedy daň v roce 2027 neroste. Jakmile ale kumulovaná inflace od května 2023 dosáhne 10 %, koeficient skočí na 1,1 a daň vzroste o desetinu najednou.
+
+### Obce: tady se to letos hýbe
+
+O výsledné dani dnes nejvíc rozhoduje obec. Vyhlášky s místními koeficienty na rok 2027 obce přijímaly během roku 2026, takže na příští rok už je jasno. Některé obce daň zvyšují, jiné snižují. Třeba Říčany snižují koeficient pro byty z 5,0 na 0,8 s tím, že opravují chybu z vyhlášky na rok 2026. Změnu místního koeficientu nemusíš hlásit, úřad daň přepočítá sám. Zkontroluj ji ale, až přijde informace o platbě. Kdo pronajímá v obci, která koeficient zvedla, uvidí to na výnosu.
+
+## Daň a nájemník
+
+Častá otázka: můžu daň napsat nájemníkovi do vyúčtování služeb? Nemůžeš.Zálohy a vyúčtování se týkají jen služeb spojených s užíváním bytu podle zákona č. 67/2013 Sb., tedy tepla, vody, výtahu, úklidu, odpadu a podobně. Daň z nemovitých věcí mezi ně nepatří, je to povinnost vlastníka. Totéž platí pro fond oprav SVJ nebo pojištění bytu.
+
+Co můžeš, je započítat daň do nájemného. Když nastavuješ výši nájemného, daň je jeden z nákladů, které má nájemné pokrýt. Dvě věci ale měj na paměti:
+
+- Je to pak prostě nájemné. Platí pro něj pravidla pro zvyšování a nemůžeš ho během smlouvy zvednout jen proto, že obec zvýšila koeficient.
+- Když nájemník „platí daň“, jde o tvůj příjem z nájmu a danit ho musíš celý.
+
+Spočítáno na příkladu
+
+Obec zvýšila místní koeficient a daň z tvého bytu vzrostla z 800 na 2 400 Kč ročně. Je to 133 Kč měsíčně navíc. Do běžící smlouvy to přenést nemůžeš, pokud ti to nedovolí inflační doložka nebo zákonný postup zvýšení nájemného. Při nové smlouvě nebo prodloužení to ale do nájemného zahrnout můžeš.
+
+## Daň jako výdaj v přiznání k dani z příjmů
+
+Daň z nemovitých věcí za pronajímaný byt je výdaj na dosažení příjmu z nájmu. Jak se projeví v přiznání k dani z příjmů, záleží na tom, jaké výdaje uplatňuješ:
+
+- Skutečné výdaje: zaplacenou daň si zahrneš mezi výdaje spolu s opravami, pojištěním, úroky z hypotéky nebo odpisy. Schovej si doklad o zaplacení. Viz skutečné výdaje.
+- Výdajový paušál 30 %: daň je v paušálu už „schovaná“ a zvlášť ji neodečítáš. Viz výdajový paušál.
+
+U jednoho bytu je daň z nemovitých věcí v přiznání drobnost. U víc bytů a při skutečných výdajích je ale škoda o ni přijít. Co všechno se dá odečíst a jak se rozhodnout mezi paušálem a skutečnými výdaji, je v článku daně z pronájmu. Rychlé srovnání spočítá kalkulačka daně z pronájmu.
+
+V Housiu
+
+V Housiu si zaplacenou daň z nemovitých věcí zapíšeš u bytu jako výdaj s kategorií a dokladem. Na konci roku ji máš pohromadě s ostatními výdaji v exportu do Excelu, který je podkladem pro přiznání k dani z příjmů.
+
+## Časté dotazy
+
+**Musím každý rok podávat přiznání k dani z nemovitých věcí?**
+
+Ne. Přiznání podáváš jen tehdy, když se změní okolnosti rozhodné pro daň, typicky když byt koupíš, prodáš nebo dostaneš darem či dědictvím. Když se mění jen sazba, koeficient obce nebo inflační koeficient, přiznání se nepodává a úřad daň přepočítá sám.
+
+**Do kdy podat přiznání k dani z nemovitých věcí na rok 2027?**
+
+Zákonná lhůta je 31. ledna. V roce 2027 připadá 31. leden na neděli, takže se podle § 33 odst. 4 daňového řádu lhůta posouvá na nejbližší pracovní den, tedy na pondělí 1. února 2027.
+
+**Kdy je daň z nemovitých věcí za rok 2027 splatná?**
+
+Když roční daň nepřesáhne 5 000 Kč, platíš ji najednou do 31. května 2027. Vyšší daň je splatná ve dvou stejných splátkách do 31. května a do 30. listopadu 2027, celou ji ale můžeš zaplatit i najednou v květnu.
+
+**Můžu daň z nemovitosti přeúčtovat nájemníkovi?**
+
+Ne jako službu. Daň není služba spojená s užíváním bytu, nepatří do záloh ani do vyúčtování a poplatníkem je vždy vlastník. Můžeš ji jen promítnout do výše nájemného. Pak je to ale nájemné, které daníš a jehož zvyšování má vlastní pravidla.
+
+**Je daň z nemovitých věcí daňově uznatelný výdaj u pronájmu?**
+
+Ano, pokud u příjmů z nájmu uplatňuješ skutečné výdaje. Zaplacenou daň za pronajímaný byt si zahrneš mezi výdaje. Když používáš výdajový paušál 30 %, je daň v paušálu už zahrnutá a zvlášť ji neodečítáš.
+
+**Prodal jsem byt v průběhu roku. Kdo platí daň za ten rok?**
+
+Ty. Daň se stanoví podle stavu k 1. lednu, takže kdo byl vlastníkem k tomuto dni, platí daň za celý rok. Kupující platí až od následujícího roku a do 31. ledna podává přiznání.
+
+Opřeno o: zákon č. 338/1992 Sb., o dani z nemovitých věcí, § 8, § 10, § 11, § 11f, § 12, § 13a, § 13b a § 15 · § 33 odst. 4 zákona č. 280/2009 Sb., daňový řád · zákon č. 349/2023 Sb. (konsolidační balíček) · Ministerstvo financí: inflační koeficient pro rok 2027 (červenec 2026)
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
 # Vyúčtování služeb: lhůty, podklady a pokuta 50 Kč za den
 
 Adresa: https://www.housio.app/blog/vyuctovani-sluzeb
@@ -2381,6 +3346,151 @@ Zákon paušální platbu za služby připouští, ale jen písemnou dohodou a s
 Opřeno o: zákon č. 67/2013 Sb., § 6 až § 13
 
 Stav k 1. 10. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Zálohy na služby v roce 2027: jak je nastavit a kdy je změnit
+
+Adresa: https://www.housio.app/blog/zalohy-na-sluzby
+Téma: Daně a vyúčtování
+Shrnutí: Regulovaná složka elektřiny i plynu od ledna 2027 mírně zdraží a vyúčtování za rok 2026 ukáže, jestli zálohy stačily. Kdy smíš zálohy změnit bez podpisu nájemníka, jak novou zálohu spočítat a jak změnu oznámit, aby platila.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Zálohy na služby jsou nejméně zábavná část pronájmu. Nikdo je neřeší, dokud na jaře nepřijde vyúčtování s nedoplatkem, který nájemník nemá z čeho zaplatit. Přelom roku je přitom ideální chvíle je srovnat: energie mají nové ceny, máš v ruce čísla za celý rok a zákon ti dovoluje zálohy upravit i bez podpisu nájemníka. Jen to musíš udělat správně.
+
+Co si z toho odnést
+
+- Regulovaná složka elektřiny od ledna 2027 roste v průměru o 2,8 %, u plynu o 3,6 %. Příspěvek na POZE zůstává nulový.
+- Zálohy můžeš změnit jednostranně, ale jen s písemným a odůvodněným oznámením.
+- Nová záloha platí nejdřív od prvního dne měsíce po doručení oznámení. Zpětně nikdy.
+- Novou zálohu počítej po jednotlivých službách ze skutečných nákladů a známého zdražení.
+
+## Co dělají ceny energií v roce 2027
+
+Cena elektřiny i plynu má dvě části. Regulovanou složku (distribuce, systémové služby a další poplatky) určuje Energetický regulační úřad a platí ji každý stejně podle distribučního území a sazby. Obchodní složka (silová elektřina, komodita plynu) je podle ceníku nebo smlouvy u dodavatele.
+
+| | Co se děje od 1. 1. 2027 |
+| --- | --- |
+| Elektřina, regulovaná složka pro domácnosti | v průměru +2,8 % meziročně |
+| Plyn, regulovaná složka pro domácnosti | v průměru +3,6 % meziročně |
+| Příspěvek na POZE (obnovitelné zdroje) | zůstává nulový, podporu dál platí stát z rozpočtu |
+| Obchodní složka | podle dodavatele; u fixace beze změny do jejího konce |
+
+Pro většinu bytů z toho plyne mírné zdražení, žádný skok. Jenže regulovaná složka je jen část účtu. Když nájemníkovi nebo tobě v roce 2027 končí fixace, může se celková cena pohnout víc než o pár procent oběma směry. Stejně tak teplo z teplárny a vodné se stočným mají vlastní ceníky, které se mění podle dodavatele a obce. Proto nemá smysl zvedat všechny zálohy plošně o „inflaci“. Podívej se, co konkrétně v tvém bytě platíš a komu.
+
+## Elektřina a plyn: na nájemníkovi, nebo přes tebe
+
+Rozhoduje, na koho je napsané odběrné místo.
+
+### Odběrné místo přepsané na nájemníka
+
+Nájemník má vlastní smlouvu s dodavatelem, platí mu zálohy napřímo a dodavatel mu je sám upravuje. Ty s tím nemáš nic společného. Elektřina ani plyn pak do tvých záloh ani do vyúčtování nepatří. Je to nejjednodušší varianta a u dlouhodobého nájmu ji doporučujeme. Jen si při předání bytu zapiš stavy měřidel do předávacího protokolu.
+
+### Smlouva s dodavatelem zůstává na tobě
+
+Dodavateli platíš zálohy ty a od nájemníka je vybíráš. Elektřinu zákon č. 67/2013 Sb. ve výčtu služeb v § 3 výslovně nejmenuje, výčet je ale jen příkladmý („zejména“). Když elektřinu nebo plyn přeúčtováváš, uveď je ve smlouvě jako službu se samostatnou zálohou a na konci roku je vyúčtuj stejně jako vodu nebo teplo. Na nájemníka přeúčtuj skutečné náklady podle faktur, žádnou přirážku.
+
+Na tohle pozor
+
+Když máš energie na sobě a dodavatel ti od ledna zvedne zálohy, nepřenese se to na nájemníka samo. Musíš mu novou zálohu oznámit postupem níže. Jinak rozdíl celý rok platíš ty a dorovnáš ho až ve vyúčtování, tedy nejdřív na jaře 2028.
+
+## Kdy smíš zálohy změnit
+
+Pravidla jsou v § 4 zákona č. 67/2013 Sb. Výši záloh si s nájemníkem nejdřív ujednáte ve smlouvě. Když se nedohodnete, určíš je jako měsíční podíl předpokládaných ročních nákladů podle uplynulého roku, posledního zúčtovacího období, nebo podle předpokládaných cen běžného roku.
+
+Během roku pak smíš měsíční zálohu změnit:
+
+- v míře odpovídající změně ceny služby, například když teplárna nebo vodárna zdraží nebo když ti SVJ zvýší zálohy na teplo,
+- z dalších oprávněných důvodů, zákon jako příklad uvádí změnu rozsahu nebo kvality služby.
+
+Častý důvod v praxi je změna počtu osob v bytě, podle kterého se některé služby rozúčtovávají. Nájemník ti ji má podle § 12 písemně a bez zbytečného odkladu oznámit. Totéž platí pro vyšší spotřebu, kterou ukázalo vyúčtování. Zákon ji výslovně nejmenuje, proto ji v oznámení vždycky dolož čísly.
+
+Dvě věty z § 4 odst. 4 jsou pro praxi klíčové: změněnou zálohu lze požadovat nejdříve od prvního dne měsíce následujícího po doručení písemného oznámení. A když změna není v oznámení řádně odůvodněná, ke zvýšení nedojde.
+
+Z toho plynou tři praktická pravidla. Oznámení musí být písemné, musí být doručené (rozhoduje den, kdy ho nájemník dostal, ne kdy jsi ho odeslal) a musí mít konkrétní důvod. Souhlas nájemníka nepotřebuješ. Zvýšit zálohu jen proto, abys měl jistotu, nebo ji použít jako skryté zvýšení nájemného ale nejde. Nájemné má vlastní pravidla.
+
+## Jak spočítat novou zálohu
+
+Nejlepší podklad je čerstvé vyúčtování služeb za rok 2026. Když je zúčtovacím obdobím kalendářní rok, musíš ho nájemníkovi doručit do 30. dubna 2027. Postup:
+
+- Vezmi skutečné náklady za rok po jednotlivých službách, ne jednou částkou.
+- Vyděl je dvanácti, nebo počtem měsíců, kdy nájemník v bytě bydlel.
+- Přičti zdražení, o kterém už víš: nový ceník, nové zálohy od SVJ, konec fixace.
+- Zaokrouhli rozumně nahoru, třeba na padesátikoruny.
+
+Spočítáno na příkladu
+
+Byt 2+1 ve městě, teplo a voda jdou přes SVJ, elektřinu má nájemník přepsanou na sebe. Zálohy dosud 2 500 Kč měsíčně (teplo 1 400, voda 700, výtah a úklid 250, odpad 150), tedy 30 000 Kč za rok. Vyúčtování za rok 2026 ukázalo náklady 32 800 Kč a nedoplatek 2 800 Kč. SVJ od ledna 2027 zvedá zálohy na teplo o 5 %.
+
+| Služba | Náklady 2026 | Měsíčně | Nová záloha 2027 |
+| --- | --- | --- | --- |
+| Teplo a teplá voda | 18 400 Kč | 1 533 Kč | 1 650 Kč (+5 % a zaokrouhlení) |
+| Studená voda a stočné | 9 600 Kč | 800 Kč | 800 Kč |
+| Výtah, úklid, osvětlení | 3 000 Kč | 250 Kč | 250 Kč |
+| Odvoz odpadu | 1 800 Kč | 150 Kč | 150 Kč |
+| Celkem | 32 800 Kč | 2 733 Kč | 2 850 Kč |
+
+Rozdíl 350 Kč měsíčně vypadá nepříjemně, ale nájemník je na tom líp než s dalším nedoplatkem tři tisíce na jaře. Hrubý výsledek ti spočítá i kalkulačka vyúčtování služeb, která z vyúčtování rovnou navrhne novou zálohu. Rezervu na zdražení k ní přidej sám.
+
+## Oznámení a evidenční list
+
+Jak změnu technicky provést, záleží na tvé smlouvě. Když smlouva říká, že výše záloh je uvedená v evidenčním listu a že ji smíš změnit písemným oznámením, pošleš nájemníkovi nový evidenční list s průvodním dopisem. Jak má list vypadat a jaká věta ve smlouvě rozhoduje, je v článku o evidenčním listu.
+
+V oznámení nesmí chybět:
+
+- označení bytu a nájemní smlouvy,
+- dosavadní a nová výše záloh, rozepsaná po službách,
+- datum, od kterého nová záloha platí (první den měsíce po doručení nebo později),
+- důvod změny s čísly, třeba „vyúčtování za rok 2026 a zvýšení záloh na teplo od SVJ o 5 % od 1. 1. 2027“,
+- nová celková měsíční platba, aby nájemník věděl, kolik posílat.
+
+Co napsat
+
+„Na základě vyúčtování služeb za rok 2026, které jste obdržel(a) 15. 3. 2027, a zvýšení záloh na teplo, které nám od 1. 1. 2027 předepsalo SVJ, upravuji podle § 4 odst. 4 zákona č. 67/2013 Sb. měsíční zálohy na služby takto: teplo a teplá voda 1 650 Kč (dosud 1 400 Kč), studená voda a stočné 800 Kč (dosud 700 Kč), ostatní služby beze změny. Nová výše platí od 1. 4. 2027. Celková měsíční platba včetně nájemného činí od tohoto data … Kč.“
+
+Doručení si pohlídej. Nejjistější je předat oznámení osobně proti podpisu, poslat ho doporučeně nebo e-mailem, pokud smlouva e-mail jako způsob doručování výslovně připouští. Když nájemník oznámení nedostane, nová záloha neplatí.
+
+## Jak to nájemníkovi podat
+
+Zákon souhlas nájemníka nevyžaduje, dobrý vztah ale ano. Pár věcí, které fungují:
+
+- Pošli změnu spolu s vyúčtováním. Nájemník vidí čísla a chápe, proč se záloha mění. Bez vyúčtování to působí jako libovůle.
+- Ukaž, že je to v jeho zájmu. Zálohy nejsou tvůj příjem, všechno se na konci roku vyúčtuje. Vyšší záloha jen rozpustí nedoplatek do měsíců.
+- Dej mu čas. I když by nová záloha mohla platit od příštího měsíce, posunout ji o měsíc nic nestojí a nájemník si stihne změnit trvalý příkaz.
+- Snižuj, když je to namístě. Po velkém přeplatku zálohy sniž. Nájemník si to pamatuje, až budeš příště zvyšovat.
+- Nabídni podklady. Nájemník má právo do 30 dnů od doručení vyúčtování požádat o doložení nákladů a způsobu stanovení záloh a ty mu musíš vyhovět do 30 dnů (§ 8). Když mu faktury ukážeš sám, většina otázek odpadne.
+
+Když se nájemník brání nebo dál posílá starou částku, nedělej z toho hned spor. Zkontroluj, že oznámení bylo doručené a odůvodněné. Pokud ano, rozdíl je dlužná záloha a řešíš ji jako jakýkoli jiný nedoplatek. Nejpozději se srovná ve vyúčtování.
+
+V Housiu
+
+V Housiu máš u každého nájmu předpis plateb s nájemným a zálohami zvlášť. Novou zálohu nastavíš ve smlouvě a už zapsané měsíce zůstanou na původní částce. Roční vyúčtování služeb z Housia ti rovnou ukáže i doporučenou novou zálohu. Oznámení nájemníkovi ale posíláš sám, Housio nájemníkům nic nerozesílá.
+
+## Časté dotazy
+
+**Můžu zvýšit zálohy na služby bez souhlasu nájemníka?**
+
+Ano. Podle § 4 odst. 4 zákona č. 67/2013 Sb. může poskytovatel služeb změnit měsíční zálohu v míře odpovídající změně ceny služby nebo z jiných oprávněných důvodů, třeba při změně rozsahu služby. Změnu musíš nájemníkovi písemně oznámit a řádně odůvodnit.
+
+**Od kdy platí nová výše zálohy?**
+
+Nejdříve od prvního dne měsíce, který následuje po doručení písemného oznámení. Když nájemník dostane oznámení 20. ledna, může nová záloha platit nejdřív od 1. února. Zpětně zálohu zvýšit nejde.
+
+**Co když změnu záloh neodůvodním?**
+
+Pak ke zvýšení nedojde, zákon to říká výslovně. Nájemník dál platí původní zálohu. Odůvodnění proto napiš konkrétně: o kolik zdražil dodavatel nebo co ukázalo vyúčtování, nejlépe s čísly.
+
+**Musím zálohy měnit kvůli zdražení regulované složky energií od ledna 2027?**
+
+Nemusíš. Regulovaná složka elektřiny roste v průměru o 2,8 % a u plynu o 3,6 %, celkovou cenu ale ovlivňuje i ceník dodavatele. Když zálohy za rok 2026 jen tak tak stačily, je rozumné je upravit. Když vyšel přeplatek, často stačí nechat je, jak jsou.
+
+**Můžu zálohy i snížit?**
+
+Ano, a když vyúčtování ukáže velký přeplatek, je to fér vůči nájemníkovi. Zálohy mají odpovídat předpokládaným nákladům, nemají to být nucené úspory. Snížení oznam stejně jako zvýšení, písemně a s důvodem.
+
+Opřeno o: zákon č. 67/2013 Sb., § 3, § 4, § 7, § 8 a § 12 · Energetický regulační úřad, cenová rozhodnutí na rok 2027 (tisková zpráva z prosince 2026)
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 
 ---
 
@@ -2632,6 +3742,442 @@ Pokud smlouva odkazuje na nařízení vlády, platí nové limity automaticky. P
 Pronajímatel. Nařízení opravy radiátorů a rozvodů ústředního topení výslovně z drobných oprav vyjímá, takže je nájemník neplatí bez ohledu na částku.
 
 Opřeno o: § 2257 občanského zákoníku · nařízení vlády č. 308/2015 Sb., ve znění nařízení č. 493/2025 Sb. (účinné od 1. 1. 2026)
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Nájemník hlásí závadu: co musíš opravit, do kdy a co zaplatí on
+
+Adresa: https://www.housio.app/blog/zavady-a-opravy
+Téma: Provoz a povinnosti
+Shrnutí: Teče bojler, nejde topení, praskla dlažba. Kdo opravu zařídí, kdo ji zaplatí a jak rychle musíš jednat. Co říká občanský zákoník o udržovací povinnosti, slevě z nájemného, havárii a vstupu do bytu a jak si to celé zdokumentovat.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Telefon v sobotu večer: „Teče nám bojler.“ Nebo e-mail v pondělí: „Nejde zásuvka v kuchyni.“ Závady k pronajímání patří a nedá se jim vyhnout. Dá se ale předem vědět, co je tvoje starost a co nájemníkova, jak rychle musíš jednat a co se stane, když nebudeš.
+
+Co si z toho odnést
+
+- Byt a dům udržuješ ve stavu způsobilém k užívání ty. Nájemník platí jen běžnou údržbu a drobné opravy.
+- Nájemník musí závadu nahlásit: naléhavou ihned, ostatní bez zbytečného odkladu.
+- Opravit musíš v přiměřené době. Když to neuděláš, může si nájemník opravit sám na tvůj účet nebo chtít slevu.
+- Co nájemník rozbil, opraví on, nebo to opravíš ty na jeho náklady.
+
+## Kdo co opravuje
+
+Pravidlo je v § 2257 občanského zákoníku. Pronajímatel udržuje po dobu nájmu byt a dům ve stavu způsobilém k užívání. Nájemník provádí a hradí pouze běžnou údržbu a drobné opravy související s užíváním bytu. Všechno ostatní je tvoje.
+
+| Kdo | Co | Příklady |
+| --- | --- | --- |
+| Nájemník | běžná údržba | malování, čištění odpadů, výměna baterie v hlásiči kouře, čištění digestoře |
+| Nájemník | drobné opravy podle výčtu v nařízení | kliky, zámky, vypínače, zásuvky, sifony, baterie a sprchy |
+| Nájemník | ostatní opravy do 1 500 Kč | oprava myčky nebo pračky, pokud stojí do limitu |
+| Ty | všechno nad to | výměna bojleru, oprava rozvodů, radiátory, okna, oprava nad 1 500 Kč |
+| Ty | drobné opravy nad roční strop | co přesáhne 150 Kč na m² podlahové plochy za rok |
+
+Limity platí od 1. 1. 2026 podle nařízení vlády č. 308/2015 Sb. ve znění novely č. 493/2025 Sb. Co přesně je drobná oprava, jak se počítá roční strop a proč radiátory nikdy nejdou za nájemníkem, rozebíráme v článku o drobných opravách.
+
+Na tohle pozor
+
+Smlouvou si víc na nájemníka nepřehodíš. K ujednáním, která zkracují práva nájemce bytu, se nepřihlíží (§ 2235 odst. 1). Věta „nájemce hradí veškeré opravy“ tedy neplatí a opravy nad zákonný rámec platíš dál ty.
+
+## Jak a kdy má nájemník závadu nahlásit
+
+Povinnost hlásit závady má nájemník ze zákona (§ 2264 odst. 1):
+
+- poškození nebo vadu, kterou je třeba odstranit bez prodlení, oznámí ihned. Typicky teče voda, uniká plyn, jiskří elektřina,
+- jinou vadu, která brání obvyklému bydlení, oznámí bez zbytečného odkladu.
+
+U naléhavé vady má nájemník navíc udělat, co se od něj dá rozumně čekat, aby nevznikla další škoda: zavřít vodu, vypnout jistič. Účelně vynaložené náklady mu nahradíš, ledaže závadu způsobil on sám (§ 2264 odst. 2).
+
+Pozdní nahlášení má pro nájemníka následky. Kdo vadu neoznámí bez zbytečného odkladu poté, co ji při řádné péči mohl zjistit, nemá právo na náhradu nákladů. A když ji pak opraví sám, nemá právo ani na slevu z nájemného (§ 2265 odst. 3).
+
+Zákon nepředepisuje, jakou formou se má vada hlásit. Do smlouvy si proto napiš, kam a jak: e-mail s fotkou pro běžné závady, telefon pro havárie. Díky tomu se dá později doložit, kdy ses o závadě dozvěděl.
+
+## Do kdy musíš opravit
+
+Pronajímatel odstraní poškození nebo vadu „v přiměřené době“ poté, co mu ji nájemník oznámil (§ 2265 odst. 1). Pevnou lhůtu ve dnech zákon nedává. Přiměřenost se posuzuje podle toho, jak moc závada bydlení omezuje a jak rychle se dá rozumně opravit.
+
+| Závada | Rozumná reakce |
+| --- | --- |
+| Únik vody, plynu, nefunkční elektřina v celém bytě | hned, ještě ten den |
+| Nejde topení nebo teplá voda v zimě | během dní, ne týdnů |
+| Rozbitá lednice, pračka, nefunkční sporák | v řádu dnů až nižších týdnů |
+| Kosmetická vada, prasklá dlaždice, drhnoucí okno | klidně v řádu týdnů, po domluvě |
+
+Tabulka je praktické vodítko, ne zákonná norma. Když řemeslník nemá termín nebo se čeká na díl, napiš to nájemníkovi. Přiměřenost hodnotí soud podle okolností a doložená snaha o rychlou opravu hraje pro tebe.
+
+### Nezbytné opravy musí nájemník strpět
+
+Opravu, kterou nejde odložit na dobu po skončení nájmu, musí nájemník strpět, i když mu způsobí obtíže (§ 2210 odst. 1). Trvá-li ale nepřiměřeně dlouho nebo ztěžuje užívání nad obvyklou míru, má nájemník právo na slevu z nájemného podle doby a rozsahu opravy (§ 2210 odst. 2). Výměna koupelny na tři týdny tak bez slevy obvykle neprojde.
+
+## Když neopravíš: oprava nájemníkem a sleva
+
+Neodstraníš-li vadu bez zbytečného odkladu a řádně, může ji nájemník odstranit sám a žádat náhradu odůvodněných nákladů, případně slevu z nájemného. To neplatí, když vada není podstatná (§ 2265 odst. 2).
+
+- Započtení proti nájemnému. Co nájemník po tobě žádá, si může započíst proti nájemnému, nejvýš do výše nájemného za jeden měsíc (§ 2208 odst. 2). Nečekej tedy, že ti po neřešené závadě přijde celé nájemné.
+- Šestiměsíční lhůta. Nárok musí nájemník uplatnit do šesti měsíců od chvíle, kdy vadu zjistil nebo mohl zjistit. Když ho uplatní později a ty to namítneš, soud mu ho nepřizná (§ 2208 odst. 3).
+- Výpověď bez výpovědní doby. Když vadu neodstraníš ani v dodatečné lhůtě, nájemník ji nezpůsobil a jde o hrubé porušení tvých povinností, může nájem vypovědět bez výpovědní doby (§ 2266).
+
+Spočítáno na příkladu
+
+Nájemník v listopadu nahlásí, že nefunguje bojler. Ty ho dva týdny odkládáš. Nájemník zavolá instalatéra, oprava stojí 4 800 Kč a do nájmu 15 000 Kč zaplatí jen 10 200 Kč s vysvětlením, že si opravu započetl. Oprava je nad 1 500 Kč a bojler není drobnou opravou podle výčtu, takže jde za tebou. Nájemník oznámil včas a ty jsi nekonal. Započtení je v pořádku a spor bys nejspíš prohrál.
+
+Sleva z nájemného nemá v zákoně pevné procento. Rozhoduje, jak moc a jak dlouho vada bydlení omezuje. Nejlevnější je se na ní domluvit sám a mít dohodu písemně, třeba v e-mailu.
+
+## Havárie a vstup do bytu
+
+Běžně musíš prohlídku nebo opravu nájemníkovi oznámit předem v přiměřené době. Pak ti musí v nezbytném rozsahu umožnit prohlídku i přístup kvůli opravě nebo údržbě (§ 2219 odst. 1). Předchozí oznámení se nevyžaduje, když je nezbytné zabránit škodě nebo hrozí nebezpečí z prodlení. Pokud opravy způsobí nájemníkovi víc než nepodstatné obtíže, má právo na slevu (§ 2219 odst. 2).
+
+- Volej nájemníka. I když oznámení není potřeba, jeho přítomnost je pro obě strany nejbezpečnější.
+- Pokud nejde zastihnout a z bytu teče voda nebo je cítit plyn, volej hasiče nebo pohotovost dodavatele.
+- Když do bytu jdeš sám, vezmi si svědka, třeba souseda, a jen v nezbytném rozsahu.
+- Všechno nafoť a nájemníkovi hned napiš, co se stalo, kdy jsi v bytě byl a co jsi udělal.
+
+Mimo havárii do bytu bez nájemníkova souhlasu nechoď, ani když máš klíče. Byt je po dobu nájmu jeho domovem. Pomáhá i § 2269: když má nájemník být pryč déle než dva měsíce a byt bude obtížně dostupný, musí ti to oznámit a určit osobu, která v nutném případě zajistí vstup. Když nikoho neurčí, je touto osobou pronajímatel.
+
+U havárie se vyplatí podívat do pojištění nemovitosti. Vytopení souseda nebo prasklé potrubí často kryje, ale pojišťovna bude chtít fotky a rychlé nahlášení.
+
+## Když závadu způsobil nájemník
+
+Rozbité umyvadlo po pádu flakonu, vypálená díra v lince, ucpaný odpad od tuku. To nejsou vady, které máš opravit ty. Poškození, za které odpovídá nájemník, má odstranit on. Když to neudělá, odstraníš ho ty na jeho náklady (§ 2267).
+
+- Nejdřív nájemníka písemně vyzvi, ať poškození odstraní, a dej mu rozumnou lhůtu.
+- Když nekoná, nech opravu udělat a pošli mu fakturu s výzvou k úhradě.
+- Co nezaplatí, si můžeš při skončení nájmu započíst z jistoty. Víc v článku o jistotě a jejím vracení.
+
+Pozor na rozdíl mezi poškozením a běžným opotřebením. Doslouží-li pračka po deseti letech, nájemník za to nemůže a novou kupuješ ty. Kdo za závadu může, se ve sporu dokazuje. Bez fotek ze stavu bytu při nastěhování je to tvrzení proti tvrzení.
+
+## Komunikace a dokumentace
+
+Většina sporů o opravy nevzniká kvůli penězům, ale kvůli tomu, že si strany jinak pamatují, kdo co kdy řekl. Pár návyků, které ti ušetří nervy:
+
+- Odpověz hned, i když ještě nemáš řešení. „Díky, mám to, zítra volám instalatéra“ je doklad, že konáš.
+- Domlouvej termíny písemně. SMS nebo e-mail s datem a časem příchodu řemeslníka splní oznámení předem podle § 2219.
+- Schovávej faktury a fotky před a po opravě. Hodí se ve sporu o kauci i u daní, protože opravy, které platíš ty, jsou při uplatnění skutečných výdajů daňově uznatelné. Víc v článku o daních z pronájmu.
+- U drobných oprav hlídej roční strop. Když nájemník platí třetí drobnou opravu za rok, potřebuješ vědět, kolik už zaplatil.
+- Opakující se závadu řeš u kořene. Třetí oprava stejného bojleru za rok je signál k výměně, ne k další opravě.
+
+Postup při hlášení vad, přístup do bytu a drobné opravy si dej do smlouvy. Co dalšího v ní nesmí chybět, najdeš v článku o nájemní smlouvě. Specifickou kapitolou závad je plíseň, té se věnujeme v článku Plíseň v pronajatém bytě.
+
+V Housiu
+
+V Housiu si ke každému bytu zapisuješ výdaje s fakturou a kategorií, takže víš, kolik tě opravy stály. K nemovitosti si ukládáš dokumenty a poznámky s úkoly, třeba „objednat kominíka“, a v záložce revize vidíš, kdy je potřeba další kontrola.
+
+## Časté dotazy
+
+**Do kdy musí pronajímatel opravit závadu v bytě?**
+
+Zákon pevnou lhůtu nestanoví. Pronajímatel odstraní vadu „v přiměřené době“ poté, co mu ji nájemník oznámil. Co je přiměřené, záleží na závadě: nefunkční topení v lednu jinak než prasklá dlaždice na balkoně.
+
+**Může si nájemník závadu opravit sám a poslat mi fakturu?**
+
+Ano, pokud mu ji pronajímatel po oznámení neodstranil bez zbytečného odkladu a řádně. Pak může vadu odstranit sám a chtít náhradu odůvodněných nákladů nebo slevu z nájemného. Neplatí to u nepodstatných vad a u vad, které nájemník neoznámil včas.
+
+**Smí si nájemník opravu strhnout z nájemného?**
+
+Může si nárok započíst proti nájemnému, nejvýš do výše jednoho měsíčního nájmu. Nárok musí uplatnit do šesti měsíců od chvíle, kdy vadu zjistil nebo mohl zjistit, jinak mu ho soud na námitku pronajímatele nepřizná.
+
+**Můžu při havárii vejít do bytu bez nájemníka?**
+
+Zákon říká, že předchozí oznámení se nevyžaduje, když je nezbytné zabránit škodě nebo hrozí nebezpečí z prodlení. I tak se snaž nájemníka zastihnout a do bytu jdi ideálně se svědkem. Při vážné havárii volej hasiče.
+
+**Kdo platí opravu, kterou způsobil nájemník?**
+
+Nájemník. Poškození, za které odpovídá, má odstranit sám. Když to neudělá, odstraní ho pronajímatel na náklady nájemníka. Nezaplacenou částku si pronajímatel může při skončení nájmu započíst z jistoty.
+
+Opřeno o: § 2208, § 2210, § 2219, § 2235, § 2257, § 2264 až § 2267 a § 2269 občanského zákoníku (zákon č. 89/2012 Sb.) · nařízení vlády č. 308/2015 Sb., ve znění nařízení č. 493/2025 Sb.
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Plíseň v pronajatém bytě: kdo za ni může a jak to řešit
+
+Adresa: https://www.housio.app/blog/plisen-v-byte
+Téma: Provoz a povinnosti
+Shrnutí: Plíseň je jeden z nejčastějších sporů mezi pronajímatelem a nájemníkem. Jednou za ni může dům, jindy způsob bydlení. Jak poznat, o který případ jde, co říká zákon, jak plíseň zdokumentovat a jak se vyhnout sporu o kauci.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Nájemník pošle fotku černého rohu v ložnici a ptá se, kdy to přijdeš opravit. Ty si pomyslíš, že by stačilo víc větrat. Kdo má pravdu? Někdy on, někdy ty a často trochu oba. Plíseň není otázka názoru, ale příčiny. A tu je potřeba zjistit dřív, než se začnete hádat o peníze.
+
+Co si z toho odnést
+
+- Plíseň z vady bytu nebo domu (zatékání, netěsná okna, tepelný most) jde za tebou.
+- Plíseň ze špatného užívání (málo větrání a topení, sušení prádla) jde za nájemníkem.
+- Nájemník musí vadu oznámit bez zbytečného odkladu, jinak přichází o náhradu nákladů a případně i o slevu.
+- Bez fotek a předávacího protokolu prohraješ každý spor o kauci.
+
+## Odkud se plíseň bere
+
+Plíseň potřebuje vlhkost. Ta se do bytu dostane dvěma cestami: zvenku, kvůli stavu domu, nebo zevnitř, kvůli tomu, jak se v bytě žije. Veřejný ochránce práv to ve svém letáku shrnuje stejně: příčinou bývají stavební závady i nesprávné užívání bytu.
+
+| Vada bytu nebo domu | Způsob užívání |
+| --- | --- |
+| zatékání střechou, balkonem nebo od souseda | málo větrání, hlavně v zimě |
+| netěsnosti kolem oken, netěsné potrubí | nedostatečné vytápění, vypnuté topení v části bytu |
+| tepelné mosty, špatná izolace domu | sušení prádla v bytě bez větrání |
+| vlhké zdivo, porušená izolace základů | nábytek natěsno u studené obvodové zdi |
+| nefunkční odvětrání koupelny | vaření a sprchování bez odvětrání |
+
+Pár vodítek, která pomůžou příčinu odhadnout ještě před odborníkem:
+
+- Kde plíseň je. Roh obvodové zdi, ostění oken nebo místo pod stropem v posledním patře ukazují spíš na tepelný most nebo zatékání. Plíseň za skříní nebo na místech, kde se suší prádlo, ukazuje spíš na užívání.
+- Jestli byla v bytě i dřív. Když se objevuje u každého nájemníka na stejném místě, je problém nejspíš v domě.
+- Jestli se změnilo něco v bytě. Nová plastová okna bez větrání nebo utěsněné větrací mřížky umí z dříve suchého bytu udělat vlhký.
+- Jak v bytě bydlí. Čtyři lidé v 1+kk se sušákem v obýváku vytvoří vlhkosti víc než jeden člověk, který chodí jen spát.
+
+## Kdo za ni odpovídá
+
+Základ je v § 2257 občanského zákoníku. Pronajímatel udržuje po dobu nájmu byt a dům ve stavu způsobilém k užívání. Nájemník provádí a hradí jen běžnou údržbu a drobné opravy související s užíváním bytu.
+
+### Plíseň z vady bytu nebo domu
+
+Když plíseň způsobuje zatékání, tepelný most nebo netěsné okno, jde o vadu, kterou máš odstranit ty, a to v přiměřené době poté, co ti ji nájemník oznámil (§ 2265 odst. 1). Pokud je příčina ve společných částech domu, třeba ve střeše nebo fasádě, vůči nájemníkovi za ni pořád odpovídáš ty. Opravu ale musíš prosadit u společenství vlastníků nebo správce domu.
+
+### Plíseň ze špatného užívání
+
+Nájemník má byt užívat řádně v souladu se smlouvou (§ 2255). Když plíseň vznikla tím, že byt nevětral a netopil, jde o poškození, za které odpovídá on. Má ho odstranit sám. Když to neudělá, odstraníš ho ty na jeho náklady (§ 2267).
+
+Na tohle pozor
+
+Hodně případů je napůl. Byt má slabší místo u okna a nájemník k tomu málo větrá. Plíseň by bez jednoho ani druhého nevznikla. Tady se vyplatí spíš dohoda než spor: ty opravíš slabé místo, nájemník upraví větrání a náklady na vymalování si rozdělíte.
+
+## Nájemník musí plíseň nahlásit
+
+Povinnost oznámit vadu má nájemník přímo ze zákona (§ 2264 odst. 1):
+
+- vadu, kterou je potřeba odstranit bez prodlení, třeba zatékání, oznámí ihned,
+- jinou vadu, která brání obvyklému bydlení, oznámí bez zbytečného odkladu.
+
+U zatékání má navíc udělat to, co se dá rozumně čekat, aby nevznikla další škoda. Třeba dát pod kapající strop kbelík a zavolat ti. Náklady na to mu nahradíš, pokud vadu nezpůsobil sám (§ 2264 odst. 2).
+
+Co když nájemník mlčí? Pokud vadu neoznámil bez zbytečného odkladu poté, co ji při řádné péči mohl zjistit, nemá právo na náhradu nákladů. A když ji pak odstraní sám, nemá právo ani na slevu z nájemného (§ 2265 odst. 3). Plíseň, která se rok potichu rozlézala po stěně, tak jde aspoň zčásti za ním, i když její příčinou byla vada domu.
+
+## Jak plíseň zdokumentovat
+
+Spor o plíseň se rozhoduje podle toho, kdo má lepší podklady. Jakmile se o plísni dozvíš:
+
+- Domluv si prohlídku. Když ji oznámíš předem v přiměřené době, nájemník ti ji musí v nezbytném rozsahu umožnit, stejně jako přístup kvůli opravě (§ 2219 odst. 1).
+- Fotografuj s datem. Celek místnosti, aby bylo vidět, kde plíseň je, a detail s něčím pro měřítko. Vyfoť i okolí: sušák, nábytek u zdi, stav oken, větrací mřížky.
+- Změř vlhkost. Obyčejný pokojový vlhkoměr nic nedokazuje sám o sobě, ale opakované měření ve stejném čase dá obrázek, jak se v bytě žije.
+- Zapiš, co jste si řekli. Stručný e-mail po prohlídce: co jsi viděl, co uděláš ty, co má udělat nájemník a do kdy. Písemná stopa je víc než sebelepší vzpomínka.
+- U opakované plísně přizvi odborníka. Stavebně technický průzkum nebo termovizní snímek ukáže tepelné mosty a zatékání. Stojí peníze, ale ve sporu má větší váhu než tvoje fotka i nájemníkovo tvrzení.
+
+Nejcennější dokument ale vzniká dřív, než nějaká plíseň je. Je to předávací protokol s fotkami z nastěhování. Když v něm máš čisté rohy a suché ostění, máš důkaz, v jakém stavu byt nájemník převzal.
+
+## Sleva z nájemného a oprava na tvůj účet
+
+Když jde o vadu, kterou máš odstranit ty, a neodstraníš ji bez zbytečného odkladu a řádně, může ji nájemník odstranit sám a chtít náhradu odůvodněných nákladů, případně slevu z nájemného. To neplatí, pokud vada není podstatná (§ 2265 odst. 2).
+
+- Započtení. Nájemník si může to, co po tobě žádá, započíst proti nájemnému, nejvýš do výše jednoho měsíčního nájmu (§ 2208 odst. 2).
+- Šest měsíců. Nárok musí nájemník uplatnit do šesti měsíců od chvíle, kdy vadu zjistil nebo mohl zjistit. Pokud to nestihne a ty opožděné uplatnění namítneš, soud mu ho nepřizná (§ 2208 odst. 3).
+- Výše slevy. Zákon pro byty pevné procento nestanoví. Záleží na tom, jak moc vada bydlení omezuje: jinak plíseň v rohu koupelny, jinak neobyvatelná ložnice.
+- Krajní případ. Když vadu neodstraníš ani v dodatečné lhůtě a jde o hrubé porušení tvých povinností, může nájemník vypovědět nájem bez výpovědní doby (§ 2266).
+
+Spočítáno na příkladu
+
+Nájemné je 16 000 Kč. V lednu nájemník nahlásí plíseň v ložnici pod střechou, protože zatéká. Na opravu střechy čekáš tři měsíce na SVJ a ložnice se mezitím skoro nedá používat. Rozumná dohoda je třeba sleva 2 000 Kč měsíčně do opravy, tedy 6 000 Kč. Dohodnout se a mít to v e-mailu vyjde levněji než čekat, jestli si nájemník nezačne sám strhávat z nájemného.
+
+## Plíseň a spor o kauci
+
+Při skončení nájmu vracíš jistotu a započítáš si z ní, co ti nájemník z nájmu dluží (§ 2254 odst. 2). Nájemník ti má byt vrátit ve stavu, v jakém ho převzal, s výjimkou běžného opotřebení a vad, které jsi měl odstranit ty (§ 2293 odst. 1).
+
+Z toho plynou dvě pravidla:
+
+- Plíseň z vady domu z kauce nestrhneš. To je vada, kterou máš odstranit ty, a zákon ji výslovně vyjímá.
+- Plíseň ze zanedbaného větrání strhnout můžeš, ale jen pokud umíš doložit tři věci: že při nastěhování nebyla, že vznikla užíváním a kolik stálo její odstranění. Tedy protokol s fotkami, záznam z prohlídky a fakturu.
+
+Zašlá malba po letech bydlení je běžné opotřebení. Plíseň, kterou nájemník roky neřešil a nenahlásil, už ne. Podrobně o tom, co a jak z kauce strhávat, píšeme v článku o jistotě.
+
+## Prevence a co napsat do smlouvy
+
+### Co můžeš udělat ty
+
+- Nech zkontrolovat a opravit známá slabá místa dřív, než se nastěhuje další nájemník.
+- Hlídej odvětrání koupelny a kuchyně. Funkční ventilátor je levnější než nové malování.
+- U nových oken počítej s tím, že byt bude potřebovat víc větrat, a řekni to nájemníkovi.
+- Při předání bytu nájemníkovi ukaž, kde jsou rizikové kouty, a dej mu jednoduché pokyny k větrání a topení.
+
+### Co dát do smlouvy
+
+- Jak byt užívat. Pravidelné větrání, vytápění všech místností v topné sezóně, nesušit prádlo bez větrání. Je to konkretizace řádného užívání, ne nová povinnost navíc.
+- Jak a kam hlásit vady. Třeba e-mailem s fotkou. Zákonná povinnost oznámit vadu platí i bez toho, ale dohodnutý kanál pomůže ve sporu doložit, kdy se o vadě mluvilo.
+- Přístup kvůli kontrole. Jak dlouho předem prohlídku ohlásíš. Zákonné pravidlo „v přiměřené době“ si tím zpřesníte.
+
+Smlouvou ale nepřeneseš na nájemníka odpovědnost za vady domu. K ujednáním, která zkracují práva nájemce bytu, se nepřihlíží (§ 2235 odst. 1). Věta „za plíseň odpovídá vždy nájemce“ ti tak u soudu nepomůže. Co dalšího do smlouvy patří, najdeš v článku o nájemní smlouvě.
+
+V Housiu
+
+V Housiu si k nemovitosti ukládáš dokumenty a poznámky, takže předávací protokol, fotky z prohlídky i posudek máš na jednom místě. Faktury za odstranění plísně zapíšeš do výdajů ke konkrétnímu bytu a při skončení nájmu v Housiu připravíš vyúčtování kauce.
+
+## Časté dotazy
+
+**Kdo platí odstranění plísně v nájemním bytě?**
+
+Záleží na příčině. Když plíseň vznikla kvůli vadě bytu nebo domu, třeba zatékání, netěsným oknům nebo tepelnému mostu, odstraňuje ji pronajímatel. Když vznikla špatným užíváním, typicky málo větraným a málo vytápěným bytem, nese následky nájemník.
+
+**Může nájemník kvůli plísni požadovat slevu z nájemného?**
+
+Ano, pokud jde o podstatnou vadu, kterou má odstranit pronajímatel, nájemník ji včas oznámil a pronajímatel ji neodstranil bez zbytečného odkladu a řádně. Když nájemník vadu neoznámil bez zbytečného odkladu, nárok na náhradu nákladů ztrácí.
+
+**Můžu si za plíseň strhnout peníze z kauce?**
+
+Jen když za plíseň odpovídá nájemník a vznikla tím škoda nad rámec běžného opotřebení. Musíš to umět doložit, ideálně předávacím protokolem s fotkami z nastěhování a ze stěhování. Plíseň z vady domu z kauce strhnout nejde.
+
+**Co když za plíseň může vada ve společných částech domu?**
+
+Vůči nájemníkovi ji řešíš ty, protože ty mu odpovídáš za stav bytu. Opravu střechy, fasády nebo stoupaček ale musíš prosadit u společenství vlastníků nebo správce domu. Upozorni je písemně a přilož fotky.
+
+**Stačí plíseň jen přetřít protiplísňovou barvou?**
+
+Jako první pomoc ano, jako řešení ne. Když příčina trvá, plíseň se vrátí. Nejdřív zjisti, odkud vlhkost jde, a teprve potom opravuj a maluj. U opakované plísně se vyplatí nechat ji posoudit odborníkem.
+
+Opřeno o: § 2208, § 2219, § 2254, § 2257, § 2264, § 2265, § 2267 a § 2293 občanského zákoníku (zákon č. 89/2012 Sb.) · leták veřejného ochránce práv „Plíseň v bytě a jiné (stavební) závady“
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Pojištění pronajímaného bytu: nemovitost, vybavení a odpovědnost
+
+Adresa: https://www.housio.app/blog/pojisteni-pronajimaneho-bytu
+Téma: Provoz a povinnosti
+Shrnutí: Co pojišťuje SVJ a co musíš ty, proč pojišťovně říct o pronájmu, jak funguje odpovědnost z vlastnictví, co můžeš chtít po nájemníkovi, jestli jde pojistit neplacení nájmu a jak pojistku včas vypovědět.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+U vlastního bytu stačí jedna pojistka a trocha štěstí. U pronajímaného bytu bydlí někdo jiný, tvoje vybavení používá cizí člověk a když z bytu vyteče voda k sousedům, ptají se tebe. Pojištění tu nejde vyřešit jednou smlouvou. Je potřeba vědět, co kryje dům, co ty a co nájemník, a kde mezi tím zůstávají díry.
+
+Co si z toho odnést
+
+- Pojistka SVJ chrání hlavně dům a společné části. Byt zevnitř, vybavení a odpovědnost si řeš sám.
+- Pojišťovně řekni, že byt pronajímáš. Jinak riskuješ výpověď nebo nižší plnění.
+- Pojištění odpovědnosti z vlastnictví nemovitosti kryje škody, které byt způsobí ostatním.
+- Pojištění odpovědnosti po nájemníkovi chtít můžeš, ale hlídej, že ho opravdu má.
+- Pojistku vypovíš nejčastěji k výročí. Výpověď musí dojít aspoň šest týdnů předem.
+
+## Co pojišťuje dům a co ty
+
+V bytovém domě se SVJ stará o pojištění domu. Nařízení o správě domu ho výslovně uvádí mezi smlouvami, které osoba odpovědná za správu domu uzavírá § 10 odst. 1 NV 366/2013 Sb.. Platíš ho ve svých příspěvcích na správu domu. Co přesně kryje, ale určuje konkrétní pojistná smlouva, a ta se dům od domu liší.
+
+| Co | Obvykle pojišťuje | Poznámka |
+| --- | --- | --- |
+| Střecha, fasáda, chodby, výtah, společné rozvody | SVJ (pojištění domu) | platíš v příspěvcích na správu |
+| Byt zevnitř: podlahy, obklady, vnitřní dveře, vestavěné věci | ty, pojištěním bytové jednotky | záleží na pojistce SVJ, ověř |
+| Tvoje vybavení: kuchyňská linka, spotřebiče, nábytek | ty, pojištěním domácnosti nebo vybavení | pojistka SVJ ho kryté mít nemusí |
+| Škody, které byt způsobí sousedům | ty, pojištěním odpovědnosti z vlastnictví | vytopení, požár, pád věci |
+| Věci nájemníka a jeho odpovědnost | nájemník | tvoje pojistka na ně nedosáhne |
+
+Pojistnou smlouvu domu si vyžádej od výboru nebo správce. Hledej v ní, jestli pojišťuje celý dům včetně jednotek, nebo jen společné části, na jakou hodnotu a jaká je spoluúčast. Teprve pak víš, co máš pojistit sám. V rodinném domě nebo u bytu mimo SVJ je všechno na tobě.
+
+## Pojištění bytu a vybavení
+
+Pojištění bytové jednotky kryje stavební součásti bytu: zdi, podlahy, okna, dveře, rozvody v bytě. Pojištění domácnosti nebo vybavení kryje movité věci. U pronájmu jde o to, co v bytě nechává pronajímatel: spotřebiče, nábytek, kuchyň. Kde přesně je hranice, určují pojistné podmínky. Kuchyňská linka může být jednou stavební součástí, jindy vybavením.
+
+### Řekni, že pronajímáš
+
+Pojišťovny se na pronájem ptají, protože mění riziko. Byt pojištěný jako vlastní bydlení a pak pronajatý je přesně případ, kdy se změnily okolnosti uvedené ve smlouvě. Zákon ukládá takovou změnu oznámit bez zbytečného odkladu § 2790 OZ. Když to neuděláš, může pojišťovna pojištění vypovědět a při škodě snížit plnění § 2793 OZ.
+
+Na tohle pozor
+
+Projdi si pojistné podmínky i z druhé strany: některé pojistky domácnosti počítají s tím, že v bytě bydlíš ty. Dlouhodobě pronajatý byt pak nemusí splňovat podmínky, na které byla smlouva postavená. Zeptej se pojišťovny písemně a odpověď si schovej.
+
+### Podpojištění
+
+Pojistná částka má odpovídat tomu, kolik by stálo byt opravit nebo vybavení koupit znovu. Když je nižší, pojišťovna sníží plnění ve stejném poměru § 2854 OZ, pokud smlouva neříká jinak.
+
+Spočítáno na příkladu
+
+Vybavení bytu má dnes hodnotu 400 000 Kč, ale pojištěné je na 200 000 Kč, protože to tak bylo nastavené před deseti lety. Při požáru vznikne škoda 100 000 Kč. Pojištění kryje polovinu hodnoty, a tak pojišťovna zaplatí 50 000 Kč. Zbytek jde za tebou, přestože škoda byla hluboko pod pojistnou částkou.
+
+Pojistnou částku si proto zkontroluj při každém výročí, po rekonstrukci a po větším nákupu vybavení. Některé smlouvy mají automatickou indexaci nebo ujednání, že se podpojištění neuplatní. Stojí za to vědět, jestli je ta tvoje má.
+
+## Odpovědnost pronajímatele
+
+Pojištění odpovědnosti z vlastnictví nemovitosti kryje škodu, kterou tvůj byt způsobí někomu jinému. Typicky praskne přívod vody a vyteče to o patro níž, oheň z bytu se rozšíří k sousedům nebo upadne kus balkonu. Jako vlastník za stav bytu odpovídáš, i když v něm nebydlíš.
+
+- Nejde o odpovědnost v běžném životě. Ta kryje, co způsobíš ty jako člověk. U pronájmu potřebuješ odpovědnost z vlastnictví té konkrétní nemovitosti. Často se sjednává jako součást pojištění bytu, ale ne automaticky.
+- Limit plnění. Vytopení několika bytů nebo škoda na zdraví se rychle dostane do milionů. Nízký limit je falešná úspora.
+- Škodu z bytu způsobenou nájemníkem řeší primárně jeho pojištění odpovědnosti. Jestli plní i tvoje, záleží na tom, kdo za škodu odpovídá. Proto se vyplatí mít pojištěné obě strany.
+
+Pojišťovna při škodě často chce vidět, že bylo zařízení v pořádku. Revizní zprávy plynu a elektřiny se tu hodí. Které jsou povinné, je v článku o povinných revizích.
+
+## Pojištění nájemníka ve smlouvě
+
+Nájemník si pojišťuje své věci, tedy domácnost, a svou odpovědnost. Tvoje pojistka na jeho věci nedosáhne a jeho pojistka nekryje tvoje vybavení, pokud nemá zvlášť sjednané pojištění odpovědnosti za škodu na pronajatých věcech. To ale nabízí jen část pojišťoven.
+
+### Můžeš pojištění po nájemníkovi chtít?
+
+Zákon tuhle povinnost neupravuje. Ujednání ve smlouvě, že si nájemník sjedná pojištění odpovědnosti a na požádání ho doloží, je v praxi běžné. Například právníci dTestu ho považují za přiměřené, protože pojištění je i v zájmu nájemníka. Soudní praxe k tomu ustálená není a k ujednání, které nájemníkovi ukládá zjevně nepřiměřenou povinnost, se nepřihlíží § 2239 OZ. Proto:
+
+- formuluj to věcně: pojištění odpovědnosti za škodu s rozumným limitem a doložení na požádání,
+- neváž na to přísné sankce, spor by se pak točil právě kolem přiměřenosti,
+- doklad chtěj při podpisu a pak třeba jednou ročně, pojistku jde kdykoli zrušit nebo přestat platit,
+- počítej s tím, že běžné opotřebení ani úmyslné škody pojištění nekryje.
+
+Pojištění nájemníka nenahrazuje kauci ani tvoje vlastní pojištění. Je to další vrstva. Jak smlouvu postavit celou, najdeš v článku o nájemní smlouvě.
+
+## Dá se pojistit neplacení nájmu?
+
+Na českém trhu se setkáš s připojištěním ztráty nájemného. Podle veřejně dostupných pojistných podmínek ale kryje situaci, kdy byt po pojištěné škodě, třeba požáru nebo vytopení, nejde užívat a ty přicházíš o nájem. Plní obvykle za omezený počet měsíců nebo do limitu. Na nájemníka, který prostě přestane platit, se podle nich nevztahuje.
+
+Běžně dostupné pojištění proti neplatičům pro malé pronajímatele jsme nenašli. Když ti ho někdo nabízí, přečti si podmínky: co je pojistná událost, po kolika měsících plní, jaká je čekací doba a co musíš sám udělat, než pojišťovna zaplatí. Proti neplacení tě spolehlivěji chrání prověření nájemníka, kauce a rychlá reakce. Co dělat, když už nájemník neplatí, je v článku o neplatícím nájemníkovi.
+
+## Výročí, změna a výpověď pojistky
+
+Pojistku na dobu neurčitou s ročním pojistným nejde vypovědět kdykoli. Zákon dává tyhle možnosti:
+
+| Kdy | Jak | Kdy pojištění skončí |
+| --- | --- | --- |
+| ke konci pojistného období (obvykle výročí) | výpověď doručená aspoň 6 týdnů předem | ke konci období; pozdě doručená až ke konci dalšího |
+| do 2 měsíců od uzavření smlouvy | výpověď | po 8 dnech |
+| do 3 měsíců od oznámení pojistné události | výpověď | po 1 měsíci |
+| kdykoli | dohoda s pojišťovnou | podle dohody |
+
+Vychází to z § 2805 a 2807 OZ. Pojistka na dobu určitou s automatickým prodloužením se neprodlouží, když ji aspoň šest týdnů před koncem odmítneš § 2803 OZ. Konkrétní smlouva může mít další důvody, třeba při změně pojistného.
+
+Na tohle pozor
+
+Nová pojistka by měla začít platit nejpozději v den, kdy stará skončí. Byt bez pojištění i na týden je zbytečné riziko. Termín výpovědi si dej do kalendáře dva měsíce před výročím, ať máš čas srovnat nabídky.
+
+Když nezaplatíš pojistné, pojišťovna tě upomene a dá ti nejméně měsíc. Pak pojištění zanikne § 2804 OZ. Jako způsob, jak se pojistky zbavit, to nepoužívej: dlužné pojistné za uplynulé období zůstává a byt můžeš nechat nepojištěný dřív, než čekáš. Výročí se týká i odpovědnosti a domácnosti, každá pojistka může mít jiné.
+
+## Pojistné v daních
+
+Pokud u příjmů z nájmu uplatňuješ skutečné výdaje, je pojistné na pronajímaný byt, jeho vybavení a odpovědnost z jeho vlastnictví běžným výdajem. Schovej si pojistnou smlouvu a doklad o zaplacení. U 30% paušálu se pojistné zvlášť neuplatňuje, paušál pokrývá všechny výdaje.
+
+- Pojistka pro víc věcí najednou, třeba byt k pronájmu i vlastní bydlení nebo odpovědnost i v běžném životě: do výdajů patří jen část týkající se pronájmu. Jak ji určit, nech posoudit účetní.
+- Pojistné plnění: když ti pojišťovna za škodu na bytě zaplatila, pošli účetní kromě faktury za opravu i doklad o plnění, ať ví, jak s tím naložit.
+
+Víc o výdajích u pronájmu je v článku o daních z pronájmu a v hesle pojištění pronajímané nemovitosti.
+
+V Housiu
+
+V Housiu si ke každému bytu zapíšeš pojistky: která patří ke kterému bytu, kolik stojí ročně a kdy končí. V exportu do Excelu je pojištění na samostatném listu, takže ho máš po ruce i pro účetní.
+
+## Časté dotazy
+
+**Stačí pronajímanému bytu pojištění domu, které platí SVJ?**
+
+Většinou ne. Pojistka SVJ chrání hlavně dům a jeho společné části. Co je uvnitř bytu, tvoje vybavení a tvoje odpovědnost za škody sousedům tím automaticky kryté být nemusí. Rozsah zjistíš z pojistné smlouvy SVJ, kterou si můžeš vyžádat u výboru nebo správce.
+
+**Musím pojišťovně oznámit, že byt pronajímám?**
+
+Pokud se na to pojišťovna při sjednání ptala, nebo to ve smlouvě stojí, ano. Občanský zákoník ukládá oznámit bez zbytečného odkladu změnu okolností, které zvyšují pojistné riziko. Když to neoznámíš, může pojišťovna pojištění vypovědět nebo snížit plnění.
+
+**Můžu po nájemníkovi chtít, aby měl pojištění odpovědnosti?**
+
+Do smlouvy to dát můžeš a v praxi se to běžně dělá. Zákon to výslovně neřeší a soudní praxe k tomu není ustálená, takže to ber jako doplněk. Nájemník může pojistku později zrušit nebo nezaplatit, proto chtěj doklad nejen při podpisu, ale třeba jednou ročně.
+
+**Jak vypovědět pojištění bytu?**
+
+Nejčastěji ke konci pojistného období, typicky k výročí. Výpověď musí pojišťovně dojít aspoň šest týdnů předem, jinak pojištění trvá ještě další období. Dál jde vypovědět do dvou měsíců od uzavření smlouvy s osmidenní výpovědní dobou a do tří měsíců od oznámení pojistné události s měsíční.
+
+**Je pojištění pronajímaného bytu daňový výdaj?**
+
+Ano, pokud uplatňuješ skutečné výdaje. Pojistné na pronajímaný byt a jeho vybavení patří mezi běžné výdaje z pronájmu. U paušálu se nic navíc neuplatňuje, protože 30 % pokrývá všechny výdaje. Pojistku, která kryje i tvůj soukromý život, nech posoudit účetní.
+
+Opřeno o: § 2790 až 2793 a § 2803 až 2807 občanského zákoníku (změna pojistného rizika, zánik pojištění) · § 2854 občanského zákoníku (podpojištění) · § 10 odst. 1 nařízení vlády č. 366/2013 Sb., o úpravě některých záležitostí souvisejících se správou domu a pozemku · § 9 zákona č. 586/1992 Sb., o daních z příjmů
 
 Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 

@@ -25,6 +25,16 @@ import * as prehledVPronajmech from './prehled-v-pronajmech'
 import * as drobneOpravy from './drobne-opravy'
 import * as rozkazKVyklizeni from './rozkaz-k-vyklizeni'
 import * as uzaverkaRoku from './uzaverka-roku-pronajimatele'
+import * as vydajeZPronajmu from './vydaje-z-pronajmu'
+import * as coNelzeUctovat from './co-nelze-uctovat-najemnikovi'
+import * as plisenVByte from './plisen-v-byte'
+import * as zavadyAOpravy from './zavady-a-opravy'
+import * as zalohyNaSluzby from './zalohy-na-sluzby'
+import * as danZNemovitychVeci from './dan-z-nemovitych-veci'
+import * as podkladyProUcetni from './podklady-pro-ucetni'
+import * as pojisteniBytu from './pojisteni-pronajimaneho-bytu'
+import * as trvalyPobyt from './trvaly-pobyt-najemnika'
+import * as garanceNajemneho from './garance-najemneho'
 
 // Prurvodce pronajmem — jediny zdroj pravdy pro rozcestnik, detail i sitemapu.
 //
@@ -84,6 +94,8 @@ const MODULY = [
   vyseNajemneho,
   zvyseniNajmu,
   evidencniList,
+  coNelzeUctovat,
+  garanceNajemneho,
   // Smlouva a předání bytu
   provereniNajemnika,
   najemniSmlouva,
@@ -94,6 +106,7 @@ const MODULY = [
   souhlasSPodnajmem,
   cleneDomacnosti,
   spolecnyNajem,
+  trvalyPobyt,
   // Když se to zvrtne
   vypovedZNajmu,
   neplaticiNajemnik,
@@ -101,10 +114,17 @@ const MODULY = [
   // Daně a vyúčtování
   uzaverkaRoku,
   daneZPronajmu,
+  vydajeZPronajmu,
+  podkladyProUcetni,
+  danZNemovitychVeci,
   vyuctovaniSluzeb,
+  zalohyNaSluzby,
   kratkodobyPronajem,
   // Provoz a povinnosti
   drobneOpravy,
+  zavadyAOpravy,
+  plisenVByte,
+  pojisteniBytu,
   povinneRevize,
   gdprPronajimatel,
   prehledVPronajmech,

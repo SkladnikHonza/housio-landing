@@ -69,7 +69,7 @@ export default function UzaverkaRokuPronajimatele() {
           ['30. 4. 2027', 'doručit vyúčtování služeb za rok 2026', 'kdo vybírá zálohy na služby'],
           ['3. 5. 2027', 'přiznání k dani z příjmů elektronicky', 'kdo podává přes datovou schránku nebo portál'],
           ['31. 5. 2027', 'splatnost daně z nemovitých věcí', 'všichni vlastníci'],
-          ['1. 7. 2027', 'přiznání s daňovým poradcem', 'kdo včas uplatnil plnou moc'],
+          ['1. 7. 2027', 'přiznání s daňovým poradcem', 'kdo podává přes daňového poradce nebo advokáta'],
         ]}
       />
       <Ramecek druh="pozor">
