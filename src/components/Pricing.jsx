@@ -1,5 +1,6 @@
 import { useTranslations } from 'next-intl'
 import { Check } from 'lucide-react'
+import { odkazNaPlan } from '@/lib/odkazy'
 
 export default function Pricing() {
   const t = useTranslations('pricing')
@@ -8,9 +9,7 @@ export default function Pricing() {
   // Do appky posíláme vybraný plán a měnu, kterou člověk viděl v ceníku (čeština Kč,
   // ostatní jazyky €) — ať mu Stripe po registraci strhne přesně tu cenu.
   const mena = t('basic.price').includes('Kč') ? 'CZK' : 'EUR'
-  const ctaUrl = (plan) => plan === 'free'
-    ? 'https://www.housio.online/?registrace=1'
-    : `https://www.housio.online/?plan=${plan}&billing=mesicne&mena=${mena}`
+  const ctaUrl = (plan) => odkazNaPlan(plan, mena)
   const tiers = [
     {
       key: 'free',

@@ -4,6 +4,7 @@ import { Link } from '@/i18n/navigation'
 import { adresa, BASE, openGraphStranky, twitterStranky } from '@/lib/seo'
 import { SROVNANI } from '@/srovnani'
 import Footer from '@/components/Footer'
+import { ODKAZ_REGISTRACE } from '@/lib/odkazy'
 
 const TITULEK = 'Aplikace na správu nájmů: jak vybrat a s čím srovnávat · Housio'
 const POPIS =
@@ -150,7 +151,7 @@ export default async function SrovnaniPage({ params }) {
               a při registraci se nezadává platební karta.
             </p>
             <a
-              href="https://www.housio.online"
+              href={ODKAZ_REGISTRACE}
               className="inline-block rounded-xl px-6 py-3 font-medium"
               style={{ background: '#fff', color: 'var(--teal-900)' }}
             >

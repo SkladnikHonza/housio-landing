@@ -1,5 +1,6 @@
 import { getTranslations, getLocale } from 'next-intl/server'
 import { ArrowRight, Play, Check, Star, Lock } from 'lucide-react'
+import { ODKAZ_REGISTRACE } from '@/lib/odkazy'
 
 // Hero je zamerne SERVEROVA komponenta. Jediny kus interaktivity, ktery tu kdy
 // byl, bylo plynule odrolovani na #funkce — a to uz roky umi CSS samo
@@ -137,7 +138,7 @@ export default async function Hero() {
         </p>
 
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 mb-8 max-w-md sm:max-w-none mx-auto">
-          <a href="https://www.housio.online" className="inline-flex items-center justify-center gap-2 text-base font-medium text-white px-7 py-4 rounded-xl hover:opacity-90 transition cursor-pointer" style={{ background: 'var(--teal-900)', boxShadow: '0 10px 25px rgba(31, 78, 95, 0.2)' }}>
+          <a href={ODKAZ_REGISTRACE} className="inline-flex items-center justify-center gap-2 text-base font-medium text-white px-7 py-4 rounded-xl hover:opacity-90 transition cursor-pointer" style={{ background: 'var(--teal-900)', boxShadow: '0 10px 25px rgba(31, 78, 95, 0.2)' }}>
             {t('ctaPrimary')}
             <ArrowRight className="w-4 h-4" />
           </a>

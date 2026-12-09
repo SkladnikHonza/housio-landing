@@ -1,6 +1,7 @@
 import { useTranslations, useLocale } from 'next-intl'
 import { Home, Sparkles, ArrowRight } from 'lucide-react'
 import { Link } from '@/i18n/navigation'
+import { ODKAZ_PRIHLASENI, ODKAZ_REGISTRACE } from '@/lib/odkazy'
 
 export default function Footer() {
   const t = useTranslations('footer')
@@ -26,7 +27,7 @@ export default function Footer() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-            <a href="https://www.housio.online" className="inline-flex items-center gap-2 text-base font-medium text-white px-8 py-4 rounded-xl hover:opacity-90 transition cursor-pointer" style={{ background: 'var(--teal-900)' }}>
+            <a href={ODKAZ_REGISTRACE} className="inline-flex items-center gap-2 text-base font-medium text-white px-8 py-4 rounded-xl hover:opacity-90 transition cursor-pointer" style={{ background: 'var(--teal-900)' }}>
               {t('ctaPrimary')}
               <ArrowRight className="w-4 h-4" />
             </a>
@@ -69,7 +70,7 @@ export default function Footer() {
               <ul className="space-y-2.5 text-sm" style={{ color: 'rgba(255,255,255,0.8)' }}>
                 <li><a href="#funkce" className="hover:text-white transition cursor-pointer">{t('productFeatures')}</a></li>
                 <li><a href="#ceny" className="hover:text-white transition cursor-pointer">{t('productPricing')}</a></li>
-                <li><a href="https://www.housio.online" className="hover:text-white transition cursor-pointer">{t('productLogin')}</a></li>
+                <li><a href={ODKAZ_PRIHLASENI} className="hover:text-white transition cursor-pointer">{t('productLogin')}</a></li>
                 {cesky && <li><Link href="/funkce" className="hover:text-white transition cursor-pointer">Funkce</Link></li>}
                 {cesky && <li><Link href="/blog" className="hover:text-white transition cursor-pointer">Blog</Link></li>}
                 {cesky && <li><Link href="/kalkulacky" className="hover:text-white transition cursor-pointer">Kalkulačky</Link></li>}

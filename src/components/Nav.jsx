@@ -6,6 +6,7 @@ import { useRouter, usePathname, Link } from '@/i18n/navigation'
 import { zapamatujJazyk } from '@/lib/cookieConsent'
 import { routing } from '@/i18n/routing'
 import { ArrowRight, Check, Home, Menu, X, Globe } from 'lucide-react'
+import { ODKAZ_PRIHLASENI, ODKAZ_REGISTRACE } from '@/lib/odkazy'
 
 const localeNames = {
   cs: { flag: '🇨🇿', label: 'Čeština' },
@@ -183,14 +184,14 @@ export default function Nav() {
         <div className="hidden md:flex items-center gap-3">
           <LanguageSwitcher />
           <a
-            href="https://www.housio.online"
+            href={ODKAZ_PRIHLASENI}
             className="text-sm font-medium hover:opacity-70 transition cursor-pointer"
             style={{ color: 'var(--teal-900)' }}
           >
             {tNav('login')}
           </a>
           <a
-            href="https://www.housio.online"
+            href={ODKAZ_REGISTRACE}
             className="nav-cta inline-flex items-center gap-2 text-sm font-semibold px-5 py-2.5 rounded-lg text-white cursor-pointer"
             style={{ background: 'var(--teal-900)' }}
           >
@@ -298,14 +299,14 @@ export default function Nav() {
           <div className="mt-auto flex flex-col gap-3">
             <LanguageSwitcher mobile />
             <a
-              href="https://www.housio.online"
+              href={ODKAZ_PRIHLASENI}
               className="text-base font-medium px-6 py-4 rounded-xl text-center hover:bg-white/60 transition cursor-pointer"
               style={{ color: 'var(--teal-900)', border: '1px solid rgba(31, 78, 95, 0.2)' }}
             >
               {tNav('login')}
             </a>
             <a
-              href="https://www.housio.online"
+              href={ODKAZ_REGISTRACE}
               className="inline-flex items-center justify-center gap-2 text-base font-semibold px-6 py-4 rounded-xl text-white cursor-pointer"
               style={{ background: 'var(--teal-900)' }}
             >

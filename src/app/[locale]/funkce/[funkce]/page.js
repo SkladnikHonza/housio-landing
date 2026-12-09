@@ -6,6 +6,7 @@ import { SLUGY, funkcePodleSlug, PLANY } from '@/funkce'
 import { clanekPodleSlug } from '@/clanky'
 import { kalkulackaPodleSlug } from '@/kalkulacky'
 import Footer from '@/components/Footer'
+import { ODKAZ_REGISTRACE } from '@/lib/odkazy'
 
 export function generateStaticParams() {
   return SLUGY.map((funkce) => ({ funkce }))
@@ -150,7 +151,7 @@ export default async function FunkceDetail({ params }) {
               Housio si můžete vyzkoušet zdarma — jedna nemovitost bez časového omezení a bez karty.
             </p>
             <a
-              href="https://www.housio.online"
+              href={ODKAZ_REGISTRACE}
               className="inline-block rounded-xl px-6 py-3 font-medium"
               style={{ background: '#fff', color: 'var(--teal-900)' }}
             >
