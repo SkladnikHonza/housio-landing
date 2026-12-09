@@ -6,6 +6,7 @@ export const META = {
   perex: 'Povinné náležitosti, strop na jistotu a smluvní pokutu, ujednání, ke kterým se nepřihlíží, i to, co si do smlouvy přidat navíc. Se strukturou, podle které si smlouvu zkontroluješ za deset minut.',
   tema: 'smlouva',
   datum: '2026-10-01',
+  upraveno: '2026-12-09',
   minut: 10,
   sekce: [
     { id: 'povinne', nadpis: 'Co ve smlouvě musí být' },
@@ -35,10 +36,10 @@ export const META = {
     },
     {
       otazka: 'Můžu ve smlouvě sjednat, že si nájemník platí drobné opravy?',
-      odpoved: 'Běžná údržba a drobné opravy jdou ze zákona za nájemníkem i bez ujednání. Co je drobná oprava a běžná údržba, vymezuje nařízení vlády č. 308/2015 Sb. — vyplatí se na ně ve smlouvě odkázat, ať je jasno.',
+      odpoved: 'Běžná údržba a drobné opravy jdou ze zákona za nájemníkem i bez ujednání. Co je drobná oprava a běžná údržba, vymezuje nařízení vlády č. 308/2015 Sb. Od 1. 1. 2026 platí nové limity: jedna drobná oprava do 1 500 Kč a ročně nejvýš 150 Kč za m² bytu. Ve smlouvě odkaž na nařízení „v platném znění“, ne na pevnou částku — u starých smluv s napsanou tisícikorunou je sporné, jestli neplatí dál ta.',
     },
   ],
-  zdroje: ['§ 2235 a násl. občanského zákoníku', 'nařízení vlády č. 308/2015 Sb.'],
+  zdroje: ['§ 2235 a násl. občanského zákoníku', 'nařízení vlády č. 308/2015 Sb., ve znění nařízení č. 493/2025 Sb.'],
 }
 
 export default function NajemniSmlouva() {
@@ -207,7 +208,7 @@ export default function NajemniSmlouva() {
       </Ramecek>
 
       <CasteDotazy dotazy={META.faq} />
-      <Upozorneni aktualizovano="1. 10. 2026" zdroje={META.zdroje} />
+      <Upozorneni aktualizovano="9. 12. 2026" zdroje={META.zdroje} />
     </>
   )
 }

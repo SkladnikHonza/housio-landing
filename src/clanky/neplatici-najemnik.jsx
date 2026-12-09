@@ -6,6 +6,7 @@ export const META = {
   perex: 'Co dělat hned první týden, kdy začít řešit výpověď, jak se počítá dluh za tři měsíce a čeho se vyvarovat, aby ses z poškozeného nestal tím, kdo porušuje právo.',
   tema: 'problemy',
   datum: '2026-10-01',
+  upraveno: '2026-12-09',
   minut: 9,
   sekce: [
     { id: 'tyden', nadpis: 'První týden: upomínka, ne mlčení' },
@@ -13,6 +14,7 @@ export const META = {
     { id: 'tri', nadpis: 'Tři měsíce dluhu: výpověď' },
     { id: 'jistota', nadpis: 'Kdy sáhnout na jistotu' },
     { id: 'soud', nadpis: 'Žaloba, platební rozkaz a exekuce' },
+    { id: 'vyklizeni', nadpis: 'Nový rozkaz k vyklizení (od roku 2026)' },
     { id: 'nesmis', nadpis: 'Co nesmíš dělat nikdy' },
     { id: 'prevence', nadpis: 'Jak tomu předejít u dalšího nájemníka' },
   ],
@@ -37,8 +39,12 @@ export const META = {
       otazka: 'Můžu nájemníka vystěhovat sám, když mu skončil nájem?',
       odpoved: 'Ne. I po skončení nájmu je vystěhování věcí soudu a exekutora. Svépomocné vyklizení, výměna zámků nebo odpojení energií jsou protiprávní a vystavují tě náhradě škody.',
     },
+    {
+      otazka: 'Jak rychle dostanu nájemníka z bytu, když nájem skončil a on neodchází?',
+      odpoved: 'Od 1. 1. 2026 může soud vydat rozkaz k vyklizení bez jednání. Nejméně 14 dní před podáním návrhu musíš nájemníkovi poslat písemnou výzvu k vyklizení. Nájemník má po doručení rozkazu 15 dnů na to, aby se vystěhoval, nebo podal odpor. Když odpor nepodá, rozkaz platí jako rozsudek a jde rovnou do exekuce. Když ho podá, rozkaz padá a soud věc projedná běžně.',
+    },
   ],
-  zdroje: ['§ 2288, § 2291 občanského zákoníku', 'zákon č. 99/1963 Sb., občanský soudní řád'],
+  zdroje: ['§ 2288, § 2291 občanského zákoníku', 'zákon č. 99/1963 Sb., občanský soudní řád, ve znění účinném od 1. 1. 2026 (rozkaz k vyklizení)'],
 }
 
 export default function NeplaticiNajemnik() {
@@ -128,8 +134,8 @@ export default function NeplaticiNajemnik() {
           často vydá platební rozkaz bez jednání.
         </Polozka>
         <Polozka>
-          <strong>Žaloba na vyklizení</strong>, pokud se nájemník po skončení nájmu nevystěhoval.
-          Obvykle se podává spolu s žalobou na zaplacení.
+          <strong>Návrh na vyklizení</strong>, pokud se nájemník po skončení nájmu nevystěhoval.
+          Od roku 2026 na to existuje rychlejší rozkaz k vyklizení — viz další oddíl.
         </Polozka>
         <Polozka>
           <strong>Exekuce</strong> po nabytí právní moci — srážky ze mzdy, účet, movité věci,
@@ -138,8 +144,43 @@ export default function NeplaticiNajemnik() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Počítej s tím, že od první nezaplacené platby po vyklizení uplyne klidně rok. Proto se
-          vyplatí reagovat hned a nenechat dluh narůst do výše, kterou už nájemník nikdy nesplatí.
+          Peníze se vymáhají dál stejně pomalu — od první nezaplacené platby po skutečné zaplacení
+          uplynou často měsíce. Proto se vyplatí reagovat hned a nenechat dluh narůst do výše,
+          kterou už nájemník nikdy nesplatí.
+        </p>
+      </Ramecek>
+
+      <H2 id="vyklizeni">Nový rozkaz k vyklizení (od roku 2026)</H2>
+      <P>
+        Dřív trvalo vystěhování nájemníka po skončení nájmu klidně rok. Od 1. 1. 2026 může soud
+        vydat <strong>rozkaz k vyklizení</strong> — bez jednání a bez dlouhého dokazování, podobně jako
+        platební rozkaz u dluhu. Platí jen pro situaci, kdy nájem <strong>už platně skončil</strong>
+        (výpovědí, dohodou nebo uplynutím doby) a nájemník přesto zůstává.
+      </P>
+      <Seznam cislovany>
+        <Polozka>
+          <strong>Písemná výzva k vyklizení</strong> nejméně 14 dní před podáním návrhu. Pošli ji
+          na adresu pro doručování nebo poslední známou adresu, doporučeně nebo datovou schránkou.
+        </Polozka>
+        <Polozka>
+          <strong>Návrh k okresnímu soudu</strong> podle místa bytu. Přilož nájemní smlouvu, doklad
+          o skončení nájmu (výpověď s dodejkou, dohodu), výzvu k vyklizení a výpis z katastru.
+        </Polozka>
+        <Polozka>
+          <strong>15 dnů pro nájemníka.</strong> Rozkaz se mu doručí do vlastních rukou a do 15 dnů
+          se musí vystěhovat, nebo podat odpor.
+        </Polozka>
+        <Polozka>
+          <strong>Bez odporu</strong> nabude rozkaz právní moci a je z něj exekuční titul — exekutor
+          může byt vyklidit. <strong>S odporem</strong> se rozkaz ruší a soud věc projedná běžným
+          řízením.
+        </Polozka>
+      </Seznam>
+      <Ramecek druh="pozor">
+        <p>
+          Rozkaz soud nevydá, když je skončení nájmu sporné — typicky když nájemník u soudu napadl
+          oprávněnost výpovědi. Proto na výpovědi tolik záleží: bez chyb v náležitostech a s doloženým
+          doručením. Jak na to, je v článku <OdkazClanek slug="vypoved-z-najmu">o výpovědi z nájmu</OdkazClanek>.
         </p>
       </Ramecek>
 
@@ -174,7 +215,7 @@ export default function NeplaticiNajemnik() {
       </Ramecek>
 
       <CasteDotazy dotazy={META.faq} />
-      <Upozorneni aktualizovano="1. 10. 2026" zdroje={META.zdroje} />
+      <Upozorneni aktualizovano="9. 12. 2026" zdroje={META.zdroje} />
     </>
   )
 }

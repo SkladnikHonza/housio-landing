@@ -6,6 +6,7 @@ export const META = {
   perex: 'Co si můžeš ověřit zdarma, co smíš chtít doložit, proč nesmíš kopírovat občanku bez souhlasu a jak vypadá slušné prověření, které neodradí ty dobré.',
   tema: 'smlouva',
   datum: '2026-10-05',
+  upraveno: '2026-12-09',
   minut: 9,
   sekce: [
     { id: 'proc', nadpis: 'Proč to dělat, i když se ti člověk zdá v pořádku' },
@@ -62,7 +63,7 @@ export default function ProvereniNajemnika() {
 
       <H2 id="proc">Proč to dělat, i když se ti člověk zdá v pořádku</H2>
       <P>
-        Od první nezaplacené platby po vyklizení uplyne klidně rok. Po celou dobu platíš fond oprav,
+        Od první nezaplacené platby po vyklizení uplynou i s novým rozkazem k vyklizení měsíce. Po celou dobu platíš fond oprav,
         energie a hypotéku, zatímco v bytě bydlí někdo, kdo ti neposílá nic. Deset minut nad
         rejstříky je proti tomu levná pojistka.
       </P>
@@ -174,7 +175,7 @@ export default function ProvereniNajemnika() {
       </Ramecek>
 
       <CasteDotazy dotazy={META.faq} />
-      <Upozorneni aktualizovano="5. 10. 2026" zdroje={META.zdroje} />
+      <Upozorneni aktualizovano="9. 12. 2026" zdroje={META.zdroje} />
     </>
   )
 }

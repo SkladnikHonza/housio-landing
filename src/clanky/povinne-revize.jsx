@@ -6,6 +6,7 @@ export const META = {
   perex: 'Které kontroly musí proběhnout, jak často, kdo je platí a co se stane, když papír chybí a dojde ke škodě. S intervaly i s tím, co dát do smlouvy.',
   tema: 'provoz',
   datum: '2026-10-05',
+  upraveno: '2026-12-09',
   minut: 8,
   sekce: [
     { id: 'co', nadpis: 'Co se v bytě vlastně reviduje' },
@@ -102,7 +103,7 @@ export default function PovinneRevize() {
       </P>
       <P>
         Náklad na revizi není drobná oprava ani běžná údržba — ty hradí nájemce podle nařízení
-        vlády č. 308/2015 Sb. Revize je nad jejich rámec, takže ji platí vlastník. Výjimkou bývá
+        vlády č. 308/2015 Sb. (od 1. 1. 2026 s limity 1 500 Kč za opravu a 150 Kč za m² ročně). Revize je nad jejich rámec, takže ji platí vlastník. Výjimkou bývá
         zařízení, které si do bytu pořídil sám nájemce.
       </P>
       <Ramecek druh="priklad">
@@ -172,7 +173,7 @@ export default function PovinneRevize() {
       </Ramecek>
 
       <CasteDotazy dotazy={META.faq} />
-      <Upozorneni aktualizovano="5. 10. 2026" zdroje={META.zdroje} />
+      <Upozorneni aktualizovano="9. 12. 2026" zdroje={META.zdroje} />
     </>
   )
 }

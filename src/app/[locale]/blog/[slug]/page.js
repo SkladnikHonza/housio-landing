@@ -61,7 +61,7 @@ export default async function ClanekPage({ params }) {
         headline: clanek.nadpis,
         description: clanek.perex,
         datePublished: clanek.datum,
-        dateModified: clanek.datum,
+        dateModified: clanek.upraveno || clanek.datum,
         inLanguage: 'cs',
         articleSection: tema,
         timeRequired: `PT${clanek.minut}M`,

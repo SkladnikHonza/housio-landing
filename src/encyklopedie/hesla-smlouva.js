@@ -130,9 +130,9 @@ export const HESLA_SMLOUVA = [
     definice: 'Přirozené opotřebení bytu užíváním, které nese pronajímatel a nelze ho strhnout z jistoty.',
     vysvetleni: [
       'Zašlá malba po letech bydlení, opotřebená podlaha v průchozí části nebo vysloužilé těsnění jsou běžné opotřebení. Díry po desítkách hmoždinek, propálená pracovní deska nebo prasklé umyvadlo už ne.',
-      'Běžnou údržbu a drobné opravy hradí nájemce ze zákona i bez ujednání. Co přesně to je, vymezuje nařízení vlády č. 308/2015 Sb. — ve smlouvě se na něj vyplatí odkázat.',
+      'Běžnou údržbu a drobné opravy hradí nájemce ze zákona i bez ujednání. Co přesně to je, vymezuje nařízení vlády č. 308/2015 Sb. Od 1. 1. 2026 je drobnou opravou ta do 1 500 Kč a ročně jich nájemce platí nejvýš za 150 Kč na m² bytu — ve smlouvě se na nařízení vyplatí odkázat v platném znění.',
     ],
-    zdroj: 'nařízení vlády č. 308/2015 Sb.',
+    zdroj: 'nařízení vlády č. 308/2015 Sb., ve znění č. 493/2025 Sb.',
     souvisejici: ['jistota', 'predavaci-protokol'],
     clanek: 'jistota-kauce',
   },

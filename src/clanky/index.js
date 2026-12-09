@@ -22,6 +22,9 @@ import * as koupeBytuNaPronajem from './koupe-bytu-na-pronajem'
 import * as hypotekaNaInvesticniByt from './hypoteka-na-investicni-byt'
 import * as danPriProdejiBytu from './dan-pri-prodeji-bytu'
 import * as prehledVPronajmech from './prehled-v-pronajmech'
+import * as drobneOpravy from './drobne-opravy'
+import * as rozkazKVyklizeni from './rozkaz-k-vyklizeni'
+import * as uzaverkaRoku from './uzaverka-roku-pronajimatele'
 
 // Prurvodce pronajmem — jediny zdroj pravdy pro rozcestnik, detail i sitemapu.
 //
@@ -29,6 +32,9 @@ import * as prehledVPronajmech from './prehled-v-pronajmech'
 // a ceske dani z prijmu. Prelozit je do chorvatstiny by znamenalo tvrdit
 // Chorvatovi neco, co pro nej neplati. Blog proto bezi jen v cestine
 // a v ostatnich jazycich vraci 404 (viz app/[locale]/blog).
+//
+// META.upraveno (ISO datum, nepovinne) = posledni vecna kontrola textu;
+// jde do dateModified a sitemapy. Datum vydani (META.datum) se nemeni.
 //
 // Kazdy clanek je modul, ktery vedle komponenty exportuje i META (nadpis,
 // perex, tema, sekce pro obsah a caste dotazy). Diky tomu se z jednoho mista
@@ -91,11 +97,14 @@ const MODULY = [
   // Když se to zvrtne
   vypovedZNajmu,
   neplaticiNajemnik,
+  rozkazKVyklizeni,
   // Daně a vyúčtování
+  uzaverkaRoku,
   daneZPronajmu,
   vyuctovaniSluzeb,
   kratkodobyPronajem,
   // Provoz a povinnosti
+  drobneOpravy,
   povinneRevize,
   gdprPronajimatel,
   prehledVPronajmech,

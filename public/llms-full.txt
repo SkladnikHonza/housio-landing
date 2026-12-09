@@ -307,7 +307,7 @@ Zůstanou tvoje. Před zrušením si je vyexportuješ, a když si přeješ úče
 
 ## Průvodce pronájmem — plné znění
 
-Následuje 24 návodů v plném znění.
+Následuje 27 návodů v plném znění.
 
 ---
 
@@ -663,7 +663,7 @@ Co si z toho odnést
 
 ## Proč to dělat, i když se ti člověk zdá v pořádku
 
-Od první nezaplacené platby po vyklizení uplyne klidně rok. Po celou dobu platíš fond oprav, energie a hypotéku, zatímco v bytě bydlí někdo, kdo ti neposílá nic. Deset minut nad rejstříky je proti tomu levná pojistka.
+Od první nezaplacené platby po vyklizení uplynou i s novým rozkazem k vyklizení měsíce. Po celou dobu platíš fond oprav, energie a hypotéku, zatímco v bytě bydlí někdo, kdo ti neposílá nic. Deset minut nad rejstříky je proti tomu levná pojistka.
 
 Druhá věc je, že prověření chrání i toho druhého. Když zájemce dopředu ví, že nájem s energiemi utáhne jen tak tak, ušetří si stěhování a ty výpadek.
 
@@ -760,7 +760,7 @@ U mladých zájemců bez historie příjmů to bývá rozumnější než vyšš�
 
 Opřeno o: zákon č. 328/1999 Sb., o občanských průkazech · nařízení GDPR · zákon č. 198/2009 Sb., antidiskriminační zákon
 
-Stav k 5. 10. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 
 ---
 
@@ -888,11 +888,11 @@ K takovému ujednání se nepřihlíží — podpis na tom nic nemění. Zbytek 
 
 **Můžu ve smlouvě sjednat, že si nájemník platí drobné opravy?**
 
-Běžná údržba a drobné opravy jdou ze zákona za nájemníkem i bez ujednání. Co je drobná oprava a běžná údržba, vymezuje nařízení vlády č. 308/2015 Sb. — vyplatí se na ně ve smlouvě odkázat, ať je jasno.
+Běžná údržba a drobné opravy jdou ze zákona za nájemníkem i bez ujednání. Co je drobná oprava a běžná údržba, vymezuje nařízení vlády č. 308/2015 Sb. Od 1. 1. 2026 platí nové limity: jedna drobná oprava do 1 500 Kč a ročně nejvýš 150 Kč za m² bytu. Ve smlouvě odkaž na nařízení „v platném znění“, ne na pevnou částku — u starých smluv s napsanou tisícikorunou je sporné, jestli neplatí dál ta.
 
-Opřeno o: § 2235 a násl. občanského zákoníku · nařízení vlády č. 308/2015 Sb.
+Opřeno o: § 2235 a násl. občanského zákoníku · nařízení vlády č. 308/2015 Sb., ve znění nařízení č. 493/2025 Sb.
 
-Stav k 1. 10. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 
 ---
 
@@ -1055,7 +1055,7 @@ Každý odpočet musíš umět doložit — fakturou, fotografií, odečtem mě�
 | Vysloužilé těsnění, kapající baterie | Ulomená baterie, prasklé umyvadlo |
 | Přirozené stárnutí kuchyňské linky | Vytržená dvířka, propálená pracovní deska |
 
-Běžnou údržbu a drobné opravy nese nájemník ze zákona — co přesně to je, vymezuje nařízení vlády č. 308/2015 Sb. Velké opravy a výměny na konci životnosti jsou tvoje věc.
+Běžnou údržbu a drobné opravy nese nájemník ze zákona — co přesně to je, vymezuje nařízení vlády č. 308/2015 Sb. Od 1. 1. 2026 je drobnou opravou ta do 1 500 Kč a ročně platí nájemník nejvýš 150 Kč za metr čtvereční bytu. Velké opravy a výměny na konci životnosti jsou tvoje věc.
 
 Bez předávacího protokolu s fotkami neprokážeš, v jakém stavu byl byt na začátku — a strhnout pak nemůžeš skoro nic.
 
@@ -1111,9 +1111,9 @@ Při skončení nájmu, po započtení toho, co ti nájemník dluží. V praxi s
 
 Jen tehdy, jde-li nad rámec běžného opotřebení — například po kouření nebo po poškození stěn. Vymalování po několikaletém bydlení je běžná údržba a strhávat ho paušálně nelze.
 
-Opřeno o: § 2254 občanského zákoníku · nařízení vlády č. 308/2015 Sb.
+Opřeno o: § 2254 občanského zákoníku · nařízení vlády č. 308/2015 Sb., ve znění nařízení č. 493/2025 Sb.
 
-Stav k 1. 10. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 
 ---
 
@@ -1724,9 +1724,9 @@ Prakticky to znamená, že se nevyplatí počítat s datem vyklizení dřív, ne
 
 ## Co když se nájemník nevystěhuje
 
-- Písemná výzva k vyklizení s termínem a upozorněním na náhradu škody za užívání bytu bez právního důvodu.
-- Žaloba na vyklizení u okresního soudu podle místa bytu.
-- Exekuce vyklizením, kterou provádí soudní exekutor po pravomocném rozsudku.
+- Písemná výzva k vyklizení s termínem a upozorněním na náhradu škody za užívání bytu bez právního důvodu. Pošli ji nejméně 14 dní před podáním návrhu k soudu.
+- Návrh na vyklizení u okresního soudu podle místa bytu. Od 1. 1. 2026 může soud vydat rozkaz k vyklizení bez jednání — nájemník má pak 15 dnů na vystěhování nebo odpor. Postup rozebírám v článku o neplatícím nájemníkovi.
+- Exekuce vyklizením, kterou provádí soudní exekutor po pravomocném rozkazu nebo rozsudku.
 
 Na tohle pozor
 
@@ -1769,7 +1769,7 @@ Ne. Je to svépomoc, kterou zákon nedovoluje, a dostaneš se tím do role toho,
 
 Opřeno o: § 2286 až § 2296 občanského zákoníku
 
-Stav k 1. 10. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 
 ---
 
@@ -1828,12 +1828,25 @@ Jak se jistota vyúčtovává a co z ní smíš strhnout, najdeš v článku o k
 
 - Předžalobní výzva. Posílá se nejméně 7 dnů před podáním žaloby. Bez ní riskuješ, že ti soud nepřizná náhradu nákladů řízení.
 - Žaloba na zaplacení. U jasného dluhu doloženého smlouvou a výpisy soud často vydá platební rozkaz bez jednání.
-- Žaloba na vyklizení, pokud se nájemník po skončení nájmu nevystěhoval. Obvykle se podává spolu s žalobou na zaplacení.
+- Návrh na vyklizení, pokud se nájemník po skončení nájmu nevystěhoval. Od roku 2026 na to existuje rychlejší rozkaz k vyklizení — viz další oddíl.
 - Exekuce po nabytí právní moci — srážky ze mzdy, účet, movité věci, případně vyklizení bytu.
 
 Na tohle pozor
 
-Počítej s tím, že od první nezaplacené platby po vyklizení uplyne klidně rok. Proto se vyplatí reagovat hned a nenechat dluh narůst do výše, kterou už nájemník nikdy nesplatí.
+Peníze se vymáhají dál stejně pomalu — od první nezaplacené platby po skutečné zaplacení uplynou často měsíce. Proto se vyplatí reagovat hned a nenechat dluh narůst do výše, kterou už nájemník nikdy nesplatí.
+
+## Nový rozkaz k vyklizení (od roku 2026)
+
+Dřív trvalo vystěhování nájemníka po skončení nájmu klidně rok. Od 1. 1. 2026 může soud vydat rozkaz k vyklizení — bez jednání a bez dlouhého dokazování, podobně jako platební rozkaz u dluhu. Platí jen pro situaci, kdy nájem už platně skončil(výpovědí, dohodou nebo uplynutím doby) a nájemník přesto zůstává.
+
+- Písemná výzva k vyklizení nejméně 14 dní před podáním návrhu. Pošli ji na adresu pro doručování nebo poslední známou adresu, doporučeně nebo datovou schránkou.
+- Návrh k okresnímu soudu podle místa bytu. Přilož nájemní smlouvu, doklad o skončení nájmu (výpověď s dodejkou, dohodu), výzvu k vyklizení a výpis z katastru.
+- 15 dnů pro nájemníka. Rozkaz se mu doručí do vlastních rukou a do 15 dnů se musí vystěhovat, nebo podat odpor.
+- Bez odporu nabude rozkaz právní moci a je z něj exekuční titul — exekutor může byt vyklidit. S odporem se rozkaz ruší a soud věc projedná běžným řízením.
+
+Na tohle pozor
+
+Rozkaz soud nevydá, když je skončení nájmu sporné — typicky když nájemník u soudu napadl oprávněnost výpovědi. Proto na výpovědi tolik záleží: bez chyb v náležitostech a s doloženým doručením. Jak na to, je v článku o výpovědi z nájmu.
 
 ## Co nesmíš dělat nikdy
 
@@ -1879,9 +1892,230 @@ U dluhu v řádu desítek tisíc většinou ano — soudní poplatek i náklady 
 
 Ne. I po skončení nájmu je vystěhování věcí soudu a exekutora. Svépomocné vyklizení, výměna zámků nebo odpojení energií jsou protiprávní a vystavují tě náhradě škody.
 
-Opřeno o: § 2288, § 2291 občanského zákoníku · zákon č. 99/1963 Sb., občanský soudní řád
+**Jak rychle dostanu nájemníka z bytu, když nájem skončil a on neodchází?**
 
-Stav k 1. 10. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+Od 1. 1. 2026 může soud vydat rozkaz k vyklizení bez jednání. Nejméně 14 dní před podáním návrhu musíš nájemníkovi poslat písemnou výzvu k vyklizení. Nájemník má po doručení rozkazu 15 dnů na to, aby se vystěhoval, nebo podal odpor. Když odpor nepodá, rozkaz platí jako rozsudek a jde rovnou do exekuce. Když ho podá, rozkaz padá a soud věc projedná běžně.
+
+Opřeno o: § 2288, § 2291 občanského zákoníku · zákon č. 99/1963 Sb., občanský soudní řád, ve znění účinném od 1. 1. 2026 (rozkaz k vyklizení)
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Rozkaz k vyklizení: jak dostat bývalého nájemníka z bytu za týdny, ne za rok
+
+Adresa: https://www.housio.app/blog/rozkaz-k-vyklizeni
+Téma: Když se to zvrtne
+Shrnutí: Od roku 2026 může soud nařídit vyklizení bytu bez jednání. Kdy to jde, jakou výzvu poslat 14 dní předem, co přiložit k návrhu a co se stane, když nájemník podá odpor.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Nájem skončil, výpovědní doba uběhla a nájemník pořád bydlí. Dřív tě čekala žaloba, jednání, odvolání a rok čekání, během kterého jsi platil hypotéku a fond oprav za byt, do kterého ses nedostal. Od ledna 2026 existuje zkratka: rozkaz k vyklizení.
+
+Co si z toho odnést
+
+- Rozkaz k vyklizení vydá soud bez jednání, když nájem prokazatelně skončil.
+- Nejméně 14 dní před návrhem musíš nájemníkovi poslat písemnou výzvu k vyklizení.
+- Nájemník má 15 dnů od doručení: vystěhovat se, nebo podat odpor.
+- Bez odporu je z rozkazu exekuční titul. S odporem se jde k běžnému jednání.
+
+## Co je rozkaz k vyklizení
+
+Je to obdoba platebního rozkazu, jen místo peněz nařizuje opustit byt. Soud ho vydá jen na základě listin, které přiložíš, bez ústního jednání a bez dokazování. Rozkaz se doručí nájemníkovi do vlastních rukou a dá mu na výběr: do 15 dnů se vystěhovat, nebo ve stejné lhůtě podat odpor.
+
+| | Běžná žaloba na vyklizení | Rozkaz k vyklizení |
+| --- | --- | --- |
+| Jednání u soudu | ano, často víc | ne |
+| Dokazování | svědci, listiny, výslechy | jen přiložené listiny |
+| Typická doba do pravomocného rozhodnutí | měsíce až rok | týdny, pokud nepřijde odpor |
+| Co musí předcházet | výzva kvůli nákladům řízení | písemná výzva nejméně 14 dní předem |
+
+## Kdy ho můžeš použít a kdy ne
+
+Rozkaz je jen pro situaci, kdy nájem už platně skončil a bývalý nájemník přesto zůstává:
+
+- uplynula doba, na kterou byla smlouva uzavřená, a ty jsi nájemníka vyzval k odchodu,
+- skončila výpovědní doba po tvé výpovědi,
+- uplynula lhůta po výpovědi bez výpovědní doby kvůli hrubému porušení, například dluhu za tři měsíce,
+- nájem skončil dohodou a nájemník termín vystěhování nedodržel.
+
+Na tohle pozor
+
+Rozkaz soud nevydá, když je skončení nájmu sporné. Typicky když nájemník u soudu napadl oprávněnost výpovědi, nebo když z listin není jasné, že nájem opravdu skončil. Proto na bezchybné výpovědi stojí všechno. Náležitosti rozebírám v článku o výpovědi z nájmu.
+
+Na tohle pozor
+
+Pozor na smlouvy na dobu určitou. Když doba uplyne a nájemník bydlí dál tři měsíce, aniž bys ho vyzval k odchodu, nájem se sám obnoví. Pak žádný skončený nájem nemáš a rozkaz nedostaneš.
+
+## Krok 1: výzva k vyklizení
+
+Nejméně 14 dní před podáním návrhu pošli bývalému nájemníkovi písemnou výzvu, aby byt vyklidil. Bez ní soud rozkaz nevydá.
+
+- Pošli ji na adresu pro doručování, kterou ti nájemník sdělil, nebo na poslední známou adresu.
+- Doporučeně s dodejkou nebo datovou schránkou. Potřebuješ doklad o odeslání a datum.
+- Uveď byt, důvod a datum skončení nájmu, termín vyklizení a předání klíčů.
+- Připoj upozornění, že jinak podáš návrh na vydání rozkazu k vyklizení.
+
+Spočítáno na příkladu
+
+„Nájem bytu č. 12 v domě Dlouhá 8, Ostrava, skončil dne 31. 1. 2027 uplynutím výpovědní doby. Vyzývám Vás, abyste byt vyklidil a předal mi klíče nejpozději do 15. 2. 2027. Pokud tak neučiníte, podám u soudu návrh na vydání rozkazu k vyklizení.“
+
+## Krok 2: návrh k soudu
+
+Návrh podáváš k okresnímu soudu podle místa bytu. Protože soud rozhoduje jen z listin, nesmí nic chybět:
+
+- Nájemní smlouva včetně dodatků.
+- Doklad o skončení nájmu: výpověď s dodejkou, dohoda o skončení, nebo smlouva na dobu určitou s výzvou k odchodu.
+- Výzva k vyklizení s dokladem, že odešla nejméně 14 dní před návrhem.
+- Výpis z katastru nemovitostí, který dokládá, že jsi vlastník.
+
+Soud může rozkaz vydat i tehdy, když o něj v žalobě na vyklizení výslovně nežádáš, pokud listiny stačí. Přesto se vyplatí to v návrhu napsat.
+
+## Krok 3: 15 dnů pro nájemníka
+
+Rozkaz se doručuje do vlastních rukou. Od doručení má bývalý nájemník 15 dnů, aby byt vyklidil, nebo podal odpor.
+
+- Vystěhuje se: převezmi byt s předávacím protokolem a fotkami. Vzor najdeš v článku o předávacím protokolu.
+- Nereaguje: rozkaz nabude právní moci a je exekučním titulem. Podáš návrh na exekuci vyklizením a byt vyklidí soudní exekutor.
+
+Na tohle pozor
+
+Ani s pravomocným rozkazem v ruce nevyklízej sám. Výměna zámků nebo vynesení věcí je nedovolená svépomoc. Vyklizení provádí exekutor.
+
+## Když nájemník podá odpor
+
+Odpor nemusí být zdůvodněný a rozkaz tím celý padá. Soud pak věc projedná běžným způsobem s ústním jednáním. Novela ale zrychlila i tohle: rozhodnutí ve věci samé má přijít do šesti měsíců od zahájení řízení a odročit na žádost účastníků jde jen jednou.
+
+Neztratil jsi nic. Listiny, které jsi přiložil, poslouží i v běžném řízení. Proto se vyplatí připravit návrh pečlivě od začátku.
+
+## Chyby, kvůli kterým to nevyjde
+
+- výzva odešla později než 14 dní před návrhem, nebo nejde doložit, kdy odešla,
+- výpověď nemá poučení o právu podat námitky, a nájem proto neskončil,
+- u nájmu na dobu určitou chybí výzva k odchodu a nájem se obnovil,
+- chybí výpis z katastru nebo dodatek, který měnil smluvní strany,
+- nájemník už u soudu napadl výpověď.
+
+Dlužné nájemné rozkaz neřeší. Jak postupovat s dluhem od první upomínky, je v článku o neplatícím nájemníkovi.
+
+V Housiu
+
+K návrhu potřebuješ smlouvu, výpověď a přehled dluhu pohromadě. V Housiu máš u každého bytu smlouvu, dokumenty i platby měsíc po měsíci, takže podklady pro soud nehledáš v e-mailech, ale stáhneš je na jednom místě.
+
+## Časté dotazy
+
+**Od kdy platí rozkaz k vyklizení?**
+
+Od 1. ledna 2026, kdy ho do občanského soudního řádu přinesla novela. Soud ho vydá bez jednání, jen na základě listin, které k návrhu přiložíš.
+
+**Kolik dní předem musím poslat výzvu k vyklizení?**
+
+Písemnou výzvu musíš nájemníkovi poslat nejméně 14 dní před podáním návrhu k soudu, na adresu pro doručování nebo poslední známou adresu. Bez ní soud rozkaz nevydá.
+
+**Co když nájemník podá odpor?**
+
+Odporem se rozkaz celý ruší a soud věc projedná běžně, s ústním jednáním. Odpor nemusí nájemník nijak zdůvodnit. Řízení se tím protáhne, ale soud má na rozhodnutí lhůtu šesti měsíců od zahájení.
+
+**Můžu rozkaz k vyklizení použít, když nájemník napadl výpověď u soudu?**
+
+Ne. Když běží řízení o přezkoumání oprávněnosti výpovědi, rozkaz soud nevydá, protože skončení nájmu je sporné. Musíš počkat na výsledek, nebo podat běžnou žalobu na vyklizení.
+
+**Vymůžu rozkazem i dlužné nájemné?**
+
+Ne, rozkaz řeší jen vyklizení bytu. Dlužné nájemné a náhradu za užívání bytu bez právního důvodu vymáháš zvlášť, typicky žalobou na zaplacení s platebním rozkazem.
+
+Opřeno o: zákon č. 99/1963 Sb., občanský soudní řád, ve znění účinném od 1. 1. 2026 · § 2286 a násl. občanského zákoníku
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
+# Uzávěrka roku pronajímatele: co udělat v prosinci a lednu (checklist 2026/2027)
+
+Adresa: https://www.housio.app/blog/uzaverka-roku-pronajimatele
+Téma: Daně a vyúčtování
+Shrnutí: Odečty měřidel k 31. prosinci, inflace a zvýšení nájemného, daň z nemovitých věcí, podklady pro přiznání a vyúčtování služeb do konce dubna. Všechny termíny přelomu roku na jednom místě.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Přelom roku je pro pronajímatele nejhustší období. Během čtyř měsíců se potkají odečty, inflace, dvě daně a vyúčtování služeb. Nic z toho není složité, jen se to nesmí prošvihnout. Tady je všechno v pořadí, v jakém to přijde.
+
+Co si z toho odnést
+
+- 31. 12.: odečty měřidel a uzavřený přehled příjmů a výdajů za rok 2026.
+- Leden: inflace za rok 2026, oznámení o zvýšení nájemného, přiznání k dani z nemovitých věcí do 1. 2.
+- 1. 4. papírově, 3. 5. elektronicky: přiznání k dani z příjmů za rok 2026.
+- 30. 4.: vyúčtování služeb za rok 2026 doručené nájemníkům.
+
+## Termíny na první půlrok 2027
+
+| Termín | Co | Kdo se to týká |
+| --- | --- | --- |
+| 31. 12. 2026 | odečty vodoměrů a měřičů tepla | kdo vyúčtovává služby za kalendářní rok |
+| polovina ledna | ČSÚ zveřejní průměrnou inflaci za rok 2026 | kdo má inflační doložku |
+| 1. 2. 2027 | přiznání k dani z nemovitých věcí | jen kdo v roce 2026 koupil, prodal nebo přestavěl |
+| 1. 4. 2027 | přiznání k dani z příjmů papírově | pronajímatelé nad hranicí pro přiznání |
+| 30. 4. 2027 | doručit vyúčtování služeb za rok 2026 | kdo vybírá zálohy na služby |
+| 3. 5. 2027 | přiznání k dani z příjmů elektronicky | kdo podává přes datovou schránku nebo portál |
+| 31. 5. 2027 | splatnost daně z nemovitých věcí | všichni vlastníci |
+| 1. 7. 2027 | přiznání s daňovým poradcem | kdo včas uplatnil plnou moc |
+
+Na tohle pozor
+
+Když konec lhůty padne na víkend nebo svátek, posouvá se na nejbližší pracovní den. Proto letos 1. února místo 31. ledna a 3. května místo 1. května. Termíny si pro jistotu ověř v daňovém kalendáři Finanční správy.
+
+## Do 31. prosince
+
+- Odečty měřidel. Když vyúčtováváš služby za kalendářní rok, odečti vodoměry a měřiče tepla k 31. 12. a vyfoť je i s datem. Fotka ušetří spor o každý kubík. Víc v hesle odečet měřidel.
+- Zkontroluj platby za celý rok. Každý měsíc u každého bytu: předpis proti tomu, co přišlo. Nedoplatek z března se v dubnu vymáhá snadno, v lednu příštího roku už hůř.
+- Posbírej doklady o výdajích. Faktury za opravy, pojištění, fond oprav, úroky z hypotéky. Pokud uplatňuješ skutečné výdaje, bez dokladu výdaj nemáš.
+- Drobné opravy. Roční strop se počítá za kalendářní rok. Od ledna začíná nájemníkovi znovu od nuly. Limity od roku 2026 jsou v článku o drobných opravách.
+
+## V lednu
+
+- Inflace a zvýšení nájemného. Pokud máš ve smlouvě inflační doložku, počkej na průměrnou roční míru inflace, kterou ČSÚ zveřejňuje v polovině ledna. Pak nájemníkovi písemně oznam novou výši a datum, od kdy platí, přesně podle doložky. Bez doložky platí zákonný postup. Obojí rozebírám v článku o zvýšení nájmu.
+- Daň z nemovitých věcí. Přiznání podáváš jen při změně, například když jsi v roce 2026 koupil byt. Lhůta je 1. 2. 2027. Pokud se nic nezměnilo, přijde ti na jaře jen platební údaje. Obce mohou měnit místní koeficient, takže se částka může změnit, i když jsi nic nepodával.
+- Zálohy na služby na rok 2027. Od ledna se mění ceny energií. Když víš, že zálohy nebudou stačit, uprav je hned, ne až po vyúčtování. Jak to jde bez dodatku, je v článku o vyúčtování služeb.
+
+## Únor až duben
+
+- Přiznání k dani z příjmů za rok 2026. Rozhodni se mezi 30% paušálem a skutečnými výdaji, sečti příjmy po bytech a podej přiznání do 1. 4., elektronicky do 3. 5. Postup je v článku o daních z pronájmu a spočítat si to můžeš v kalkulačce daně z pronájmu.
+- Vyúčtování služeb do 30. 4. Skutečné náklady proti zálohám, rozpočítané podle měřidel. Nájemník má 30 dnů na námitky a přeplatek nebo nedoplatek se vyrovná do čtyř měsíců od doručení. Pomůže kalkulačka vyúčtování.
+
+Spočítáno na příkladu
+
+Vyúčtování od SVJ ti často přijde až v březnu nebo dubnu. Nečekej s nájemníky na poslední den. Lhůta 30. 4. platí pro tebe, i když ti správce domu poslal podklady pozdě.
+
+## Naplánuj si rok 2027
+
+- Revize: spočítej, které vyprší v roce 2027, a objednej technika aspoň dva měsíce dopředu. Přehled je v článku o povinných revizích.
+- Konce smluv na dobu určitou: u každé si poznač, kdy se rozhodneš o prodloužení. Tři měsíce mlčení po konci znamenají obnovení nájmu.
+- Výročí pojištění: pojistka bytu nebo odpovědnosti se dá změnit jen k výročí.
+- Kauce: zkontroluj, že máš u každé smlouvy zapsanou výši a datum přijetí.
+
+V Housiu
+
+Housio drží u každého bytu předpisy, platby, výdaje, revize, pojištění a konce smluv. Na přelomu roku tak nemusíš nic sbírat: přehled za rok i podklady pro účetní stáhneš jedním exportem. Na končící smlouvy a nezaplacený nájem tě Housio upozorní e-mailem.
+
+## Časté dotazy
+
+**Do kdy musím nájemníkovi doručit vyúčtování služeb za rok 2026?**
+
+Nejpozději do čtyř měsíců od konce zúčtovacího období. Když je zúčtovacím obdobím kalendářní rok, je to do 30. dubna 2027. Přeplatek nebo nedoplatek se pak vyrovná do čtyř měsíců od doručení vyúčtování.
+
+**Kdy se podává daňové přiznání za rok 2026?**
+
+Papírově do 1. dubna 2027, elektronicky do 3. května 2027 (1. května je sobota a svátek, 2. května neděle) a s daňovým poradcem do 1. července 2027. Termín si pro jistotu ověř v daňovém kalendáři Finanční správy.
+
+**Musím každý rok podávat přiznání k dani z nemovitých věcí?**
+
+Ne, jen když se něco změnilo, typicky po koupi nebo prodeji bytu. Za rok 2027 je lhůta 1. února 2027, protože 31. leden připadá na neděli. Daň je splatná do 31. května 2027.
+
+**Kdy můžu zvýšit nájemné o inflaci za rok 2026?**
+
+Podle inflační doložky ve smlouvě, jakmile ČSÚ v lednu 2027 zveřejní průměrnou roční míru inflace za rok 2026, a od data, které doložka určuje. Bez doložky platí zákonný postup s návrhem nájemci a stropem 20 % za tři roky.
+
+Opřeno o: zákon č. 67/2013 Sb., § 7 a § 8 · § 136 a § 33 zákona č. 280/2009 Sb., daňový řád · zákon č. 338/1992 Sb., o dani z nemovitých věcí · § 2248 a § 2249 občanského zákoníku
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 
 ---
 
@@ -2273,6 +2507,136 @@ Stav k 1. 10. 2026. Text je praktický průvodce, ne právní ani daňové porad
 
 ---
 
+# Drobné opravy v nájmu od roku 2026: nové limity a co platí nájemník
+
+Adresa: https://www.housio.app/blog/drobne-opravy
+Téma: Provoz a povinnosti
+Shrnutí: Od ledna 2026 platí nájemník drobné opravy do 1 500 Kč a ročně nejvýš 150 Kč za metr čtvereční bytu. Co se za drobnou opravu počítá, jak hlídat roční strop a kdy už platíš ty.
+Stav k: 1. 10. 2026. Jde o praktický průvodce, ne o právní ani daňové poradenství.
+
+Kape baterie, nejde zásuvka, rozbila se klika. Kdo to zaplatí? U nájmu bytu to neřeší dohoda u kávy, ale nařízení vlády — a to se od 1. ledna 2026 poprvé po deseti letech změnilo. Limity vzrostly o polovinu, a kdo má ve smlouvě napsané staré částky, měl by zbystřit.
+
+Co si z toho odnést
+
+- Drobnou opravou je od roku 2026 každá oprava do 1 500 Kč a k tomu vyjmenované opravy bez ohledu na cenu.
+- Ročně platí nájemník drobné opravy nejvýš do 150 Kč za m² bytu. Co je nad, platíš ty.
+- Dopravu opraváře platí nájemník navíc a do limitu se nepočítá.
+- Ve smlouvě odkazuj na nařízení v platném znění, ne na pevnou částku.
+
+## Co se od 1. 1. 2026 změnilo
+
+| | Do konce roku 2025 | Od 1. 1. 2026 |
+| --- | --- | --- |
+| Limit jedné opravy | 1 000 Kč | 1 500 Kč |
+| Roční strop na byt | 100 Kč/m² | 150 Kč/m² |
+| Byt 50 m² — roční strop | 5 000 Kč | 7 500 Kč |
+| Doprava opraváře | nájemník, mimo limit | nájemník, mimo limit (nově výslovně i u stropu) |
+
+Novela má číslo 493/2025 Sb. a mění původní nařízení č. 308/2015 Sb. Výčet drobných oprav zůstal stejný. Změnily se jen částky a pár formulací. Přechodná ustanovení novela nemá, nové limity tedy platí od ledna pro všechny opravy.
+
+## Běžná údržba: vždy nájemník
+
+Než se dostaneš k opravám, pamatuj, že běžnou údržbu platí nájemník vždy a bez limitu. Patří sem malování, oprava omítek, tapetování, čištění podlah a obkladů, čištění zanesených odpadů až ke svislým rozvodům, kontrola hlásiče kouře včetně výměny baterie nebo pravidelné čištění sporáku, digestoře či kotle.
+
+Spočítáno na příkladu
+
+Nájemník se stěhuje po čtyřech letech a stěny jsou zašlé. Malování je běžná údržba, ale zašlá malba po letech je zároveň běžné opotřebení, které z kauce strhnout nemůžeš. Strhnout jde až poškození nad běžné užívání: díry po desítkách hmoždinek, čmáranice, plíseň ze zanedbaného větrání.
+
+## Drobné opravy podle výčtu
+
+Tyhle opravy platí nájemník bez ohledu na to, kolik stojí. Musí se ale vejít do ročního stropu. Výčet je v § 4 nařízení, zkráceně:
+
+- Podlahy: opravy vrchních vrstev a podlahových krytin, výměna prahů a lišt.
+- Dveře a okna: jednotlivé části, kování, kliky, zámky včetně elektronického otevírání, rolety a žaluzie uvnitř bytu.
+- Elektro: vypínače, zásuvky, jističe, zvonky, domácí telefony, datové a TV zásuvky, žárovky a zdroje světla.
+- Voda a plyn: uzavírací ventily a armatury (kromě hlavního uzávěru bytu), sifony, lapače tuku.
+- Měřidla: opravy a ověření bytových vodoměrů a měřičů tepla, hlásičů kouře a termostatů.
+- Kuchyň a koupelna: baterie, sprchy, ohřívače vody, umyvadla, vany, dřezy, splachovače, sporáky, trouby, digestoře, kuchyňská linka a vestavěné skříně.
+- Topení v bytě: kamna, etážové kotle, kouřovody, regulační armatury a termostaty etážového topení.
+- Drobné součástky všech věcí z posledních dvou bodů.
+
+Na tohle pozor
+
+Radiátory a rozvody ústředního topení drobnou opravou nejsou, ani když stojí pár stovek. Platí je vždy pronajímatel, případně SVJ.
+
+## Drobné opravy podle částky
+
+Všechno, co ve výčtu není, je drobná oprava tehdy, když náklad nepřesáhne 1 500 Kč. Pozor na dvě pravidla:
+
+- Související opravy se sčítají. Když se tatáž věc opravuje víckrát po sobě a opravy spolu souvisejí, rozhoduje jejich součet. Nejde tedy rozdělit opravu za 2 400 Kč na dvě faktury po 1 200 Kč.
+- Doprava se nepočítá. Oprava za 1 400 Kč plus 500 Kč za výjezd je pořád drobná oprava. Výjezd zaplatí nájemník navíc.
+
+### Příklad
+
+Spočítáno na příkladu
+
+Myčka v bytě 55 m² přestane čerpat. Myčka ve výčtu § 4 není, rozhoduje tedy částka. Výměna čerpadla stojí 1 300 Kč a výjezd 450 Kč. Je to drobná oprava a nájemník zaplatí 1 750 Kč. Kdyby oprava stála 1 900 Kč, platíš ji celou ty. Nedělí se na 1 500 Kč pro nájemníka a zbytek pro tebe.
+
+## Roční strop a jak ho počítat
+
+Součet všech drobných oprav za kalendářní rok nesmí přesáhnout 150 Kč na metr čtvereční podlahové plochy. Co je nad strop, už drobnou opravou není a platí to pronajímatel.
+
+Do podlahové plochy se počítá byt i prostory, které užívá jen nájemník, třeba sklep. Sklepy, které nejsou místností, a balkony, lodžie a terasy se počítají jen polovinou.
+
+| Byt | Započitatelná plocha | Roční strop 2026 |
+| --- | --- | --- |
+| 1+kk, 30 m² | 30 m² | 4 500 Kč |
+| 2+1, 55 m² + balkon 6 m² | 58 m² | 8 700 Kč |
+| 3+1, 75 m² + sklep 4 m² (není místnost) | 77 m² | 11 550 Kč |
+
+V praxi se strop překročí málokdy. Když ale nájemník hlásí třetí opravu za rok, vyplatí se mít po ruce, kolik už letos zaplatil. Jinak skončíš ve sporu, kde ani jeden nemá čísla.
+
+## Co s tím ve smlouvě
+
+- Odkazuj na nařízení „v platném znění“. Limity se pak samy posunou s každou novelou a smlouvu nemusíš měnit.
+- Pevná částka ve staré smlouvě je riziko. Když máš napsáno „drobné opravy do 1 000 Kč“, je sporné, jestli neplatí dál ta. Novela to neřeší. Bezpečnější je dodatek s odkazem na nařízení.
+- Na nájemníka nepřeneseš víc, než dovoluje zákon. Ujednání, že nájemník platí všechny opravy do 5 000 Kč, je proti němu a nepoužije se.
+- Ujednej, jak se opravy hlásí. Nájemník má povinnost oznámit vadu bez zbytečného odkladu. Smlouva může říct kam a jak, třeba e-mailem s fotkou.
+
+Kompletní seznam toho, co do smlouvy patří, je v článku o nájemní smlouvě.
+
+## Co zůstává na tobě
+
+- opravy nad 1 500 Kč, které nejsou ve výčtu,
+- všechno nad roční strop,
+- radiátory a rozvody ústředního topení,
+- výměny věcí na konci životnosti, třeba starého bojleru nebo lednice,
+- povinné revize plynu, elektro a spalinových cest.
+
+Opravy, které platíš ty, jsou u pronájmu daňově uznatelný výdaj, pokud uplatňuješ skutečné výdaje. Faktury si proto schovávej. Víc v článku o daních z pronájmu.
+
+V Housiu
+
+V Housiu si ke každému bytu zapisuješ výdaje včetně oprav s fakturou. Na konci roku vidíš, co šlo za tebou a co za nájemníkem, a podklady pro přiznání vyjedou jedním exportem.
+
+## Časté dotazy
+
+**Kolik je od roku 2026 limit drobné opravy?**
+
+Oprava, kterou nařízení výslovně nevyjmenovává, je drobná, když náklad na ni nepřesáhne 1 500 Kč. Do roku 2025 to bylo 1 000 Kč. Související opravy téže věci, které na sebe časově navazují, se sčítají.
+
+**Jaký je roční limit drobných oprav na byt?**
+
+Nejvýš 150 Kč za metr čtvereční podlahové plochy za kalendářní rok, dříve 100 Kč. U bytu se 60 m² je to 9 000 Kč ročně. Co je nad strop, už drobnou opravou není a platí to pronajímatel.
+
+**Platí nájemník i dopravu opraváře?**
+
+Ano. Náklady na dopravu se do limitu nezapočítávají a nájemník je platí navíc. Od roku 2026 to nařízení výslovně říká i u ročního stropu.
+
+**Platí nové limity i pro smlouvy uzavřené před rokem 2026?**
+
+Pokud smlouva odkazuje na nařízení vlády, platí nové limity automaticky. Pokud v ní je napsaná pevná částka, třeba „drobné opravy do 1 000 Kč“, je sporné, jestli platí dál ta. Novela přechodná ustanovení nemá, a tak se vyplatí to dodatkem vyjasnit.
+
+**Kdo platí opravu radiátoru nebo rozvodů topení?**
+
+Pronajímatel. Nařízení opravy radiátorů a rozvodů ústředního topení výslovně z drobných oprav vyjímá, takže je nájemník neplatí bez ohledu na částku.
+
+Opřeno o: § 2257 občanského zákoníku · nařízení vlády č. 308/2015 Sb., ve znění nařízení č. 493/2025 Sb. (účinné od 1. 1. 2026)
+
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+
+---
+
 # Povinné revize v pronajímaném bytě: elektřina, plyn a komín
 
 Adresa: https://www.housio.app/blog/povinne-revize
@@ -2318,7 +2682,7 @@ Lhůty se liší podle typu zařízení, paliva i stáří objektu a předpisy s
 
 Odpovědnost za stav zařízení nese vlastník, i když ho denně používá někdo jiný. Nájemník má povinnost oznámit závadu a umožnit její odstranění; nemá povinnost shánět revizního technika.
 
-Náklad na revizi není drobná oprava ani běžná údržba — ty hradí nájemce podle nařízení vlády č. 308/2015 Sb. Revize je nad jejich rámec, takže ji platí vlastník. Výjimkou bývá zařízení, které si do bytu pořídil sám nájemce.
+Náklad na revizi není drobná oprava ani běžná údržba — ty hradí nájemce podle nařízení vlády č. 308/2015 Sb. (od 1. 1. 2026 s limity 1 500 Kč za opravu a 150 Kč za m² ročně). Revize je nad jejich rámec, takže ji platí vlastník. Výjimkou bývá zařízení, které si do bytu pořídil sám nájemce.
 
 Spočítáno na příkladu
 
@@ -2379,7 +2743,7 @@ Minimálně do další revize, prakticky ale déle — při škodě se dokládá
 
 Opřeno o: nařízení vlády č. 190/2022 Sb. a č. 191/2022 Sb. · nařízení vlády č. 34/2016 Sb.
 
-Stav k 5. 10. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+Stav k 9. 12. 2026. Text je praktický průvodce, ne právní ani daňové poradenství — u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
 
 ---
 

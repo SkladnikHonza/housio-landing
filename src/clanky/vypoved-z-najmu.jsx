@@ -6,6 +6,7 @@ export const META = {
   perex: 'Kdy stačí tříměsíční výpovědní doba, kdy jde nájem ukončit okamžitě a proč je většina výpovědí neplatná kvůli jedné chybějící větě. S postupem i vzorem.',
   tema: 'problemy',
   datum: '2026-10-01',
+  upraveno: '2026-12-09',
   minut: 10,
   sekce: [
     { id: 'kdo', nadpis: 'Kdo může vypovědět a za jakých podmínek' },
@@ -142,9 +143,9 @@ export default function VypovedZNajmu() {
 
       <H2 id="vyklizeni">Co když se nájemník nevystěhuje</H2>
       <Seznam cislovany>
-        <Polozka><strong>Písemná výzva k vyklizení</strong> s termínem a upozorněním na náhradu škody za užívání bytu bez právního důvodu.</Polozka>
-        <Polozka><strong>Žaloba na vyklizení</strong> u okresního soudu podle místa bytu.</Polozka>
-        <Polozka><strong>Exekuce vyklizením</strong>, kterou provádí soudní exekutor po pravomocném rozsudku.</Polozka>
+        <Polozka><strong>Písemná výzva k vyklizení</strong> s termínem a upozorněním na náhradu škody za užívání bytu bez právního důvodu. Pošli ji nejméně 14 dní před podáním návrhu k soudu.</Polozka>
+        <Polozka><strong>Návrh na vyklizení</strong> u okresního soudu podle místa bytu. Od 1. 1. 2026 může soud vydat rozkaz k vyklizení bez jednání — nájemník má pak 15 dnů na vystěhování nebo odpor. Postup rozebírám v článku <OdkazClanek slug="neplatici-najemnik">o neplatícím nájemníkovi</OdkazClanek>.</Polozka>
+        <Polozka><strong>Exekuce vyklizením</strong>, kterou provádí soudní exekutor po pravomocném rozkazu nebo rozsudku.</Polozka>
       </Seznam>
       <Ramecek druh="pozor">
         <p>
@@ -173,7 +174,7 @@ export default function VypovedZNajmu() {
       </Ramecek>
 
       <CasteDotazy dotazy={META.faq} />
-      <Upozorneni aktualizovano="1. 10. 2026" zdroje={META.zdroje} />
+      <Upozorneni aktualizovano="9. 12. 2026" zdroje={META.zdroje} />
     </>
   )
 }

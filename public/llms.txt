@@ -163,15 +163,18 @@ Praktické návody pro pronajímatele podle české úpravy. Jen v češtině �
 
 - [Výpověď z nájmu bytu: důvody, lhůty a co v ní nesmí chybět](https://www.housio.app/blog/vypoved-z-najmu): Kdy stačí tříměsíční výpovědní doba, kdy jde nájem ukončit okamžitě a proč je většina výpovědí neplatná kvůli jedné chybějící větě. S postupem i vzorem.
 - [Nájemník neplatí: postup krok za krokem od první upomínky po exekuci](https://www.housio.app/blog/neplatici-najemnik): Co dělat hned první týden, kdy začít řešit výpověď, jak se počítá dluh za tři měsíce a čeho se vyvarovat, aby ses z poškozeného nestal tím, kdo porušuje právo.
+- [Rozkaz k vyklizení: jak dostat bývalého nájemníka z bytu za týdny, ne za rok](https://www.housio.app/blog/rozkaz-k-vyklizeni): Od roku 2026 může soud nařídit vyklizení bytu bez jednání. Kdy to jde, jakou výzvu poslat 14 dní předem, co přiložit k návrhu a co se stane, když nájemník podá odpor.
 
 ### Daně a vyúčtování
 
+- [Uzávěrka roku pronajímatele: co udělat v prosinci a lednu (checklist 2026/2027)](https://www.housio.app/blog/uzaverka-roku-pronajimatele): Odečty měřidel k 31. prosinci, inflace a zvýšení nájemného, daň z nemovitých věcí, podklady pro přiznání a vyúčtování služeb do konce dubna. Všechny termíny přelomu roku na jednom místě.
 - [Daň z pronájmu bytu: paušál 30 %, nebo skutečné výdaje?](https://www.housio.app/blog/dane-z-pronajmu): Spočítané na konkrétním bytě — kde se paušál vyplatí, kdy vyhrají odpisy a úroky z hypotéky, jaké jsou lhůty pro přiznání a co si schovávat celý rok.
 - [Vyúčtování služeb: lhůty, podklady a pokuta 50 Kč za den](https://www.housio.app/blog/vyuctovani-sluzeb): Do kdy musí být vyúčtování doručeno, co v něm musí stát, jak dlouho má nájemník na námitky a kolik stojí, když se zpozdíš. Podle zákona č. 67/2013 Sb., se spočítaným příkladem.
 - [Krátkodobý pronájem a Airbnb: co všechno musíš splnit](https://www.housio.app/blog/kratkodoby-pronajem): Proč se krátkodobý pronájem daní jinak než klasický nájem, co znamená poplatek z pobytu, kdy se z tebe stane identifikovaná osoba k DPH a jakou evidenci musíš vést.
 
 ### Provoz a povinnosti
 
+- [Drobné opravy v nájmu od roku 2026: nové limity a co platí nájemník](https://www.housio.app/blog/drobne-opravy): Od ledna 2026 platí nájemník drobné opravy do 1 500 Kč a ročně nejvýš 150 Kč za metr čtvereční bytu. Co se za drobnou opravu počítá, jak hlídat roční strop a kdy už platíš ty.
 - [Povinné revize v pronajímaném bytě: elektřina, plyn a komín](https://www.housio.app/blog/povinne-revize): Které kontroly musí proběhnout, jak často, kdo je platí a co se stane, když papír chybí a dojde ke škodě. S intervaly i s tím, co dát do smlouvy.
 - [GDPR pro pronajímatele: co smíš o nájemníkovi vědět a jak dlouho](https://www.housio.app/blog/gdpr-pronajimatel): Pronajímatel je správce osobních údajů, i když má jeden byt. Co smíš sbírat, na jakém základě, jak dlouho to držet a co udělat, když nájemník požádá o výmaz.
 - [Jak si udržet přehled v pronájmech, když bytů přibývá](https://www.housio.app/blog/prehled-v-pronajmech): U jednoho bytu stačí hlava, u třech už ne. Co je potřeba mít pod kontrolou, kde se přehled nejčastěji ztratí, jaký minimální systém funguje i v Excelu a kdy Excel přestane stačit.

@@ -66,7 +66,7 @@ export default function sitemap() {
     { url: `${BASE}/blog`, lastModified: dnes, changeFrequency: 'weekly', priority: 0.7 },
     ...CLANKY.map((c) => ({
       url: `${BASE}/blog/${c.slug}`,
-      lastModified: new Date(c.datum),
+      lastModified: new Date(c.upraveno || c.datum),
       changeFrequency: 'yearly',
       priority: 0.6,
     })),

@@ -6,6 +6,7 @@ export const META = {
   perex: 'Jistota je nejčastější zdroj hádky na konci nájmu. Kolik smí být, jak se počítají úroky, co je běžné opotřebení a jak doložit, že škoda vznikla nájemníkovi.',
   tema: 'smlouva',
   datum: '2026-10-01',
+  upraveno: '2026-12-09',
   minut: 8,
   sekce: [
     { id: 'kolik', nadpis: 'Kolik smí jistota být' },
@@ -37,7 +38,7 @@ export const META = {
       odpoved: 'Jen tehdy, jde-li nad rámec běžného opotřebení — například po kouření nebo po poškození stěn. Vymalování po několikaletém bydlení je běžná údržba a strhávat ho paušálně nelze.',
     },
   ],
-  zdroje: ['§ 2254 občanského zákoníku', 'nařízení vlády č. 308/2015 Sb.'],
+  zdroje: ['§ 2254 občanského zákoníku', 'nařízení vlády č. 308/2015 Sb., ve znění nařízení č. 493/2025 Sb.'],
 }
 
 export default function JistotaKauce() {
@@ -115,7 +116,8 @@ export default function JistotaKauce() {
       />
       <P>
         Běžnou údržbu a drobné opravy nese nájemník ze zákona — co přesně to je, vymezuje nařízení
-        vlády č. 308/2015 Sb. Velké opravy a výměny na konci životnosti jsou tvoje věc.
+        vlády č. 308/2015 Sb. Od 1. 1. 2026 je drobnou opravou ta do 1 500 Kč a ročně platí nájemník
+        nejvýš 150 Kč za metr čtvereční bytu. Velké opravy a výměny na konci životnosti jsou tvoje věc.
       </P>
       <P>
         Bez <OdkazClanek slug="predavaci-protokol">předávacího protokolu</OdkazClanek> s fotkami
@@ -172,7 +174,7 @@ export default function JistotaKauce() {
       </Ramecek>
 
       <CasteDotazy dotazy={META.faq} />
-      <Upozorneni aktualizovano="1. 10. 2026" zdroje={META.zdroje} />
+      <Upozorneni aktualizovano="9. 12. 2026" zdroje={META.zdroje} />
     </>
   )
 }
