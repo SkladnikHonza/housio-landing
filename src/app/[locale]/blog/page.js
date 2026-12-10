@@ -1,53 +1,69 @@
 import { notFound } from 'next/navigation'
 import { setRequestLocale } from 'next-intl/server'
 import { Link } from '@/i18n/navigation'
-import { adresa, BASE, NAHLED } from '@/lib/seo'
-import { CLANKY, TEMATA, clankyTematu } from '@/clanky'
+import { adresa, NAHLED, OG_LOCALE } from '@/lib/seo'
+import { clankyJazyka, temataJazyka, jazykyBlogu } from '@/clanky'
+import { popisky } from '@/clanky/popisky'
 import Footer from '@/components/Footer'
 
-const NAZEV = 'Průvodce pronájmem'
-const POPIS = 'Praktické návody pro pronajímatele bytů — nájemné, smlouvy, kauce, výpověď, daně a vyúčtování služeb. Podle české úpravy, se spočítanými příklady a bez právnické hantýrky.'
-
-// Blog je jen cesky (viz src/clanky/index.js), takze zadne jazykove varianty
-// v alternates — jen kanonicka adresa na sebe.
-export async function generateMetadata() {
+// Rozcestnik v kazdem jazyce, ve kterem existuje aspon jeden preklad.
+// Hreflang jen na jazyky, ktere blog opravdu maji.
+function hreflang() {
+  const jazyky = jazykyBlogu()
   return {
-    title: `${NAZEV} · Housio`,
-    description: POPIS,
-    alternates: { canonical: `${BASE}/blog` },
+    ...Object.fromEntries(jazyky.map((l) => [l, adresa(l, '/blog')])),
+    'x-default': adresa(jazyky.includes('en') ? 'en' : 'cs', '/blog'),
+  }
+}
+
+export async function generateMetadata({ params }) {
+  const { locale } = await params
+  const p = popisky(locale)
+  const url = adresa(locale, '/blog')
+  return {
+    title: `${p.nazev} · Housio`,
+    description: p.popis,
+    alternates: { canonical: url, languages: hreflang() },
     openGraph: {
       type: 'website',
       siteName: 'Housio',
-      locale: 'cs_CZ',
-      url: `${BASE}/blog`,
-      title: `${NAZEV} · Housio`,
-      description: POPIS,
-      images: [{ ...NAHLED, alt: NAZEV }],
+      locale: OG_LOCALE[locale],
+      url,
+      title: `${p.nazev} · Housio`,
+      description: p.popis,
+      images: [{ ...NAHLED, alt: p.nazev }],
     },
-    twitter: { card: 'summary_large_image', title: `${NAZEV} · Housio`, description: POPIS, images: [NAHLED.url] },
+    twitter: { card: 'summary_large_image', title: `${p.nazev} · Housio`, description: p.popis, images: [NAHLED.url] },
   }
 }
 
 export default async function BlogPage({ params }) {
   const { locale } = await params
-  if (locale !== 'cs') notFound()
+  if (!jazykyBlogu().includes(locale)) notFound()
   setRequestLocale(locale)
+
+  const p = popisky(locale)
+  const CLANKY = clankyJazyka(locale)
+  const TEMATA = temataJazyka(locale)
+  const clankyTematu = (id) => CLANKY.filter((c) => c.tema === id)
+  const NAZEV = p.nazev
+  const POPIS = p.popis
 
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Blog',
     name: NAZEV,
     description: POPIS,
-    url: `${BASE}/blog`,
-    inLanguage: 'cs',
-    publisher: { '@type': 'Organization', name: 'Housio', url: adresa('cs') },
+    url: adresa(locale, '/blog'),
+    inLanguage: locale,
+    publisher: { '@type': 'Organization', name: 'Housio', url: adresa(locale) },
     blogPost: CLANKY.map((c) => ({
       '@type': 'BlogPosting',
       headline: c.nadpis,
       description: c.perex,
       datePublished: c.datum,
       articleSection: c.tema,
-      url: `${BASE}/blog/${c.slug}`,
+      url: adresa(locale, `/blog/${c.slug}`),
     })),
   }
 
@@ -66,6 +82,11 @@ export default async function BlogPage({ params }) {
           <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--olive-dark)' }}>
             {POPIS}
           </p>
+          {p.ceskePravo && (
+            <p className="text-sm leading-relaxed rounded-2xl px-5 py-4 mb-10 -mt-4" style={{ background: '#FBF0E6', border: '1px solid #EBD6BF', color: '#7A3E21' }}>
+              {p.ceskePravo}
+            </p>
+          )}
 
           {/* Rozcestnik po tematech.
               DRIV to byly „bublinky" ruzne sirky zalamovane do dvou radku —
@@ -73,7 +94,7 @@ export default async function BlogPage({ params }) {
               stejne sirokych karet drzi radky i sloupce zarovnane a vejde se
               do ni i popis, takze ctenar pozna, co pod tematem najde,
               jeste nez klikne. */}
-          <nav aria-label="Témata průvodce" className="grid gap-3 sm:grid-cols-2">
+          <nav aria-label={p.temataAria} className="grid gap-3 sm:grid-cols-2">
             {TEMATA.map((t) => {
               const pocet = clankyTematu(t.id).length
               if (!pocet) return null
@@ -142,7 +163,7 @@ export default async function BlogPage({ params }) {
                       {c.nadpis}
                     </h3>
                     <p className="leading-relaxed mb-3" style={{ color: 'var(--olive-dark)' }}>{c.perex}</p>
-                    <span className="text-sm" style={{ color: 'var(--text-light)' }}>{c.minut} min čtení</span>
+                    <span className="text-sm" style={{ color: 'var(--text-light)' }}>{p.minCteni(c.minut)}</span>
                   </Link>
                 ))}
               </div>

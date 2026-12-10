@@ -35,13 +35,17 @@ import * as podkladyProUcetni from './podklady-pro-ucetni'
 import * as pojisteniBytu from './pojisteni-pronajimaneho-bytu'
 import * as trvalyPobyt from './trvaly-pobyt-najemnika'
 import * as garanceNajemneho from './garance-najemneho'
+import { PREKLADY } from './preklady'
+import { TEMATA_PREKLADY } from './popisky'
 
 // Prurvodce pronajmem — jediny zdroj pravdy pro rozcestnik, detail i sitemapu.
 //
-// PROC JEN CESKY: texty stoji na ceskem obcanskem zakoniku, zakone c. 67/2013
-// a ceske dani z prijmu. Prelozit je do chorvatstiny by znamenalo tvrdit
-// Chorvatovi neco, co pro nej neplati. Blog proto bezi jen v cestine
-// a v ostatnich jazycich vraci 404 (viz app/[locale]/blog).
+// JAZYKY: originaly jsou cesky (tenhle adresar). Preklady lezi
+// v preklady/<jazyk>/<slug>.jsx se stejnym slugem a registr
+// preklady/index.js generuje scripts/generuj-preklady.mjs. Texty stoji na
+// ceskem pravu, takze kazda prelozena stranka nahore rika, ze plati pro
+// pronajem v Cesku (popisky.js → ceskePravo). Clanek bez prekladu se
+// v danem jazyce neukazuje (404), cesky zustava vzdy.
 //
 // META.upraveno (ISO datum, nepovinne) = posledni vecna kontrola textu;
 // jde do dateModified a sitemapy. Datum vydani (META.datum) se nemeni.
@@ -149,4 +153,36 @@ export function clankyTematu(tema) {
 
 export function nazevTematu(tema) {
   return TEMATA.find((t) => t.id === tema)?.nazev || ''
+}
+
+// --- Jazykove verze -------------------------------------------------------
+
+// Clanky v danem jazyce. Z prekladu se bere text (META + komponenta),
+// tema, datum, delka a poradi zustavaji z ceskeho originalu.
+export function clankyJazyka(locale) {
+  if (locale === 'cs') return CLANKY
+  const preklady = PREKLADY[locale] || {}
+  return CLANKY.filter((c) => preklady[c.slug]).map((c) => {
+    const m = preklady[c.slug]
+    return { ...c, ...m.META, slug: c.slug, tema: c.tema, datum: c.datum, minut: c.minut, upraveno: c.upraveno, Obsah: m.default }
+  })
+}
+
+export function clanekJazyka(locale, slug) {
+  return clankyJazyka(locale).find((c) => c.slug === slug) || null
+}
+
+// Jazyky, ve kterych clanek existuje (pro hreflang a sitemapu).
+export function jazykyClanku(slug) {
+  return ['cs', ...Object.keys(PREKLADY).filter((l) => PREKLADY[l][slug])]
+}
+
+export function jazykyBlogu() {
+  return ['cs', ...Object.keys(PREKLADY).filter((l) => Object.keys(PREKLADY[l]).length)]
+}
+
+export function temataJazyka(locale) {
+  const p = TEMATA_PREKLADY[locale]
+  if (!p) return TEMATA
+  return TEMATA.map((t) => ({ ...t, nazev: p[t.id]?.[0] || t.nazev, popis: p[t.id]?.[1] || t.popis }))
 }

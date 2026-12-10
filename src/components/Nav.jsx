@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { useTranslations, useLocale } from 'next-intl'
 import { useRouter, usePathname, Link } from '@/i18n/navigation'
+import { JAZYKY_BLOGU } from '@/clanky/preklady/jazyky'
 import { zapamatujJazyk } from '@/lib/cookieConsent'
 import { routing } from '@/i18n/routing'
 import { ArrowRight, Check, Home, Menu, X, Globe } from 'lucide-react'
@@ -76,8 +77,10 @@ function LanguageSwitcher({ mobile = false }) {
 export default function Nav() {
   const tNav = useTranslations('nav')
   const tp = useTranslations('partneri')
-  // Blog je jen cesky (ceske zakony), v jinych jazycich by odkaz vedl na 404.
-  const cesky = useLocale() === 'cs'
+  const locale = useLocale()
+  // Stranky funkci bezi jen cesky. Blog jen v jazycich, kde uz ma preklady.
+  const cesky = locale === 'cs'
+  const blog = JAZYKY_BLOGU.includes(locale)
   const pathname = usePathname()
   const isHome = pathname === '/'
   const [menuOpen, setMenuOpen] = useState(false)
@@ -163,7 +166,7 @@ export default function Nav() {
           >
             {tp('navLink')}
           </Link>
-          {cesky && (
+          {blog && (
             <Link
               href="/blog"
               className="nav-link text-sm font-medium cursor-pointer"
@@ -276,7 +279,7 @@ export default function Nav() {
             >
               {tp('navLink')}
             </Link>
-            {cesky && (
+            {blog && (
               <Link
                 href="/blog"
                 onClick={() => setMenuOpen(false)}

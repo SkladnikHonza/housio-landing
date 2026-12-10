@@ -2,7 +2,12 @@
 // clanky jsou obycejne komponenty, takze je hlida stejny lint i build
 // jako zbytek webu a daji se do nich davat odkazy na funkce aplikace.
 
+import { useLocale } from 'next-intl'
 import { Link } from '@/i18n/navigation'
+import { popisky } from '@/clanky/popisky'
+
+// Popisky prvku (stitky, nadpisy, patka) se berou podle jazyka stranky.
+// Clanky se vykresluji jako serverove komponenty, kde useLocale funguje.
 
 export function Perex({ children }) {
   return (
@@ -15,13 +20,14 @@ export function Perex({ children }) {
 // Shrnuti na zacatku clanku. Ctenar z nej pozna, jestli je na spravne strance,
 // a vyhledavac z nej casto bere odpoved do vysledku hledani.
 export function Shrnuti({ children }) {
+  const p = popisky(useLocale())
   return (
     <div
       className="rounded-2xl px-5 py-5 mb-10"
       style={{ background: 'var(--bg-clean)', border: '1px solid var(--border-cool)' }}
     >
       <div className="text-[11px] font-semibold tracking-wider uppercase mb-3" style={{ color: 'var(--teal-900)', opacity: 0.7 }}>
-        Co si z toho odnést
+        {p.shrnuti}
       </div>
       <ul className="space-y-2 pl-5 list-disc leading-relaxed" style={{ color: 'var(--olive-dark)' }}>
         {children}
@@ -33,15 +39,16 @@ export function Shrnuti({ children }) {
 // Obsah clanku — kotvy na jednotlive sekce. Krome ctenare z nej tezi i Google,
 // ktery z dlouheho clanku umi nabidnout odkaz rovnou na konkretni kapitolu.
 export function Obsah({ sekce }) {
+  const p = popisky(useLocale())
   if (!sekce?.length) return null
   return (
     <nav
       className="rounded-2xl px-5 py-5 mb-10"
       style={{ background: 'var(--bg-clean)', border: '1px solid var(--border-cool)' }}
-      aria-label="Obsah článku"
+      aria-label={p.obsahAria}
     >
       <div className="text-[11px] font-semibold tracking-wider uppercase mb-3" style={{ color: 'var(--teal-900)', opacity: 0.7 }}>
-        Obsah
+        {p.obsah}
       </div>
       <ol className="space-y-2 pl-5 list-decimal leading-relaxed" style={{ color: 'var(--olive-dark)' }}>
         {sekce.map((s) => (
@@ -122,18 +129,20 @@ export function Tabulka({ hlavicka, radky }) {
 
 // Zvyrazneny blok. Druh urcuje barvu a stitek nad obsahem.
 const DRUHY = {
-  priklad: { stitek: 'Spočítáno na příkladu', barva: 'var(--teal-900)', pozadi: 'var(--bg-warm)', ram: 'var(--border-warm)' },
-  pozor: { stitek: 'Na tohle pozor', barva: '#A4512B', pozadi: '#FBF0E6', ram: '#EBD6BF' },
-  housio: { stitek: 'V Housiu', barva: 'var(--teal-900)', pozadi: '#E9F3F0', ram: '#CFE3DC' },
-  vzor: { stitek: 'Co napsat', barva: 'var(--teal-900)', pozadi: 'var(--bg-clean)', ram: 'var(--border-cool)' },
+  priklad: { barva: 'var(--teal-900)', pozadi: 'var(--bg-warm)', ram: 'var(--border-warm)' },
+  pozor: { barva: '#A4512B', pozadi: '#FBF0E6', ram: '#EBD6BF' },
+  housio: { barva: 'var(--teal-900)', pozadi: '#E9F3F0', ram: '#CFE3DC' },
+  vzor: { barva: 'var(--teal-900)', pozadi: 'var(--bg-clean)', ram: 'var(--border-cool)' },
 }
 
 export function Ramecek({ druh = 'priklad', children }) {
-  const d = DRUHY[druh] || DRUHY.priklad
+  const klic = DRUHY[druh] ? druh : 'priklad'
+  const d = DRUHY[klic]
+  const stitek = popisky(useLocale()).ramecek[klic]
   return (
     <div className="rounded-2xl px-5 py-5 my-7" style={{ background: d.pozadi, border: `1px solid ${d.ram}` }}>
       <div className="text-[11px] font-semibold tracking-wider uppercase mb-2" style={{ color: d.barva, opacity: 0.75 }}>
-        {d.stitek}
+        {stitek}
       </div>
       <div className="leading-relaxed space-y-3" style={{ color: 'var(--olive-dark)' }}>
         {children}
@@ -167,9 +176,12 @@ export function OdkazClanek({ slug, children }) {
 // Odkaz na heslo v encyklopedii. Pouziva se pro pojem, ktery clanek zminuje,
 // ale nerozebira — ctenar si ho doctе jednim klikem a nemusime ho vysvetlovat
 // v kazdem clanku znovu.
+//
+// Encyklopedie i kalkulacky bezi jen cesky, proto odkaz z prelozeneho clanku
+// vede vzdy na ceskou verzi (locale="cs"), ne na 404.
 export function OdkazHeslo({ slug, children }) {
   return (
-    <Link href={`/encyklopedie/${slug}`} className="underline underline-offset-2 decoration-dotted" style={{ color: 'var(--teal-900)' }}>
+    <Link href={`/encyklopedie/${slug}`} locale="cs" hrefLang="cs" className="underline underline-offset-2 decoration-dotted" style={{ color: 'var(--teal-900)' }}>
       {children}
     </Link>
   )
@@ -178,7 +190,7 @@ export function OdkazHeslo({ slug, children }) {
 // Odkaz na kalkulacku, ktera clanek doplnuje.
 export function OdkazKalkulacka({ slug, children }) {
   return (
-    <Link href={`/kalkulacky/${slug}`} className="underline underline-offset-2 font-medium" style={{ color: 'var(--teal-900)' }}>
+    <Link href={`/kalkulacky/${slug}`} locale="cs" hrefLang="cs" className="underline underline-offset-2 font-medium" style={{ color: 'var(--teal-900)' }}>
       {children}
     </Link>
   )
@@ -187,6 +199,7 @@ export function OdkazKalkulacka({ slug, children }) {
 // Caste dotazy na konci clanku. Stejna data jdou do strukturovanych dat
 // jako FAQPage, takze se muzou ukazat primo ve vysledku hledani.
 export function CasteDotazy({ dotazy }) {
+  const p = popisky(useLocale())
   if (!dotazy?.length) return null
   return (
     <section className="mt-14">
@@ -194,7 +207,7 @@ export function CasteDotazy({ dotazy }) {
         className="text-2xl md:text-3xl font-medium leading-tight tracking-tight mb-5"
         style={{ color: 'var(--teal-900)', fontFamily: 'var(--font-inter-tight)', letterSpacing: '-0.02em' }}
       >
-        Časté dotazy
+        {p.casteDotazy}
       </h2>
       <div className="flex flex-col gap-3">
         {dotazy.map((d) => (
@@ -215,16 +228,16 @@ export function CasteDotazy({ dotazy }) {
 // Patka clanku. Pravni a danove texty se meni, proto u kazdeho clanku
 // stoji datum a vyslovne upozorneni, ze nejde o poradenstvi.
 export function Upozorneni({ aktualizovano, zdroje = [] }) {
+  const p = popisky(useLocale())
   return (
     <div className="mt-12 pt-5" style={{ borderTop: '1px solid var(--border-warm)' }}>
       {zdroje.length > 0 && (
         <p className="text-sm leading-relaxed mb-2" style={{ color: 'var(--text-light)' }}>
-          <strong>Opřeno o:</strong> {zdroje.join(' · ')}
+          <strong>{p.oprenoO}</strong> {zdroje.join(' · ')}
         </p>
       )}
       <p className="text-sm leading-relaxed" style={{ color: 'var(--text-light)' }}>
-        Stav k {aktualizovano}. Text je praktický průvodce, ne právní ani daňové poradenství —
-        u konkrétní smlouvy nebo u sporu se poraď s advokátem či daňovým poradcem.
+        {p.upozorneni(aktualizovano)}
       </p>
     </div>
   )

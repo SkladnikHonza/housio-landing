@@ -1,6 +1,6 @@
 import { routing } from '@/i18n/routing'
 import { adresa, hreflangMapa, BASE } from '@/lib/seo'
-import { CLANKY } from '@/clanky'
+import { CLANKY, jazykyClanku, jazykyBlogu } from '@/clanky'
 import { KALKULACKY } from '@/kalkulacky'
 import { HESLA } from '@/encyklopedie'
 import { FUNKCE } from '@/funkce'
@@ -21,7 +21,6 @@ const STRANKY = [
 export default function sitemap() {
   const dnes = new Date()
 
-  // Blog bezi jen v cestine (ceske zakony), takze bez jazykovych variant.
   const kalkulacky = [
     { url: `${BASE}/kalkulacky`, lastModified: dnes, changeFrequency: 'monthly', priority: 0.7 },
     ...KALKULACKY.map((k) => ({
@@ -62,14 +61,31 @@ export default function sitemap() {
     })),
   ]
 
+  // Blog: kazdy clanek v kazdem jazyce, ve kterem ma preklad, s hreflangem
+  // jen na existujici verze.
+  const mapa = (jazyky, cesta) => ({
+    ...Object.fromEntries(jazyky.map((l) => [l, adresa(l, cesta)])),
+    'x-default': adresa(jazyky.includes('en') ? 'en' : 'cs', cesta),
+  })
+  const jazykyRozcestniku = jazykyBlogu()
   const clanky = [
-    { url: `${BASE}/blog`, lastModified: dnes, changeFrequency: 'weekly', priority: 0.7 },
-    ...CLANKY.map((c) => ({
-      url: `${BASE}/blog/${c.slug}`,
-      lastModified: new Date(c.upraveno || c.datum),
-      changeFrequency: 'yearly',
-      priority: 0.6,
+    ...jazykyRozcestniku.map((l) => ({
+      url: adresa(l, '/blog'),
+      lastModified: dnes,
+      changeFrequency: 'weekly',
+      priority: l === 'cs' ? 0.7 : 0.6,
+      alternates: { languages: mapa(jazykyRozcestniku, '/blog') },
     })),
+    ...CLANKY.flatMap((c) => {
+      const jazyky = jazykyClanku(c.slug)
+      return jazyky.map((l) => ({
+        url: adresa(l, `/blog/${c.slug}`),
+        lastModified: new Date(c.upraveno || c.datum),
+        changeFrequency: 'yearly',
+        priority: l === 'cs' ? 0.6 : 0.5,
+        alternates: { languages: mapa(jazyky, `/blog/${c.slug}`) },
+      }))
+    }),
   ]
 
   const stranky = STRANKY.flatMap(({ cesta, changeFrequency, priority }) =>

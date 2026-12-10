@@ -1,13 +1,16 @@
 import { useTranslations, useLocale } from 'next-intl'
 import { Home, Sparkles, ArrowRight } from 'lucide-react'
 import { Link } from '@/i18n/navigation'
+import { JAZYKY_BLOGU } from '@/clanky/preklady/jazyky'
 import { ODKAZ_PRIHLASENI, ODKAZ_REGISTRACE } from '@/lib/odkazy'
 
 export default function Footer() {
   const t = useTranslations('footer')
-  // Blog stoji na ceskych zakonech, takze bezi jen v cestine — v jinych jazycich
-  // by odkaz vedl na 404 (viz src/clanky/index.js).
-  const cesky = useLocale() === 'cs'
+  // Funkce a kalkulacky bezi jen cesky, blog v jazycich s preklady
+  // (src/clanky/preklady).
+  const locale = useLocale()
+  const cesky = locale === 'cs'
+  const blog = JAZYKY_BLOGU.includes(locale)
 
   return (
     <>
@@ -72,7 +75,7 @@ export default function Footer() {
                 <li><a href="#ceny" className="hover:text-white transition cursor-pointer">{t('productPricing')}</a></li>
                 <li><a href={ODKAZ_PRIHLASENI} className="hover:text-white transition cursor-pointer">{t('productLogin')}</a></li>
                 {cesky && <li><Link href="/funkce" className="hover:text-white transition cursor-pointer">Funkce</Link></li>}
-                {cesky && <li><Link href="/blog" className="hover:text-white transition cursor-pointer">Blog</Link></li>}
+                {blog && <li><Link href="/blog" className="hover:text-white transition cursor-pointer">Blog</Link></li>}
                 {cesky && <li><Link href="/kalkulacky" className="hover:text-white transition cursor-pointer">Kalkulačky</Link></li>}
                 {cesky && <li><Link href="/encyklopedie" className="hover:text-white transition cursor-pointer">Encyklopedie</Link></li>}
                 {cesky && <li><Link href="/srovnani" className="hover:text-white transition cursor-pointer">Srovnání</Link></li>}
