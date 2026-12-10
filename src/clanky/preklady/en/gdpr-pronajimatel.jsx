@@ -154,8 +154,8 @@ export default function GdprPronajimatel() {
         </Polozka>
         <Polozka>
           <strong>Find out who you pass data to.</strong> Building manager, accountant, software — with
-          everyone who processes data for you, you should have a <OdkazHeslo slug="svj">data processing
-          agreement</OdkazHeslo>.
+          everyone who processes data for you, you should have a data processing
+          agreement.
         </Polozka>
         <Polozka>
           <strong>Don’t keep leases in public storage without a password</strong>, and don’t send scans of

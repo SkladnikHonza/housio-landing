@@ -218,7 +218,7 @@ export default function DaneZPronajmu() {
 
       <Ramecek druh="vzor">
         <p>
-          Nechceš to počítat ručně? Použij <OdkazKalkulacka slug="dan-z-pronajmu">kalkulačka daně z pronájmu</OdkazKalkulacka> —
+          Nechceš to počítat ručně? Použij <OdkazKalkulacka slug="dan-z-pronajmu">kalkulačku daně z pronájmu</OdkazKalkulacka> —
           počítá přímo v prohlížeči, nic se nikam neodesílá.
         </p>
       </Ramecek>

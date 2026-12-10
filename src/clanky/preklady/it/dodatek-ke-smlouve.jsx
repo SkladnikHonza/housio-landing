@@ -129,7 +129,7 @@ export default function DodatekKeSmlouve() {
         <Polozka><strong>Accordo verbale.</strong> «Ci siamo accordati al telefono» dopo un anno si dimostra malissimo.</Polozka>
         <Polozka><strong>Integrazione senza data di decorrenza.</strong> Poi le parti litigano su quando inizi a valere il nuovo importo.</Polozka>
         <Polozka><strong>Modifica descritta solo come differenza.</strong> Invece di «il canone aumenta di 1.500 CZK» scrivi il nuovo testo completo dell’articolo.</Polozka>
-        <Polozka><strong>Proroga firmata dopo la scadenza.</strong> A quel punto spesso la locazione prosegue già a tempo indeterminato per rinnovo e l’integrazione regola qualcosa di diverso da ciò che pensi.</Polozka>
+        <Polozka><strong>Proroga firmata dopo la scadenza.</strong> Se nel frattempo l’inquilino ha continuato ad abitarci e tu non l’hai invitato a liberare l’appartamento, dopo tre mesi la locazione può essersi rinnovata da sola (per la stessa durata, al massimo per due anni) e l’integrazione regola allora qualcosa di diverso da ciò che pensi.</Polozka>
         <Polozka><strong>Integrazione che modifica un articolo già modificato da un’altra integrazione.</strong> Fai sempre riferimento al testo vigente.</Polozka>
       </Seznam>
       <P>

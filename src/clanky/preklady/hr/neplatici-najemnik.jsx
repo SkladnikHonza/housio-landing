@@ -154,7 +154,7 @@ export default function NeplaticiNajemnik() {
       <P>
         Prije je iseljenje najmoprimca nakon prestanka najma lako moglo trajati godinu dana. Od 1. 1. 2026. sud može
         izdati <strong>nalog za iseljenje (rozkaz k vyklizení)</strong> — bez ročišta i bez dugog izvođenja dokaza, slično kao
-        platni nalog kod duga. Vrijedi samo za situaciju kad je najam <strong>već valjano prestao</strong>
+        platni nalog kod duga. Vrijedi samo za situaciju kad je najam <strong>već valjano prestao</strong>{' '}
         (otkazom, sporazumom ili istekom vremena), a najmoprimac ipak ostaje.
       </P>
       <Seznam cislovany>

@@ -129,7 +129,7 @@ export default function DodatekKeSmlouve() {
         <Polozka><strong>L’accord oral.</strong> « On s’est mis d’accord au téléphone » se prouve très mal un an plus tard.</Polozka>
         <Polozka><strong>Un avenant sans date d’effet.</strong> Les parties se disputent alors pour savoir à partir de quand le nouveau montant s’applique.</Polozka>
         <Polozka><strong>Un changement décrit seulement par la différence.</strong> Au lieu de « le loyer augmente de 1 500 CZK », écrivez la nouvelle rédaction complète de l’article.</Polozka>
-        <Polozka><strong>Une prolongation signée après l’expiration de la durée.</strong> Le bail court alors souvent déjà pour une durée indéterminée par renouvellement, et l’avenant règle autre chose que ce que vous croyez.</Polozka>
+        <Polozka><strong>Une prolongation signée après l’expiration de la durée.</strong> Si le locataire a continué à habiter le logement entre-temps et que vous ne l’avez pas mis en demeure de le libérer, le bail a pu se renouveler de lui-même au bout de trois mois (pour la même durée, deux ans au maximum), et l’avenant règle alors autre chose que ce que vous croyez.</Polozka>
         <Polozka><strong>Un avenant qui modifie un article déjà modifié par un autre avenant.</strong> Renvoyez toujours à la rédaction en vigueur.</Polozka>
       </Seznam>
       <P>

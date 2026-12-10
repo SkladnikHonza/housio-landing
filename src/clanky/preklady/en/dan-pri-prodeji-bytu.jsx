@@ -159,7 +159,7 @@ export default function DanPriProdejiBytu() {
           ['Demonstrably incurred costs of repairs and maintenance', 'you need the receipts'],
           ['Technical improvement', 'renovation that increased the value'],
           ['Costs connected with the sale', 'commission, expert valuation, legal services'],
-          ['Depreciation claimed, if you claimed it', 'reduces the tax input price — watch out for this'],
+          ['Depreciation, if you depreciated the flat', 'not an extra item — on the contrary, the acquisition price is reduced by the depreciation claimed'],
         ]}
       />
       <P>
@@ -198,7 +198,7 @@ export default function DanPriProdejiBytu() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Some good news to finish: <strong>real estate acquisition tax (daň z nabytí nemovitých věcí) no longer exists.</strong>
+          Some good news to finish: <strong>real estate acquisition tax (daň z nabytí nemovitých věcí) no longer exists.</strong>{' '}
           It was abolished by Act No. 386/2020 Coll., so the buyer pays nothing of the four percent of the price.
           If someone mentions it in connection with a sale, they’re working with outdated information.
         </p>

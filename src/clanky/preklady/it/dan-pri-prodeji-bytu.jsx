@@ -165,7 +165,7 @@ export default function DanPriProdejiBytu() {
           ['Costi dimostrabilmente sostenuti per riparazioni e manutenzione', 'servono i documenti'],
           ['Migliorie tecniche', 'una ristrutturazione che ne ha aumentato il valore'],
           ['Costi legati alla vendita', 'provvigione, perizia, servizi legali'],
-          ['Gli ammortamenti, se li hai dedotti', 'riducono il valore fiscale di acquisto: attenzione'],
+          ['Gli ammortamenti, se hai ammortizzato l’appartamento', 'non sono una voce in più: al contrario, il costo d’acquisto si riduce degli ammortamenti dedotti'],
         ]}
       />
       <P>
@@ -204,7 +204,7 @@ export default function DanPriProdejiBytu() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Una buona notizia per chiudere: <strong>l’imposta sull’acquisto di immobili non esiste più.</strong>
+          Una buona notizia per chiudere: <strong>l’imposta sull’acquisto di immobili non esiste più.</strong>{' '}
           L’ha abolita la legge n. 386/2020 Racc., e quindi l’acquirente non paga nulla di quel quattro per
           cento del prezzo. Se qualcuno te la ricorda durante una vendita, lavora con informazioni superate.
         </p>

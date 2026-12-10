@@ -488,12 +488,12 @@ Návrh dojde nájemníkovi 10. února. Lhůta pro vyjádření běží do 10. du
 
 Dvě omezení, která se nejčastěji přehlížejí:
 
-- Navržené zvýšení spolu se zvýšeními za poslední tři roky nesmí přesáhnout 20 %.Smyslem je zabránit tomu, aby se nájemník nalákal na nízké nájemné a pak mu skokově vyrostlo.
-- K návrhu podanému dřív než rok od posledního zvýšení se nepřihlíží.Zvyšovat tedy můžeš nanejvýš jednou za dvanáct měsíců.
+- Navržené zvýšení spolu se zvýšeními za poslední tři roky nesmí přesáhnout 20 %. Smyslem je zabránit tomu, aby se nájemník nalákal na nízké nájemné a pak mu skokově vyrostlo.
+- K návrhu podanému dřív než rok od posledního zvýšení se nepřihlíží. Zvyšovat tedy můžeš nanejvýš jednou za dvanáct měsíců.
 
 Spočítáno na příkladu
 
-Nájemné je 20 000 Kč. Před dvěma lety jsi ho zvedl z 18 000 Kč, tedy o 11,1 %. Do stropu zbývá zhruba 8,9 %, takže letos můžeš navrhnout nanejvýš okolo 21 780 Kč — a jen tehdy, pokud tolik dávají srovnatelné byty v okolí.
+Nájemné je 20 000 Kč. Před dvěma lety jsi ho zvedl z 18 000 Kč. Strop 20 % počítej bezpečně z nájemného před tím zvýšením: 18 000 × 1,2 = 21 600 Kč. Letos tedy můžeš navrhnout nanejvýš 21 600 Kč — a jen tehdy, pokud tolik dávají srovnatelné byty v okolí.
 
 Za rok se do tříletého okna to staré zvýšení přestane počítat a prostor se zase otevře.
 
@@ -715,7 +715,7 @@ Služby: teplo 1 200 + voda 500 + výtah 100 + úklid 120 + osvětlení a antén
 
 Když nájemník platí 15 000 Kč nájemné a 2 000 Kč zálohy, vychází to čistě. Fond oprav a správa jsou v nájemném schované tak, jak si je spočítáš. Nájemník má ve smlouvě jasně řečeno, co platí.
 
-Když SVJ změní zálohy na služby, můžeš změnit zálohy nájemníkovi. Podle§ 4 odst. 4 zákona č. 67/2013 Sb. to jde v míře odpovídající změně ceny služby nebo z jiných oprávněných důvodů, a to nejdřív od měsíce po doručení písemného, řádně odůvodněného oznámení. Na zvýšení fondu oprav se tohle pravidlo nevztahuje, protože to služba není. Jak sestavit vyúčtování, popisuje článek o vyúčtování služeb.
+Když SVJ změní zálohy na služby, můžeš změnit zálohy nájemníkovi. Podle § 4 odst. 4 zákona č. 67/2013 Sb. to jde v míře odpovídající změně ceny služby nebo z jiných oprávněných důvodů, a to nejdřív od měsíce po doručení písemného, řádně odůvodněného oznámení. Na zvýšení fondu oprav se tohle pravidlo nevztahuje, protože to služba není. Jak sestavit vyúčtování, popisuje článek o vyúčtování služeb.
 
 ## Co k fondu oprav řekl Nejvyšší soud
 
@@ -861,7 +861,7 @@ Když nájemník platí přímo tobě, smlouva o spolupráci tě musí zavazovat
 
 ### Nejvyšší přípustné nájemné
 
-Nájemné nesmí při podpisu smlouvy přesáhnout nejvyšší přípustné nájemné(§ 9). Spočítá se jako podlahová plocha bytu krát údaj o výši nájemného, který ministerstvo pro místní rozvoj určuje aspoň jednou ročně z nabídkových cen nájmů nebo z cenové mapy nájemného ministerstva financí. Údaje jsou pro jednotlivé obvody obcí s rozšířenou působností a velikostní kategorie bytů, Praha má jeden údaj. Zveřejňuje je MMR na svém webu.
+Nájemné nesmí při podpisu smlouvy přesáhnout nejvyšší přípustné nájemné (§ 9). Spočítá se jako podlahová plocha bytu krát údaj o výši nájemného, který ministerstvo pro místní rozvoj určuje aspoň jednou ročně z nabídkových cen nájmů nebo z cenové mapy nájemného ministerstva financí. Údaje jsou pro jednotlivé obvody obcí s rozšířenou působností a velikostní kategorie bytů, Praha má jeden údaj. Zveřejňuje je MMR na svém webu.
 
 Strop se má blížit místně obvyklému nájemnému. U bytu, který je na trhu nadprůměrný, ale dostaneš méně, než bys dostal volně. Porovnej si to s tím, co ukazuje článek o výši nájemného.
 
@@ -1271,7 +1271,7 @@ K takovým ujednáním se nepřihlíží, i když je nájemce podepíše. Zbytek
 - Ústní dohoda. „Domluvili jsme se po telefonu“ se po roce dokazuje mizerně.
 - Dodatek bez data účinnosti. Pak se strany přou, od kdy platí nová částka.
 - Změna popsaná jen rozdílem. Místo „nájemné se zvyšuje o 1 500 Kč“ napiš celé nové znění článku.
-- Prodloužení podepsané po uplynutí doby. To už nájem často běží na dobu neurčitou z obnovení a dodatek řeší něco jiného, než si myslíš.
+- Prodloužení podepsané po uplynutí doby. Pokud nájemník mezitím bydlel dál a ty jsi ho nevyzval k vyklizení, nájem se mohl po třech měsících sám obnovit (na stejnou dobu, nejvýš na dva roky) a dodatek pak řeší něco jiného, než si myslíš.
 - Dodatek, který mění článek, jenž už jiný dodatek změnil. Odkazuj vždy na aktuální znění.
 
 U zvýšení nájemného bez souhlasu nájemce dodatek nevznikne a je potřeba jít zákonnou cestou — tu rozebírám v článku Jak zvýšit nájemné.
@@ -1395,7 +1395,7 @@ V Housiu máš u smlouvy zapsanou výši jistoty i datum, kdy jsi ji přijal, ta
 
 Co napsat
 
-Nechceš to počítat ručně? Použij kalkulačka úroku z kauce — počítá přímo v prohlížeči, nic se nikam neodesílá.
+Nechceš to počítat ručně? Použij kalkulačku úroku z kauce — počítá přímo v prohlížeči, nic se nikam neodesílá.
 
 ## Časté dotazy
 
@@ -1455,7 +1455,7 @@ Je to patnáct minut práce při předání bytu. Není to formalita pro právn�
 - Počet předaných klíčů od bytu, domu, schránky, sklepa a případných čipů.
 - Soupis vybavení — spotřebiče včetně typu, nábytek, osvětlení.
 - Stav místností stručně a konkrétně, včetně již existujících závad.
-- Odečet čistoty — kdy byl byt naposledy vymalován, stav podlah.
+- Celkový stav — kdy byl byt naposledy vymalován, stav podlah.
 - Podpisy obou stran a poznámka, že fotky tvoří přílohu.
 
 Na tohle pozor
@@ -2298,7 +2298,7 @@ Peníze se vymáhají dál stejně pomalu — od první nezaplacené platby po s
 
 ## Nový rozkaz k vyklizení (od roku 2026)
 
-Dřív trvalo vystěhování nájemníka po skončení nájmu klidně rok. Od 1. 1. 2026 může soud vydat rozkaz k vyklizení — bez jednání a bez dlouhého dokazování, podobně jako platební rozkaz u dluhu. Platí jen pro situaci, kdy nájem už platně skončil(výpovědí, dohodou nebo uplynutím doby) a nájemník přesto zůstává.
+Dřív trvalo vystěhování nájemníka po skončení nájmu klidně rok. Od 1. 1. 2026 může soud vydat rozkaz k vyklizení — bez jednání a bez dlouhého dokazování, podobně jako platební rozkaz u dluhu. Platí jen pro situaci, kdy nájem už platně skončil (výpovědí, dohodou nebo uplynutím doby) a nájemník přesto zůstává.
 
 - Písemná výzva k vyklizení nejméně 14 dní před podáním návrhu. Pošli ji na adresu pro doručování nebo poslední známou adresu, doporučeně nebo datovou schránkou.
 - Návrh k okresnímu soudu podle místa bytu. Přilož nájemní smlouvu, doklad o skončení nájmu (výpověď s dodejkou, dohodu), výzvu k vyklizení a výpis z katastru.
@@ -2687,7 +2687,7 @@ Housio umí stáhnout jeden sešit se vším, co k nemovitosti za celou dobu má
 
 Co napsat
 
-Nechceš to počítat ručně? Použij kalkulačka daně z pronájmu — počítá přímo v prohlížeči, nic se nikam neodesílá.
+Nechceš to počítat ručně? Použij kalkulačku daně z pronájmu — počítá přímo v prohlížeči, nic se nikam neodesílá.
 
 ## Časté dotazy
 
@@ -2745,7 +2745,7 @@ Paušál má dva háčky, o kterých se moc nemluví:
 
 Spočítáno na příkladu
 
-Byt 2+kk za 2 000 000 Kč, nájemné 15 000 Kč měsíčně, tedy 180 000 Kč ročně.
+Byt 2+kk se vstupní cenou 2 000 000 Kč bez podílu na pozemku, nájemné 15 000 Kč měsíčně, tedy 180 000 Kč ročně.
 
 Paušál: výdaje 54 000 Kč, základ daně 126 000 Kč, daň 15 % = 18 900 Kč.
 
@@ -2778,7 +2778,7 @@ Obecně platí, že výdajem je to, co jsi vynaložil na dosažení, zajištěn�
 
 Na tohle pozor
 
-Úroky z hypotéky si nemůžeš odečíst dvakrát. Odpočet úroků od základu daně podle§ 15 ZDP je určený pro vlastní bydlení, a když byt používáš k nájmu, jde podle zákona uplatnit jen poměrně. Úroky za dobu nájmu patří do výdajů z nájmu, a to jen při skutečných výdajích. S paušálem z nich nemáš nic.
+Úroky z hypotéky si nemůžeš odečíst dvakrát. Odpočet úroků od základu daně podle § 15 ZDP je určený pro vlastní bydlení, a když byt používáš k nájmu, jde podle zákona uplatnit jen poměrně. Úroky za dobu nájmu patří do výdajů z nájmu, a to jen při skutečných výdajích. S paušálem z nich nemáš nic.
 
 ## Fond oprav: výdaj už při zaplacení
 
@@ -2846,7 +2846,7 @@ Všechny příjmy z nájmu podle § 9 tvoří jeden dílčí základ daně. Prot
 
 ### Manželé ve společném jmění
 
-Patří-li byt do společného jmění manželů, zdaňují se příjmy z nájmu podle§ 9 odst. 2 ZDP jen u jednoho z manželů. Ten uvede celý příjem i všechny výdaje. Nájem se mezi manžele nedělí napůl.
+Patří-li byt do společného jmění manželů, zdaňují se příjmy z nájmu podle § 9 odst. 2 ZDP jen u jednoho z manželů. Ten uvede celý příjem i všechny výdaje. Nájem se mezi manžele nedělí napůl.
 
 ### Podílové spoluvlastnictví
 
@@ -3017,7 +3017,7 @@ Doklady pojmenuj tak, aby šly najít podle tabulky: 2026-03-14 Brno instalater 
 
 Přiznání za rok 2026 se podává do 1. 4. 2027 papírově a do 3. 5. 2027 elektronicky. Když ho podává daňový poradce, prodlužuje se lhůta podle § 136 odst. 2 daňového řádu na šest měsíců po konci roku, tedy do 1. 7. 2027.
 
-- Musí ho podat poradce. Prodloužená lhůta platí jen pro přiznání, které podá poradce, kterého jsi zmocnil. Poradcem se tu myslí daňový poradce nebo advokát. Účetní bez tohoto oprávnění ti ji nezajistí. Kdo ti přiznání jen připraví a podáš ho sám, má lhůtu 1. 4., případně 3. 5. elektronicky.
+- Musí ho podat poradce. Prodloužená lhůta platí jen pro přiznání, které podá poradce, kterého jsi zmocnil. Poradcem se tu myslí daňový poradce nebo advokát. Účetní bez tohoto oprávnění ti ji nezajistí. Když ti přiznání účetní jen připraví a podáš ho sám, máš lhůtu 1. 4., případně 3. 5. elektronicky.
 - Plná moc už nemusí být na úřadě do 1. dubna. Tohle pravidlo platilo do roku 2020. Dnes stačí, že přiznání nepodáš v základní lhůtě a podá ho poradce. Plnou moc přesto podepiš na jaře, ať se s tebou poradce počítá.
 - Podklady posílej dřív než v červnu. Rozumný termín je březen až duben. Na vyúčtování služeb od SVJ nečekej. Zálohy, které nájemníkům vyúčtováváš, do přiznání stejně nevstupují.
 
@@ -3165,7 +3165,7 @@ O výsledné dani dnes nejvíc rozhoduje obec. Vyhlášky s místními koeficien
 
 ## Daň a nájemník
 
-Častá otázka: můžu daň napsat nájemníkovi do vyúčtování služeb? Nemůžeš.Zálohy a vyúčtování se týkají jen služeb spojených s užíváním bytu podle zákona č. 67/2013 Sb., tedy tepla, vody, výtahu, úklidu, odpadu a podobně. Daň z nemovitých věcí mezi ně nepatří, je to povinnost vlastníka. Totéž platí pro fond oprav SVJ nebo pojištění bytu.
+Častá otázka: můžu daň napsat nájemníkovi do vyúčtování služeb? Nemůžeš. Zálohy a vyúčtování se týkají jen služeb spojených s užíváním bytu podle zákona č. 67/2013 Sb., tedy tepla, vody, výtahu, úklidu, odpadu a podobně. Daň z nemovitých věcí mezi ně nepatří, je to povinnost vlastníka. Totéž platí pro fond oprav SVJ nebo pojištění bytu.
 
 Co můžeš, je započítat daň do nájemného. Když nastavuješ výši nájemného, daň je jeden z nákladů, které má nájemné pokrýt. Dvě věci ale měj na paměti:
 
@@ -3321,7 +3321,7 @@ Housio vede u každého bytu zálohy i skutečně přijaté platby po měsícíc
 
 Co napsat
 
-Nechceš to počítat ručně? Použij kalkulačka vyúčtování služeb — počítá přímo v prohlížeči, nic se nikam neodesílá.
+Nechceš to počítat ručně? Použij kalkulačku vyúčtování služeb — počítá přímo v prohlížeči, nic se nikam neodesílá.
 
 ## Časté dotazy
 
@@ -4520,7 +4520,7 @@ U jednoho až dvou bytů ano, pokud máš jeden soubor a jednu složku na doklad
 
 **Je Housio zdarma?**
 
-Jedna nemovitost je zdarma bez časového omezení a bez karty. Placené plány začínají u patnácti bytů a přidávají smlouvy, výdaje, pojištění a doklady. Ceník je na webu.
+Jedna nemovitost s jedním nájemníkem je zdarma bez časového omezení a bez karty, včetně smluv, pojištění a výdajů. Pro víc nemovitostí jsou placené plány: Basic pokryje až 15 nemovitostí, Pro až 25. Aktuální ceny jsou v ceníku na webu.
 
 **Dostanu z Housia data ven, kdybych odešel?**
 
@@ -4758,7 +4758,7 @@ Rezervační smlouva se podepisuje rychle a často pod tlakem. Jedna tabulka př
 Spočítáno na příkladu
 
 Byt 2+kk za 4 200 000 Kč, nájemné 16 000 Kč. Z kupní ceny vychází hrubý výnos 4,6 %.
-Po připočtení 280 000 Kč vedlejších nákladů a vybavení je pořizovací cena 4 480 000 Kč a hrubý výnos klesá na 4,3 %. Po odečtení 36 000 Kč ročních nákladů, jednoho prázdného měsíce ze tří let a daně 22 608 Kč zbývá 128 112 Kč.
+Po připočtení 280 000 Kč vedlejších nákladů a vybavení je pořizovací cena 4 480 000 Kč a hrubý výnos klesá na 4,3 %. Po odečtení 36 000 Kč ročních nákladů, jednoho prázdného měsíce ze tří let a daně 22 608 Kč zbývá 128 059 Kč.
 Čistý výnos 2,9 % — pořád se může vyplatit, ale je to jiné číslo než 4,6 %, se kterým jsi do toho šel.
 
 V Housiu
@@ -4863,7 +4863,7 @@ Uplatnit úrok můžeš jen při skutečných výdajích. Při výdajovém pauš
 
 Na tohle pozor
 
-Nepleť si to s odpočtem úroků z úvěru na vlastní bytovou potřebupodle § 15, který si lidé odečítají od základu daně za bydlení. U bytu, který pronajímáš, jde o jinou věc: úrok je výdajem na dosažení příjmu podle § 24.
+Nepleť si to s odpočtem úroků z úvěru na vlastní bytovou potřebu podle § 15, který si lidé odečítají od základu daně za bydlení. U bytu, který pronajímáš, jde o jinou věc: úrok je výdajem na dosažení příjmu podle § 24.
 
 ## Čeho se u páky bát
 
@@ -4982,7 +4982,7 @@ Neosvobozený příjem z prodeje nemovitosti patří mezi ostatní příjmy podl
 | Prokazatelně vynaložené náklady na opravy a údržbu | je třeba mít doklady |
 | Technické zhodnocení | rekonstrukce, která zvýšila hodnotu |
 | Náklady spojené s prodejem | provize, znalecký posudek, právní služby |
-| Zaplacené odpisy, pokud jsi je uplatňoval | snižují daňovou vstupní cenu — pozor na to |
+| Odpisy, pokud jsi byt odepisoval | nejsou položkou navíc — o uplatněné odpisy se pořizovací cena naopak snižuje |
 
 Poslední řádek je u investičních bytů podstatný. Pokud jsi byt odpisoval a snižoval si tím daň z nájmu, při prodeji se to projeví — odečteš jen zůstatkovou cenu, ne celou pořizovací. Daňová úspora z odpisů se tak částečně vrací.
 
@@ -4997,7 +4997,7 @@ Výsledek se zdaní sazbou podle tvého celkového základu: 15 %, nad zákonný
 
 Na tohle pozor
 
-Dobrá zpráva na závěr: daň z nabytí nemovitých věcí už neexistuje.Zrušil ji zákon č. 386/2020 Sb. a kupující tedy ze čtyř procent z ceny neplatí nic. Pokud na ni někdo u prodeje upozorňuje, pracuje se zastaralými informacemi.
+Dobrá zpráva na závěr: daň z nabytí nemovitých věcí už neexistuje. Zrušil ji zákon č. 386/2020 Sb. a kupující tedy ze čtyř procent z ceny neplatí nic. Pokud na ni někdo u prodeje upozorňuje, pracuje se zastaralými informacemi.
 
 V Housiu
 

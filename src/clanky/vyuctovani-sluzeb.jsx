@@ -213,7 +213,7 @@ export default function VyuctovaniSluzeb() {
 
       <Ramecek druh="vzor">
         <p>
-          Nechceš to počítat ručně? Použij <OdkazKalkulacka slug="vyuctovani-sluzeb">kalkulačka vyúčtování služeb</OdkazKalkulacka> —
+          Nechceš to počítat ručně? Použij <OdkazKalkulacka slug="vyuctovani-sluzeb">kalkulačku vyúčtování služeb</OdkazKalkulacka> —
           počítá přímo v prohlížeči, nic se nikam neodesílá.
         </p>
       </Ramecek>

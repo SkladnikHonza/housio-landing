@@ -154,7 +154,7 @@ export default function NeplaticiNajemnik() {
       <P>
         In the past, getting a tenant out after the lease ended could easily take a year. Since 1 January 2026, a court can
         issue an <strong>eviction order (rozkaz k vyklizení)</strong> — without a hearing and without lengthy evidence, much like
-        a payment order for a debt. It only applies where the lease <strong>has already validly ended</strong>
+        a payment order for a debt. It only applies where the lease <strong>has already validly ended</strong>{' '}
         (by notice, agreement or expiry of the term) and the tenant still stays.
       </P>
       <Seznam cislovany>

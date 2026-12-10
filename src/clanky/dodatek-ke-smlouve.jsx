@@ -124,7 +124,7 @@ export default function DodatekKeSmlouve() {
         <Polozka><strong>Ústní dohoda.</strong> „Domluvili jsme se po telefonu“ se po roce dokazuje mizerně.</Polozka>
         <Polozka><strong>Dodatek bez data účinnosti.</strong> Pak se strany přou, od kdy platí nová částka.</Polozka>
         <Polozka><strong>Změna popsaná jen rozdílem.</strong> Místo „nájemné se zvyšuje o 1 500 Kč“ napiš celé nové znění článku.</Polozka>
-        <Polozka><strong>Prodloužení podepsané po uplynutí doby.</strong> To už nájem často běží na dobu neurčitou z obnovení a dodatek řeší něco jiného, než si myslíš.</Polozka>
+        <Polozka><strong>Prodloužení podepsané po uplynutí doby.</strong> Pokud nájemník mezitím bydlel dál a ty jsi ho nevyzval k vyklizení, nájem se mohl po třech měsících sám obnovit (na stejnou dobu, nejvýš na dva roky) a dodatek pak řeší něco jiného, než si myslíš.</Polozka>
         <Polozka><strong>Dodatek, který mění článek, jenž už jiný dodatek změnil.</strong> Odkazuj vždy na aktuální znění.</Polozka>
       </Seznam>
       <P>

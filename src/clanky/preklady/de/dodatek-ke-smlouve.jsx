@@ -128,7 +128,7 @@ export default function DodatekKeSmlouve() {
         <Polozka><strong>Mündliche Vereinbarung.</strong> „Wir haben das am Telefon ausgemacht“ lässt sich nach einem Jahr kaum beweisen.</Polozka>
         <Polozka><strong>Nachtrag ohne Datum des Inkrafttretens.</strong> Dann streiten die Parteien, ab wann der neue Betrag gilt.</Polozka>
         <Polozka><strong>Änderung nur als Differenz beschrieben.</strong> Statt „die Miete erhöht sich um 1.500 CZK“ schreiben Sie den vollständigen neuen Wortlaut des Artikels.</Polozka>
-        <Polozka><strong>Verlängerung nach Ablauf der Frist unterschrieben.</strong> Dann läuft das Mietverhältnis oft schon durch Erneuerung weiter, und der Nachtrag regelt etwas anderes, als Sie denken.</Polozka>
+        <Polozka><strong>Verlängerung nach Ablauf der Frist unterschrieben.</strong> Wenn der Mieter in der Zwischenzeit weiter dort gewohnt hat und Sie ihn nicht zur Räumung aufgefordert haben, kann sich das Mietverhältnis nach drei Monaten von selbst erneuert haben (für dieselbe Dauer, höchstens für zwei Jahre), und der Nachtrag regelt dann etwas anderes, als Sie denken.</Polozka>
         <Polozka><strong>Nachtrag, der einen Artikel ändert, den bereits ein anderer Nachtrag geändert hat.</strong> Verweisen Sie immer auf den aktuellen Wortlaut.</Polozka>
       </Seznam>
       <P>

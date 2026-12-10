@@ -230,7 +230,7 @@ export default function DanZNemovitychVeci() {
 
       <H2 id="najemnik">Daň a nájemník</H2>
       <P>
-        Častá otázka: můžu daň napsat nájemníkovi do vyúčtování služeb? <strong>Nemůžeš.</strong>
+        Častá otázka: můžu daň napsat nájemníkovi do vyúčtování služeb? <strong>Nemůžeš.</strong>{' '}
         Zálohy a vyúčtování se týkají jen služeb spojených s užíváním bytu podle zákona č. 67/2013
         Sb., tedy tepla, vody, výtahu, úklidu, odpadu a podobně. Daň z nemovitých věcí mezi ně
         nepatří, je to povinnost vlastníka. Totéž platí pro fond oprav SVJ nebo pojištění bytu.

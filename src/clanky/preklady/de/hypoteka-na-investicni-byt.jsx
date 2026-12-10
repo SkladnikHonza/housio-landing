@@ -156,7 +156,7 @@ export default function HypotekaNaInvesticniByt() {
       </P>
       <Ramecek druh="pozor">
         <p>
-          Verwechseln Sie das nicht mit dem Abzug von Zinsen aus einem Kredit für den <strong>eigenen Wohnbedarf</strong>
+          Verwechseln Sie das nicht mit dem Abzug von Zinsen aus einem Kredit für den <strong>eigenen Wohnbedarf</strong>{' '}
           nach <Zakon>§ 15</Zakon>, den man für das eigene Wohnen von der Steuerbemessungsgrundlage abzieht.
           Bei einer Wohnung, die Sie vermieten, geht es um etwas anderes: Die Zinsen sind eine Ausgabe zur Erzielung der Einnahmen
           nach <Zakon>§ 24</Zakon>.

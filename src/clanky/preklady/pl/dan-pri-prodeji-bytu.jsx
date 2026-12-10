@@ -159,7 +159,7 @@ export default function DanPriProdejiBytu() {
           ['Udokumentowane koszty napraw i konserwacji', 'trzeba mieć dokumenty'],
           ['Ulepszenie techniczne (technické zhodnocení)', 'remont, który zwiększył wartość'],
           ['Koszty związane ze sprzedażą', 'prowizja, operat szacunkowy, usługi prawne'],
-          ['Odpisy amortyzacyjne, jeśli je stosowałeś', 'obniżają podatkową cenę nabycia — uważaj na to'],
+          ['Odpisy amortyzacyjne, jeśli amortyzowałeś mieszkanie', 'nie są dodatkową pozycją — przeciwnie, cenę nabycia pomniejsza się o dokonane odpisy'],
         ]}
       />
       <P>
@@ -198,7 +198,7 @@ export default function DanPriProdejiBytu() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Dobra wiadomość na koniec: <strong>podatek od nabycia nieruchomości (daň z nabytí nemovitých věcí) już nie istnieje.</strong>
+          Dobra wiadomość na koniec: <strong>podatek od nabycia nieruchomości (daň z nabytí nemovitých věcí) już nie istnieje.</strong>{' '}
           Zniosła go ustawa nr 386/2020 Sb., więc kupujący nie płaci nic z czterech procent ceny.
           Jeśli ktoś przy sprzedaży na niego zwraca uwagę, opiera się na nieaktualnych informacjach.
         </p>

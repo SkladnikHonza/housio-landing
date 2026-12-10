@@ -163,7 +163,7 @@ export default function CoNelzeUctovatNajemnikovi() {
         </p>
       </Ramecek>
       <P>
-        Když SVJ změní zálohy na služby, můžeš změnit zálohy nájemníkovi. Podle
+        Když SVJ změní zálohy na služby, můžeš změnit zálohy nájemníkovi. Podle{' '}
         <Zakon>§ 4 odst. 4 zákona č. 67/2013 Sb.</Zakon> to jde v míře odpovídající změně ceny služby
         nebo z jiných oprávněných důvodů, a to nejdřív od měsíce po doručení písemného, řádně
         odůvodněného oznámení. Na zvýšení fondu oprav se tohle pravidlo nevztahuje, protože to

@@ -165,7 +165,7 @@ export default function DanPriProdejiBytu() {
           ['Los gastos de reparación y mantenimiento demostrables', 'hay que tener justificantes'],
           ['Las mejoras técnicas', 'una reforma que aumentó el valor'],
           ['Los gastos relacionados con la venta', 'comisión, tasación pericial, servicios jurídicos'],
-          ['Las amortizaciones aplicadas, si las aplicaste', 'reducen el valor fiscal de adquisición: ojo con esto'],
+          ['Las amortizaciones, si amortizaste el piso', 'no son una partida adicional: al contrario, el precio de adquisición se reduce en las amortizaciones aplicadas'],
         ]}
       />
       <P>

@@ -127,7 +127,7 @@ export default function DodatekKeSmlouve() {
         <Polozka><strong>Ustne porozumienie.</strong> „Umówiliśmy się przez telefon” po roku udowadnia się marnie.</Polozka>
         <Polozka><strong>Aneks bez daty wejścia w życie.</strong> Wtedy strony spierają się, od kiedy obowiązuje nowa kwota.</Polozka>
         <Polozka><strong>Zmiana opisana tylko różnicą.</strong> Zamiast „czynsz wzrasta o 1 500 CZK” napisz całe nowe brzmienie artykułu.</Polozka>
-        <Polozka><strong>Przedłużenie podpisane po upływie okresu.</strong> Wtedy najem często biegnie już na czas nieokreślony z odnowienia, a aneks reguluje coś innego, niż myślisz.</Polozka>
+        <Polozka><strong>Przedłużenie podpisane po upływie okresu.</strong> Jeśli najemca w międzyczasie dalej mieszkał, a ty nie wezwałeś go do opróżnienia lokalu, najem mógł po trzech miesiącach sam się odnowić (na ten sam okres, najwyżej na dwa lata), a aneks reguluje wtedy coś innego, niż myślisz.</Polozka>
         <Polozka><strong>Aneks zmieniający artykuł, który zmienił już inny aneks.</strong> Zawsze odwołuj się do aktualnego brzmienia.</Polozka>
       </Seznam>
       <P>

@@ -159,7 +159,7 @@ export default function DanPriProdejiBytu() {
           ['Preukázateľne vynaložené náklady na opravy a údržbu', 'treba mať doklady'],
           ['Technické zhodnotenie', 'rekonštrukcia, ktorá zvýšila hodnotu'],
           ['Náklady spojené s predajom', 'provízia, znalecký posudok, právne služby'],
-          ['Zaplatené odpisy, ak si ich uplatňoval', 'znižujú daňovú vstupnú cenu — pozor na to'],
+          ['Odpisy, ak si byt odpisoval', 'nie sú položkou navyše — o uplatnené odpisy sa obstarávacia cena naopak znižuje'],
         ]}
       />
       <P>
@@ -198,7 +198,7 @@ export default function DanPriProdejiBytu() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Dobrá správa na záver: <strong>daň z nadobudnutia nehnuteľných vecí už neexistuje.</strong>
+          Dobrá správa na záver: <strong>daň z nadobudnutia nehnuteľných vecí už neexistuje.</strong>{' '}
           Zrušil ju zákon č. 386/2020 Sb. a kupujúci teda zo štyroch percent z ceny neplatí nič.
           Ak na ňu niekto pri predaji upozorňuje, pracuje so zastaranými informáciami.
         </p>

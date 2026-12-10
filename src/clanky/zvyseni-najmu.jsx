@@ -155,19 +155,19 @@ export default function ZvyseniNajmu() {
       </P>
       <Seznam>
         <Polozka>
-          <strong>Navržené zvýšení spolu se zvýšeními za poslední tři roky nesmí přesáhnout 20 %.</strong>
+          <strong>Navržené zvýšení spolu se zvýšeními za poslední tři roky nesmí přesáhnout 20 %.</strong>{' '}
           Smyslem je zabránit tomu, aby se nájemník nalákal na nízké nájemné a pak mu skokově vyrostlo.
         </Polozka>
         <Polozka>
-          <strong>K návrhu podanému dřív než rok od posledního zvýšení se nepřihlíží.</strong>
+          <strong>K návrhu podanému dřív než rok od posledního zvýšení se nepřihlíží.</strong>{' '}
           Zvyšovat tedy můžeš nanejvýš jednou za dvanáct měsíců.
         </Polozka>
       </Seznam>
       <Ramecek druh="priklad">
         <p>
-          Nájemné je 20 000 Kč. Před dvěma lety jsi ho zvedl z 18 000 Kč, tedy o 11,1 %.
-          Do stropu zbývá zhruba 8,9 %, takže letos můžeš navrhnout nanejvýš okolo
-          <strong> 21 780 Kč</strong> — a jen tehdy, pokud tolik dávají srovnatelné byty v okolí.
+          Nájemné je 20 000 Kč. Před dvěma lety jsi ho zvedl z 18 000 Kč. Strop 20 % počítej
+          bezpečně z nájemného před tím zvýšením: 18 000 × 1,2 = 21 600 Kč. Letos tedy můžeš navrhnout
+          nanejvýš <strong>21 600 Kč</strong> — a jen tehdy, pokud tolik dávají srovnatelné byty v okolí.
         </p>
         <p>
           Za rok se do tříletého okna to staré zvýšení přestane počítat a prostor se zase otevře.

@@ -159,7 +159,7 @@ export default function DanPriProdejiBytu() {
           ['Les frais de réparation et d’entretien effectivement engagés', 'il faut avoir les justificatifs'],
           ['Les améliorations techniques', 'une rénovation qui a augmenté la valeur'],
           ['Les frais liés à la vente', 'commission, expertise, services juridiques'],
-          ['Les amortissements pratiqués, si vous en avez déduit', 'ils réduisent le prix d’acquisition fiscal — attention'],
+          ['Les amortissements, si vous avez amorti l’appartement', 'ce n’est pas un poste supplémentaire — au contraire, le prix d’acquisition est diminué des amortissements pratiqués'],
         ]}
       />
       <P>
@@ -198,7 +198,7 @@ export default function DanPriProdejiBytu() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Une bonne nouvelle pour finir : <strong>l’impôt sur l’acquisition de biens immobiliers n’existe plus.</strong>
+          Une bonne nouvelle pour finir : <strong>l’impôt sur l’acquisition de biens immobiliers n’existe plus.</strong>{' '}
           Il a été supprimé par la loi n° 386/2020 Sb., et l’acheteur ne paie donc plus rien des quatre pour cent du prix.
           Si quelqu’un vous le signale lors d’une vente, il travaille avec des informations dépassées.
         </p>

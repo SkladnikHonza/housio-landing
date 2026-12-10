@@ -126,7 +126,7 @@ export default function DodatekKeSmlouve() {
         <Polozka><strong>Acuerdo verbal.</strong> «Lo hablamos por teléfono» es dificilísimo de probar al cabo de un año.</Polozka>
         <Polozka><strong>Adenda sin fecha de efecto.</strong> Luego las partes discuten desde cuándo rige el nuevo importe.</Polozka>
         <Polozka><strong>Cambio descrito solo por la diferencia.</strong> En lugar de «la renta sube 1500 CZK», escribe la nueva redacción completa del artículo.</Polozka>
-        <Polozka><strong>Prórroga firmada después de vencer el plazo.</strong> Para entonces el arrendamiento a menudo ya se ha renovado por duración indefinida y la adenda regula algo distinto de lo que crees.</Polozka>
+        <Polozka><strong>Prórroga firmada después de vencer el plazo.</strong> Si el inquilino siguió viviendo allí entretanto y tú no le requeriste que desalojara, el arrendamiento pudo renovarse solo a los tres meses (por el mismo plazo, como máximo por dos años) y la adenda regula entonces algo distinto de lo que crees.</Polozka>
         <Polozka><strong>Adenda que modifica un artículo ya cambiado por otra adenda.</strong> Remite siempre a la redacción vigente.</Polozka>
       </Seznam>
       <P>

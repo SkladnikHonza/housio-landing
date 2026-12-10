@@ -160,7 +160,7 @@ export default function GaranceNajemneho() {
       <H2 id="podminky">Podmínky: strop nájemného a délka smluv</H2>
       <H3>Nejvyšší přípustné nájemné</H3>
       <P>
-        Nájemné nesmí při podpisu smlouvy přesáhnout <strong>nejvyšší přípustné nájemné</strong>
+        Nájemné nesmí při podpisu smlouvy přesáhnout <strong>nejvyšší přípustné nájemné</strong>{' '}
         (<Zakon>§ 9</Zakon>). Spočítá se jako podlahová plocha bytu krát údaj o výši nájemného,
         který ministerstvo pro místní rozvoj určuje aspoň jednou ročně z nabídkových cen nájmů
         nebo z cenové mapy nájemného ministerstva financí. Údaje jsou pro jednotlivé obvody obcí

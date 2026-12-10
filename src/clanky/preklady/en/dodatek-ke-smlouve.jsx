@@ -126,7 +126,7 @@ export default function DodatekKeSmlouve() {
         <Polozka><strong>Verbal agreement.</strong> “We agreed on the phone” is miserable to prove a year later.</Polozka>
         <Polozka><strong>An amendment without an effective date.</strong> Then the parties argue about when the new amount applies from.</Polozka>
         <Polozka><strong>A change described only as a difference.</strong> Instead of “the rent increases by 1,500 CZK”, write out the full new wording of the clause.</Polozka>
-        <Polozka><strong>An extension signed after the term has expired.</strong> By then the lease is often already running for an indefinite period through renewal, and the amendment covers something other than you think.</Polozka>
+        <Polozka><strong>An extension signed after the term has expired.</strong> If the tenant kept living there in the meantime and you didn’t ask them to move out, the lease may have renewed itself after three months (for the same term, at most two years), and the amendment then covers something other than you think.</Polozka>
         <Polozka><strong>An amendment changing a clause that another amendment already changed.</strong> Always refer to the current wording.</Polozka>
       </Seznam>
       <P>

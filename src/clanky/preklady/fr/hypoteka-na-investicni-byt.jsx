@@ -156,7 +156,7 @@ export default function HypotekaNaInvesticniByt() {
       </P>
       <Ramecek druh="pozor">
         <p>
-          Ne confondez pas avec la déduction des intérêts d’un crédit pour <strong>son propre logement</strong>
+          Ne confondez pas avec la déduction des intérêts d’un crédit pour <strong>son propre logement</strong>{' '}
           selon le <Zakon>§ 15</Zakon>, que l’on déduit de la base imposable au titre de sa résidence.
           Pour un appartement que vous louez, c’est autre chose : les intérêts sont une dépense engagée pour obtenir le revenu
           selon le <Zakon>§ 24</Zakon>.

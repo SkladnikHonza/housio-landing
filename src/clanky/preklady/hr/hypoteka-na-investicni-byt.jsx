@@ -156,7 +156,7 @@ export default function HypotekaNaInvesticniByt() {
       </P>
       <Ramecek druh="pozor">
         <p>
-          Nemoj to brkati s odbitkom kamata na kredit za <strong>vlastitu stambenu potrebu</strong>
+          Nemoj to brkati s odbitkom kamata na kredit za <strong>vlastitu stambenu potrebu</strong>{' '}
           prema <Zakon>§ 15</Zakon>, koji ljudi odbijaju od porezne osnovice za stanovanje.
           Kod stana koji iznajmljuješ radi se o drugoj stvari: kamata je izdatak za ostvarivanje prihoda
           prema <Zakon>§ 24</Zakon>.

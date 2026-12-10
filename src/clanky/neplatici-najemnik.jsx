@@ -154,7 +154,7 @@ export default function NeplaticiNajemnik() {
       <P>
         Dřív trvalo vystěhování nájemníka po skončení nájmu klidně rok. Od 1. 1. 2026 může soud
         vydat <strong>rozkaz k vyklizení</strong> — bez jednání a bez dlouhého dokazování, podobně jako
-        platební rozkaz u dluhu. Platí jen pro situaci, kdy nájem <strong>už platně skončil</strong>
+        platební rozkaz u dluhu. Platí jen pro situaci, kdy nájem <strong>už platně skončil</strong>{' '}
         (výpovědí, dohodou nebo uplynutím doby) a nájemník přesto zůstává.
       </P>
       <Seznam cislovany>

@@ -125,7 +125,7 @@ export default function DodatekKeSmlouve() {
         <Polozka><strong>Usmeni dogovor.</strong> „Dogovorili smo se telefonom“ nakon godinu dana jadno se dokazuje.</Polozka>
         <Polozka><strong>Dodatak bez datuma stupanja na snagu.</strong> Onda se strane spore od kada vrijedi novi iznos.</Polozka>
         <Polozka><strong>Promjena opisana samo razlikom.</strong> Umjesto „najamnina se povisuje za 1.500 CZK“ napiši cijeli novi tekst članka.</Polozka>
-        <Polozka><strong>Produljenje potpisano nakon isteka razdoblja.</strong> Tada najam često već traje na neodređeno vrijeme zbog obnove, a dodatak rješava nešto drugo nego što misliš.</Polozka>
+        <Polozka><strong>Produljenje potpisano nakon isteka razdoblja.</strong> Ako je najmoprimac u međuvremenu nastavio stanovati, a ti ga nisi pozvao da se iseli, najam se mogao nakon tri mjeseca sam obnoviti (na isto razdoblje, najviše na dvije godine), a dodatak tada rješava nešto drugo nego što misliš.</Polozka>
         <Polozka><strong>Dodatak koji mijenja članak koji je već promijenio drugi dodatak.</strong> Uvijek se pozivaj na važeći tekst.</Polozka>
       </Seznam>
       <P>

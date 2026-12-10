@@ -157,7 +157,7 @@ export default function GdprPronajimatel() {
         </Polozka>
         <Polozka>
           <strong>Klären Sie, an wen Sie Daten weitergeben.</strong> Hausverwaltung, Buchhalter, Software — mit
-          jedem, der für Sie Daten verarbeitet, sollten Sie einen <OdkazHeslo slug="svj">Auftragsverarbeitungsvertrag</OdkazHeslo> haben.
+          jedem, der für Sie Daten verarbeitet, sollten Sie einen Auftragsverarbeitungsvertrag haben.
         </Polozka>
         <Polozka>
           <strong>Nutzen Sie für Verträge keinen öffentlichen Speicher ohne Passwort</strong> und schicken Sie

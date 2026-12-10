@@ -154,8 +154,8 @@ export default function GdprPronajimatel() {
         </Polozka>
         <Polozka>
           <strong>Sprawdź, komu przekazujesz dane.</strong> Zarządca budynku, księgowa, oprogramowanie —
-          z każdym, kto przetwarza dla ciebie dane, powinieneś mieć <OdkazHeslo slug="svj">umowę
-          powierzenia przetwarzania</OdkazHeslo>.
+          z każdym, kto przetwarza dla ciebie dane, powinieneś mieć umowę
+          powierzenia przetwarzania.
         </Polozka>
         <Polozka>
           <strong>Nie trzymaj umów w publicznym schowku bez hasła</strong> i nie wysyłaj skanów

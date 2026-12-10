@@ -154,7 +154,7 @@ export default function NeplaticiNajemnik() {
       <P>
         Auparavant, faire partir un locataire après la fin du bail pouvait facilement prendre un an. Depuis le 1er janvier 2026, le tribunal peut
         rendre une <strong>ordonnance d’évacuation (rozkaz k vyklizení)</strong> — sans audience et sans longue administration de preuves, comme
-        l’injonction de payer pour une dette. Elle ne vaut que lorsque le bail <strong>a déjà valablement pris fin</strong>
+        l’injonction de payer pour une dette. Elle ne vaut que lorsque le bail <strong>a déjà valablement pris fin</strong>{' '}
         (par congé, par accord ou à l’expiration de sa durée) et que le locataire reste malgré tout.
       </P>
       <Seznam cislovany>

@@ -157,7 +157,7 @@ export default function NeplaticiNajemnik() {
         Antes, desalojar a un inquilino tras terminar el arrendamiento podía llevar perfectamente un año.
         Desde el 1 de enero de 2026, el juzgado puede dictar una <strong>orden de desalojo</strong> (rozkaz
         k vyklizení): sin vista y sin una larga práctica de pruebas, de forma parecida al requerimiento de
-        pago de una deuda. Solo vale cuando el arrendamiento <strong>ya ha terminado válidamente</strong>
+        pago de una deuda. Solo vale cuando el arrendamiento <strong>ya ha terminado válidamente</strong>{' '}
         (por preaviso, por acuerdo o por vencimiento del plazo) y aun así el inquilino se queda.
       </P>
       <Seznam cislovany>

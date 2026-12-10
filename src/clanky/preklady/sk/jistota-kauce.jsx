@@ -139,7 +139,7 @@ export default function JistotaKauce() {
           podľa výpočtu 2 100 Kč.
         </p>
         <p>
-          Vraciaš 50 000 − 20 000 − 3 400 − 4 200 + 2 100 = <strong>24 500 Kč</strong>
+          Vraciaš 50 000 − 20 000 − 3 400 − 4 200 + 2 100 = <strong>24 500 Kč</strong>{' '}
           a k tomu prikladáš faktúru a vyúčtovanie.
         </p>
       </Ramecek>

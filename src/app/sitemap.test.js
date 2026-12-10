@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import sitemap from './sitemap'
 import { routing } from '@/i18n/routing'
-import { CLANKY } from '@/clanky'
+import { CLANKY, jazykyClanku } from '@/clanky'
 import { BASE } from '@/lib/seo'
 
 // Sitemapa se generuje z kódu. Test hlídá, že se při přidání stránky nebo
@@ -25,12 +25,14 @@ describe('sitemapa', () => {
     for (const c of CLANKY) expect(ADRESY).toContain(`${BASE}/blog/${c.slug}`)
   })
 
-  it('články jsou jen česky, bez jazykových variant', () => {
-    for (const l of routing.locales.filter((x) => x !== routing.defaultLocale)) {
-      expect(ADRESY).not.toContain(`${BASE}/${l}/blog`)
+  it('články jsou v jazycích, do kterých jsou přeložené, s hreflangem', () => {
+    const slug = CLANKY[0].slug
+    for (const l of jazykyClanku(slug)) {
+      const url = l === routing.defaultLocale ? `${BASE}/blog/${slug}` : `${BASE}/${l}/blog/${slug}`
+      const z = MAPA.find((x) => x.url === url)
+      expect(z, url).toBeDefined()
+      expect(Object.keys(z.alternates.languages)).toContain('x-default')
     }
-    const clanek = MAPA.find((z) => z.url === `${BASE}/blog/${CLANKY[0].slug}`)
-    expect(clanek.alternates).toBeUndefined()
   })
 
   it('žádná adresa není dvakrát', () => {

@@ -159,7 +159,7 @@ export default function DanPriProdejiBytu() {
           ['Dokazivo nastali troškovi popravaka i održavanja', 'potrebno je imati dokumente'],
           ['Tehničko poboljšanje', 'rekonstrukcija koja je povećala vrijednost'],
           ['Troškovi povezani s prodajom', 'provizija, vještačenje, pravne usluge'],
-          ['Amortizacija, ako si je koristio', 'smanjuje poreznu nabavnu vrijednost — pazi na to'],
+          ['Amortizacija, ako si stan amortizirao', 'nije dodatna stavka — naprotiv, nabavna cijena umanjuje se za iskorištenu amortizaciju'],
         ]}
       />
       <P>
@@ -198,7 +198,7 @@ export default function DanPriProdejiBytu() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Dobra vijest za kraj: <strong>porez na stjecanje nekretnina više ne postoji.</strong>
+          Dobra vijest za kraj: <strong>porez na stjecanje nekretnina više ne postoji.</strong>{' '}
           Ukinuo ga je Zakon br. 386/2020 Zb. pa kupac od četiri posto cijene ne plaća ništa.
           Ako te netko kod prodaje na njega upozorava, radi sa zastarjelim informacijama.
         </p>

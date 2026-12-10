@@ -176,7 +176,7 @@ export default function NeplaticiNajemnik() {
         </Polozka>
         <Polozka>
           <strong>Senza opposizione</strong> l’ingiunzione passa in giudicato e diventa titolo esecutivo:
-          l’ufficiale giudiziario può sgomberare l’appartamento. <strong>Con l’opposizione</strong>
+          l’ufficiale giudiziario può sgomberare l’appartamento. <strong>Con l’opposizione</strong>{' '}
           l’ingiunzione decade e il tribunale esamina la causa con un procedimento ordinario.
         </Polozka>
       </Seznam>

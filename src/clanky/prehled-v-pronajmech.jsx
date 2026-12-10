@@ -30,7 +30,7 @@ export const META = {
     },
     {
       otazka: 'Je Housio zdarma?',
-      odpoved: 'Jedna nemovitost je zdarma bez časového omezení a bez karty. Placené plány začínají u patnácti bytů a přidávají smlouvy, výdaje, pojištění a doklady. Ceník je na webu.',
+      odpoved: 'Jedna nemovitost s jedním nájemníkem je zdarma bez časového omezení a bez karty, včetně smluv, pojištění a výdajů. Pro víc nemovitostí jsou placené plány: Basic pokryje až 15 nemovitostí, Pro až 25. Aktuální ceny jsou v ceníku na webu.',
     },
     {
       otazka: 'Dostanu z Housia data ven, kdybych odešel?',

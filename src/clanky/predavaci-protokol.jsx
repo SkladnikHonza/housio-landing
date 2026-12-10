@@ -72,7 +72,7 @@ export default function PredavaciProtokol() {
         <Polozka><strong>Počet předaných klíčů</strong> od bytu, domu, schránky, sklepa a případných čipů.</Polozka>
         <Polozka><strong>Soupis vybavení</strong> — spotřebiče včetně typu, nábytek, osvětlení.</Polozka>
         <Polozka><strong>Stav místností</strong> stručně a konkrétně, včetně již existujících závad.</Polozka>
-        <Polozka><strong>Odečet čistoty</strong> — kdy byl byt naposledy vymalován, stav podlah.</Polozka>
+        <Polozka><strong>Celkový stav</strong> — kdy byl byt naposledy vymalován, stav podlah.</Polozka>
         <Polozka><strong>Podpisy obou stran</strong> a poznámka, že fotky tvoří přílohu.</Polozka>
       </Seznam>
       <Ramecek druh="pozor">

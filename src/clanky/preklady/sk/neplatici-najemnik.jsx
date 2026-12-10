@@ -154,7 +154,7 @@ export default function NeplaticiNajemnik() {
       <P>
         Kedysi trvalo vysťahovanie nájomcu po skončení nájmu pokojne rok. Od 1. 1. 2026 môže súd
         vydať <strong>príkaz na vypratanie</strong> (rozkaz k vyklizení) — bez pojednávania a bez dlhého dokazovania, podobne ako
-        platobný rozkaz pri dlhu. Platí len pre situáciu, keď nájom <strong>už platne skončil</strong>
+        platobný rozkaz pri dlhu. Platí len pre situáciu, keď nájom <strong>už platne skončil</strong>{' '}
         (výpoveďou, dohodou alebo uplynutím doby) a nájomca napriek tomu zostáva.
       </P>
       <Seznam cislovany>

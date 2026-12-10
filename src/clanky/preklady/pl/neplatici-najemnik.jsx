@@ -154,7 +154,7 @@ export default function NeplaticiNajemnik() {
       <P>
         Kiedyś eksmisja najemcy po zakończeniu najmu trwała nawet rok. Od 1 stycznia 2026 roku sąd może
         wydać <strong>nakaz opróżnienia</strong> — bez rozprawy i bez długiego postępowania dowodowego, podobnie jak
-        nakaz zapłaty przy długu. Dotyczy to tylko sytuacji, gdy najem <strong>już ważnie się zakończył</strong>
+        nakaz zapłaty przy długu. Dotyczy to tylko sytuacji, gdy najem <strong>już ważnie się zakończył</strong>{' '}
         (wypowiedzeniem, porozumieniem lub upływem okresu), a najemca mimo to zostaje.
       </P>
       <Seznam cislovany>

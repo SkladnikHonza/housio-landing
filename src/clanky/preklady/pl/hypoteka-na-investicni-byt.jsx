@@ -156,7 +156,7 @@ export default function HypotekaNaInvesticniByt() {
       </P>
       <Ramecek druh="pozor">
         <p>
-          Nie myl tego z odliczeniem odsetek od kredytu na <strong>własne potrzeby mieszkaniowe</strong>
+          Nie myl tego z odliczeniem odsetek od kredytu na <strong>własne potrzeby mieszkaniowe</strong>{' '}
           według <Zakon>§ 15</Zakon>, które ludzie odliczają od podstawy opodatkowania za mieszkanie, w którym mieszkają.
           Przy mieszkaniu, które wynajmujesz, chodzi o coś innego: odsetki są kosztem uzyskania przychodu
           według <Zakon>§ 24</Zakon>.

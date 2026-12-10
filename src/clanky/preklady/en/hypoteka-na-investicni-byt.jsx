@@ -156,7 +156,7 @@ export default function HypotekaNaInvesticniByt() {
       </P>
       <Ramecek druh="pozor">
         <p>
-          Don’t confuse this with deducting interest on a loan for <strong>your own housing needs</strong>
+          Don’t confuse this with deducting interest on a loan for <strong>your own housing needs</strong>{' '}
           under <Zakon>§ 15</Zakon>, which people deduct from the tax base for their own home.
           For a flat you rent out, it’s a different matter: the interest is an expense incurred to earn income
           under <Zakon>§ 24</Zakon>.

@@ -240,7 +240,7 @@ export default function PodkladyProUcetni() {
         <Polozka>
           <strong>Musí ho podat poradce.</strong> Prodloužená lhůta platí jen pro přiznání, které
           podá poradce, kterého jsi zmocnil. Poradcem se tu myslí daňový poradce nebo advokát. Účetní bez tohoto oprávnění ti ji nezajistí.
-          Kdo ti přiznání jen připraví a podáš ho sám, má lhůtu 1. 4., případně 3. 5. elektronicky.
+          Když ti přiznání účetní jen připraví a podáš ho sám, máš lhůtu 1. 4., případně 3. 5. elektronicky.
         </Polozka>
         <Polozka>
           <strong>Plná moc už nemusí být na úřadě do 1. dubna.</strong> Tohle pravidlo platilo do roku

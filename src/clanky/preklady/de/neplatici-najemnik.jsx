@@ -154,7 +154,7 @@ export default function NeplaticiNajemnik() {
       <P>
         Früher dauerte es nach Beendigung des Mietverhältnisses gut und gern ein Jahr, einen Mieter hinauszubekommen. Seit dem 1. 1. 2026 kann das Gericht
         einen <strong>Räumungsbefehl (rozkaz k vyklizení)</strong> erlassen — ohne Verhandlung und ohne lange Beweisaufnahme, ähnlich wie
-        einen Zahlungsbefehl bei Schulden. Er gilt nur für die Situation, in der das Mietverhältnis <strong>bereits wirksam beendet ist</strong>
+        einen Zahlungsbefehl bei Schulden. Er gilt nur für die Situation, in der das Mietverhältnis <strong>bereits wirksam beendet ist</strong>{' '}
         (durch Kündigung, Vereinbarung oder Zeitablauf) und der Mieter trotzdem bleibt.
       </P>
       <Seznam cislovany>

@@ -159,7 +159,7 @@ export default function GdprPronajimatel() {
         <Polozka>
           <strong>Identifiez à qui vous transmettez les données.</strong> Gestionnaire de l’immeuble,
           comptable, logiciel — avec chaque personne qui traite des données pour votre compte, vous
-          devriez avoir un <OdkazHeslo slug="svj">contrat de sous-traitance</OdkazHeslo>.
+          devriez avoir un contrat de sous-traitance.
         </Polozka>
         <Polozka>
           <strong>N’utilisez pas de stockage public sans mot de passe pour vos baux</strong> et

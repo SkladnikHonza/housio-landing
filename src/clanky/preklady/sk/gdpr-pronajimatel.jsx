@@ -152,8 +152,8 @@ export default function GdprPronajimatel() {
         </Polozka>
         <Polozka>
           <strong>Zisti, komu údaje odovzdávaš.</strong> Správca domu, účtovník, softvér — s každým,
-          kto pre teba údaje spracúva, by si mal mať <OdkazHeslo slug="svj">sprostredkovateľskú
-          zmluvu</OdkazHeslo> (zpracovatelská smlouva).
+          kto pre teba údaje spracúva, by si mal mať sprostredkovateľskú
+          zmluvu (zpracovatelská smlouva).
         </Polozka>
         <Polozka>
           <strong>Nepoužívaj na zmluvy verejné úložisko bez hesla</strong> a neposielaj skeny

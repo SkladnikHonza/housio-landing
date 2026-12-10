@@ -156,7 +156,7 @@ export default function HypotekaNaInvesticniByt() {
       </P>
       <Ramecek druh="pozor">
         <p>
-          Nezamieňaj si to s odpočtom úrokov z úveru na <strong>vlastnú bytovú potrebu</strong>
+          Nezamieňaj si to s odpočtom úrokov z úveru na <strong>vlastnú bytovú potrebu</strong>{' '}
           podľa <Zakon>§ 15</Zakon>, ktorý si ľudia odpočítavajú od základu dane za bývanie.
           Pri byte, ktorý prenajímaš, ide o inú vec: úrok je výdavkom na dosiahnutie príjmu
           podľa <Zakon>§ 24</Zakon>.

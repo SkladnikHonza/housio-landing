@@ -154,8 +154,8 @@ export default function GdprPronajimatel() {
         </Polozka>
         <Polozka>
           <strong>Scopri a chi trasmetti i dati.</strong> Amministratore del condominio, commercialista,
-          software: con chiunque tratti dati per tuo conto dovresti avere un <OdkazHeslo slug="svj">contratto
-          di trattamento dati</OdkazHeslo>.
+          software: con chiunque tratti dati per tuo conto dovresti avere un contratto
+          di trattamento dati.
         </Polozka>
         <Polozka>
           <strong>Non usare per i contratti uno spazio di archiviazione pubblico senza password</strong> e

@@ -153,8 +153,8 @@ export default function GdprPronajimatel() {
         </Polozka>
         <Polozka>
           <strong>Utvrdi kome prosljeđuješ podatke.</strong> Upravitelj zgrade, knjigovođa, softver — sa
-          svakim tko za tebe obrađuje podatke trebao bi imati <OdkazHeslo slug="svj">ugovor
-          o obradi</OdkazHeslo>.
+          svakim tko za tebe obrađuje podatke trebao bi imati ugovor
+          o obradi.
         </Polozka>
         <Polozka>
           <strong>Ne koristi za ugovore javnu pohranu bez lozinke</strong> i ne šalji skenove

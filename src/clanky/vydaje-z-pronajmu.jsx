@@ -86,7 +86,7 @@ export default function VydajeZPronajmu() {
       </Seznam>
       <Ramecek druh="priklad">
         <p>
-          <strong>Byt 2+kk za 2 000 000 Kč, nájemné 15 000 Kč měsíčně, tedy 180 000 Kč ročně.</strong>
+          <strong>Byt 2+kk se vstupní cenou 2 000 000 Kč bez podílu na pozemku, nájemné 15 000 Kč měsíčně, tedy 180 000 Kč ročně.</strong>
         </p>
         <p>
           <strong>Paušál:</strong> výdaje 54 000 Kč, základ daně 126 000 Kč, daň 15 % = 18 900 Kč.
@@ -142,7 +142,7 @@ export default function VydajeZPronajmu() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Úroky z hypotéky si nemůžeš odečíst dvakrát. Odpočet úroků od základu daně podle
+          Úroky z hypotéky si nemůžeš odečíst dvakrát. Odpočet úroků od základu daně podle{' '}
           <Zakon>§ 15 ZDP</Zakon> je určený pro vlastní bydlení, a když byt používáš k nájmu, jde
           podle zákona uplatnit jen poměrně. Úroky za dobu nájmu patří do výdajů z nájmu, a to jen
           při skutečných výdajích. S paušálem z nich nemáš nic.
@@ -272,7 +272,7 @@ export default function VydajeZPronajmu() {
       </P>
       <H3>Manželé ve společném jmění</H3>
       <P>
-        Patří-li byt do společného jmění manželů, zdaňují se příjmy z nájmu podle
+        Patří-li byt do společného jmění manželů, zdaňují se příjmy z nájmu podle{' '}
         <Zakon>§ 9 odst. 2 ZDP</Zakon> <strong>jen u jednoho z manželů</strong>. Ten uvede celý příjem
         i všechny výdaje. Nájem se mezi manžele nedělí napůl.
       </P>

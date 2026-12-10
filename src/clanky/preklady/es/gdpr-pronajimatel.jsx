@@ -154,8 +154,8 @@ export default function GdprPronajimatel() {
         </Polozka>
         <Polozka>
           <strong>Averigua a quién cedes los datos.</strong> Administrador del edificio, gestor, software:
-          con cada uno que trate datos por cuenta tuya deberías tener un <OdkazHeslo slug="svj">contrato de
-          encargado del tratamiento</OdkazHeslo>.
+          con cada uno que trate datos por cuenta tuya deberías tener un contrato de
+          encargado del tratamiento.
         </Polozka>
         <Polozka>
           <strong>No uses para los contratos un almacenamiento público sin contraseña</strong> y no envíes

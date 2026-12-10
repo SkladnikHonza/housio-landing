@@ -168,7 +168,7 @@ export default function JistotaKauce() {
 
       <Ramecek druh="vzor">
         <p>
-          Nechceš to počítat ručně? Použij <OdkazKalkulacka slug="urok-z-kauce">kalkulačka úroku z kauce</OdkazKalkulacka> —
+          Nechceš to počítat ručně? Použij <OdkazKalkulacka slug="urok-z-kauce">kalkulačku úroku z kauce</OdkazKalkulacka> —
           počítá přímo v prohlížeči, nic se nikam neodesílá.
         </p>
       </Ramecek>

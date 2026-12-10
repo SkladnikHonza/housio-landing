@@ -159,7 +159,7 @@ export default function DanPriProdejiBytu() {
           ['Nachweislich aufgewendete Kosten für Reparaturen und Instandhaltung', 'Belege sind nötig'],
           ['Technische Wertverbesserung', 'eine Renovierung, die den Wert erhöht hat'],
           ['Kosten im Zusammenhang mit dem Verkauf', 'Provision, Sachverständigengutachten, Rechtsberatung'],
-          ['Geltend gemachte Abschreibungen, falls Sie welche angesetzt haben', 'sie mindern den steuerlichen Anschaffungswert — Vorsicht'],
+          ['Abschreibungen, falls Sie die Wohnung abgeschrieben haben', 'kein zusätzlicher Posten — im Gegenteil, der Anschaffungspreis mindert sich um die geltend gemachten Abschreibungen'],
         ]}
       />
       <P>
@@ -196,7 +196,7 @@ export default function DanPriProdejiBytu() {
       </Seznam>
       <Ramecek druh="pozor">
         <p>
-          Eine gute Nachricht zum Schluss: <strong>Die Grunderwerbsteuer (daň z nabytí nemovitých věcí) gibt es nicht mehr.</strong>
+          Eine gute Nachricht zum Schluss: <strong>Die Grunderwerbsteuer (daň z nabytí nemovitých věcí) gibt es nicht mehr.</strong>{' '}
           Abgeschafft hat sie das Gesetz Nr. 386/2020 Slg., der Käufer zahlt also von den vier Prozent des Preises nichts.
           Wenn jemand beim Verkauf darauf hinweist, arbeitet er mit veralteten Informationen.
         </p>
