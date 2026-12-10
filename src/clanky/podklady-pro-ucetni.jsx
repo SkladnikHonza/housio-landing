@@ -258,6 +258,9 @@ export default function PodkladyProUcetni() {
         pronajímatele</OdkazClanek>, výpočet paušálu proti skutečným výdajům v článku
         o <OdkazClanek slug="dane-z-pronajmu">daních z pronájmu</OdkazClanek> a v
         <OdkazKalkulacka slug="dan-z-pronajmu"> kalkulačce daně z pronájmu</OdkazKalkulacka>.
+        Které výdaje si můžeš odečíst, rozebírá článek
+        o <OdkazClanek slug="vydaje-z-pronajmu">skutečných výdajích</OdkazClanek>, jak nastavit
+        zálohy na další rok článek o <OdkazClanek slug="zalohy-na-sluzby">zálohách na služby</OdkazClanek>.
       </P>
       <Ramecek druh="vzor">
         <p>

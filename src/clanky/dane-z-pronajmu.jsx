@@ -126,6 +126,10 @@ export default function DaneZPronajmu() {
           Hranicí je 80 000 Kč za zdaňovací období na jednom majetku.
         </p>
       </Ramecek>
+      <P>
+        Podrobný rozbor jednotlivých položek a dokladů je v článku
+        o <OdkazClanek slug="vydaje-z-pronajmu">skutečných výdajích z pronájmu</OdkazClanek>.
+      </P>
 
       <H2 id="odpisy">Odpisy — položka, kterou paušál nikdy nedožene</H2>
       <P>

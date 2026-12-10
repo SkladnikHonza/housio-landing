@@ -194,6 +194,8 @@ export default function PlisenVByte() {
         Když jde o vadu, kterou máš odstranit ty, a neodstraníš ji bez zbytečného odkladu
         a řádně, může ji nájemník odstranit sám a chtít náhradu odůvodněných nákladů, případně
         slevu z nájemného. To neplatí, pokud vada není podstatná (<Zakon>§ 2265 odst. 2</Zakon>).
+        Obecný postup u hlášených vad je v článku
+        o <OdkazClanek slug="zavady-a-opravy">závadách a opravách</OdkazClanek>.
       </P>
       <Seznam>
         <Polozka>

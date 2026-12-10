@@ -93,7 +93,8 @@ export default function UzaverkaRokuPronajimatele() {
         </Polozka>
         <Polozka>
           <strong>Posbírej doklady o výdajích.</strong> Faktury za opravy, pojištění, fond oprav,
-          úroky z hypotéky. Pokud uplatňuješ skutečné výdaje, bez dokladu výdaj nemáš.
+          úroky z hypotéky. Pokud uplatňuješ skutečné výdaje, bez dokladu výdaj nemáš. Co všechno se počítá, je
+          v článku o <OdkazClanek slug="vydaje-z-pronajmu">skutečných výdajích</OdkazClanek>.
         </Polozka>
         <Polozka>
           <strong>Drobné opravy.</strong> Roční strop se počítá za kalendářní rok. Od ledna začíná
@@ -113,14 +114,15 @@ export default function UzaverkaRokuPronajimatele() {
         </Polozka>
         <Polozka>
           <strong>Daň z nemovitých věcí.</strong> Přiznání podáváš jen při změně, například když
-          jsi v roce 2026 koupil byt. Lhůta je 1. 2. 2027. Pokud se nic nezměnilo, přijde ti
-          na jaře jen platební údaje. Obce mohou měnit místní koeficient, takže se částka může
-          změnit, i když jsi nic nepodával.
+          jsi v roce 2026 koupil byt. Lhůta je 1. 2. 2027. Pokud se nic nezměnilo, nepodáváš nic
+          a jen zaplatíš do 31. 5. Obce mohou měnit místní koeficient, takže se částka může
+          změnit, i když jsi nic nepodával. Víc v článku
+          o <OdkazClanek slug="dan-z-nemovitych-veci">dani z nemovitých věcí</OdkazClanek>.
         </Polozka>
         <Polozka>
           <strong>Zálohy na služby na rok 2027.</strong> Od ledna se mění ceny energií. Když víš,
-          že zálohy nebudou stačit, uprav je hned, ne až po vyúčtování. Jak to jde bez dodatku,
-          je v článku o <OdkazClanek slug="vyuctovani-sluzeb">vyúčtování služeb</OdkazClanek>.
+          že zálohy nebudou stačit, uprav je hned, ne až po vyúčtování. Jak novou zálohu spočítat
+          a oznámit, je v článku o <OdkazClanek slug="zalohy-na-sluzby">zálohách na služby</OdkazClanek>.
         </Polozka>
       </Seznam>
 
@@ -130,7 +132,8 @@ export default function UzaverkaRokuPronajimatele() {
           <strong>Přiznání k dani z příjmů za rok 2026.</strong> Rozhodni se mezi 30% paušálem
           a skutečnými výdaji, sečti příjmy po bytech a podej přiznání do 1. 4., elektronicky
           do 3. 5. Postup je v článku o <OdkazClanek slug="dane-z-pronajmu">daních
-          z pronájmu</OdkazClanek> a spočítat si to můžeš
+          z pronájmu</OdkazClanek>, co předat účetní, v článku
+          o <OdkazClanek slug="podklady-pro-ucetni">podkladech pro účetní</OdkazClanek> a spočítat si to můžeš
           v <OdkazKalkulacka slug="dan-z-pronajmu">kalkulačce daně z pronájmu</OdkazKalkulacka>.
         </Polozka>
         <Polozka>
@@ -155,7 +158,7 @@ export default function UzaverkaRokuPronajimatele() {
           o <OdkazClanek slug="povinne-revize">povinných revizích</OdkazClanek>.
         </Polozka>
         <Polozka><strong>Konce smluv na dobu určitou:</strong> u každé si poznač, kdy se rozhodneš o prodloužení. Tři měsíce mlčení po konci znamenají obnovení nájmu.</Polozka>
-        <Polozka><strong>Výročí pojištění:</strong> pojistka bytu nebo odpovědnosti se dá změnit jen k výročí.</Polozka>
+        <Polozka><strong>Výročí pojištění:</strong> pojistku bytu nebo odpovědnosti obvykle změníš nebo vypovíš k výročí. Co má pronajímatel pojistit, je v článku o <OdkazClanek slug="pojisteni-pronajimaneho-bytu">pojištění pronajímaného bytu</OdkazClanek>.</Polozka>
         <Polozka><strong>Kauce:</strong> zkontroluj, že máš u každé smlouvy zapsanou výši a datum přijetí.</Polozka>
       </Seznam>
 

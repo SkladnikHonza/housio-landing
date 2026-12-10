@@ -194,7 +194,8 @@ export default function VyuctovaniSluzeb() {
         služby, spotřeby nebo počtu osob v bytě. Změnu písemně oznam a odůvodni — stačí odkaz
         na poslední vyúčtování. Novou výši zapiš
         do <OdkazClanek slug="evidencni-list">evidenčního listu</OdkazClanek>, pokud na něj smlouva
-        odkazuje; pak nepotřebuješ dodatek.
+        odkazuje; pak nepotřebuješ dodatek. Jak novou zálohu spočítat, je v článku
+        o <OdkazClanek slug="zalohy-na-sluzby">zálohách na služby</OdkazClanek>.
       </P>
       <P>
         Nájemné je jiná věc a mění se vlastním postupem — viz

@@ -255,7 +255,8 @@ export default function PojisteniPronajimanehoBytu() {
         </Polozka>
       </Seznam>
       <P>
-        Víc o výdajích u pronájmu je v článku o <OdkazClanek slug="dane-z-pronajmu">daních
+        Víc o výdajích u pronájmu je v článku o <OdkazClanek slug="vydaje-z-pronajmu">skutečných
+        výdajích</OdkazClanek>, o <OdkazClanek slug="dane-z-pronajmu">daních
         z pronájmu</OdkazClanek> a v hesle <OdkazHeslo slug="pojisteni-nemovitosti">pojištění
         pronajímané nemovitosti</OdkazHeslo>.
       </P>

@@ -2527,18 +2527,18 @@ Když konec lhůty padne na víkend nebo svátek, posouvá se na nejbližší pr
 
 - Odečty měřidel. Když vyúčtováváš služby za kalendářní rok, odečti vodoměry a měřiče tepla k 31. 12. a vyfoť je i s datem. Fotka ušetří spor o každý kubík. Víc v hesle odečet měřidel.
 - Zkontroluj platby za celý rok. Každý měsíc u každého bytu: předpis proti tomu, co přišlo. Nedoplatek z března se v dubnu vymáhá snadno, v lednu příštího roku už hůř.
-- Posbírej doklady o výdajích. Faktury za opravy, pojištění, fond oprav, úroky z hypotéky. Pokud uplatňuješ skutečné výdaje, bez dokladu výdaj nemáš.
+- Posbírej doklady o výdajích. Faktury za opravy, pojištění, fond oprav, úroky z hypotéky. Pokud uplatňuješ skutečné výdaje, bez dokladu výdaj nemáš. Co všechno se počítá, je v článku o skutečných výdajích.
 - Drobné opravy. Roční strop se počítá za kalendářní rok. Od ledna začíná nájemníkovi znovu od nuly. Limity od roku 2026 jsou v článku o drobných opravách.
 
 ## V lednu
 
 - Inflace a zvýšení nájemného. Pokud máš ve smlouvě inflační doložku, počkej na průměrnou roční míru inflace, kterou ČSÚ zveřejňuje v polovině ledna. Pak nájemníkovi písemně oznam novou výši a datum, od kdy platí, přesně podle doložky. Bez doložky platí zákonný postup. Obojí rozebírám v článku o zvýšení nájmu.
-- Daň z nemovitých věcí. Přiznání podáváš jen při změně, například když jsi v roce 2026 koupil byt. Lhůta je 1. 2. 2027. Pokud se nic nezměnilo, přijde ti na jaře jen platební údaje. Obce mohou měnit místní koeficient, takže se částka může změnit, i když jsi nic nepodával.
-- Zálohy na služby na rok 2027. Od ledna se mění ceny energií. Když víš, že zálohy nebudou stačit, uprav je hned, ne až po vyúčtování. Jak to jde bez dodatku, je v článku o vyúčtování služeb.
+- Daň z nemovitých věcí. Přiznání podáváš jen při změně, například když jsi v roce 2026 koupil byt. Lhůta je 1. 2. 2027. Pokud se nic nezměnilo, nepodáváš nic a jen zaplatíš do 31. 5. Obce mohou měnit místní koeficient, takže se částka může změnit, i když jsi nic nepodával. Víc v článku o dani z nemovitých věcí.
+- Zálohy na služby na rok 2027. Od ledna se mění ceny energií. Když víš, že zálohy nebudou stačit, uprav je hned, ne až po vyúčtování. Jak novou zálohu spočítat a oznámit, je v článku o zálohách na služby.
 
 ## Únor až duben
 
-- Přiznání k dani z příjmů za rok 2026. Rozhodni se mezi 30% paušálem a skutečnými výdaji, sečti příjmy po bytech a podej přiznání do 1. 4., elektronicky do 3. 5. Postup je v článku o daních z pronájmu a spočítat si to můžeš v kalkulačce daně z pronájmu.
+- Přiznání k dani z příjmů za rok 2026. Rozhodni se mezi 30% paušálem a skutečnými výdaji, sečti příjmy po bytech a podej přiznání do 1. 4., elektronicky do 3. 5. Postup je v článku o daních z pronájmu, co předat účetní, v článku o podkladech pro účetní a spočítat si to můžeš v kalkulačce daně z pronájmu.
 - Vyúčtování služeb do 30. 4. Skutečné náklady proti zálohám, rozpočítané podle měřidel. Nájemník má 30 dnů na námitky a přeplatek nebo nedoplatek se vyrovná do čtyř měsíců od doručení. Pomůže kalkulačka vyúčtování.
 
 Spočítáno na příkladu
@@ -2549,7 +2549,7 @@ Vyúčtování od SVJ ti často přijde až v březnu nebo dubnu. Nečekej s ná
 
 - Revize: spočítej, které vyprší v roce 2027, a objednej technika aspoň dva měsíce dopředu. Přehled je v článku o povinných revizích.
 - Konce smluv na dobu určitou: u každé si poznač, kdy se rozhodneš o prodloužení. Tři měsíce mlčení po konci znamenají obnovení nájmu.
-- Výročí pojištění: pojistka bytu nebo odpovědnosti se dá změnit jen k výročí.
+- Výročí pojištění: pojistku bytu nebo odpovědnosti obvykle změníš nebo vypovíš k výročí. Co má pronajímatel pojistit, je v článku o pojištění pronajímaného bytu.
 - Kauce: zkontroluj, že máš u každé smlouvy zapsanou výši a datum přijetí.
 
 V Housiu
@@ -2636,6 +2636,8 @@ Paušál dává smysl u bytu bez hypotéky, který jsi zdědil nebo dávno splat
 Na tohle pozor
 
 Technické zhodnocení není oprava. Nová kuchyňská linka, zateplení nebo přestavba koupelny se nedávají do výdajů najednou — zvyšují vstupní cenu a odepisují se. Hranicí je 80 000 Kč za zdaňovací období na jednom majetku.
+
+Podrobný rozbor jednotlivých položek a dokladů je v článku o skutečných výdajích z pronájmu.
 
 ## Odpisy — položka, kterou paušál nikdy nedožene
 
@@ -3019,7 +3021,7 @@ Přiznání za rok 2026 se podává do 1. 4. 2027 papírově a do 3. 5. 2027 ele
 - Plná moc už nemusí být na úřadě do 1. dubna. Tohle pravidlo platilo do roku 2020. Dnes stačí, že přiznání nepodáš v základní lhůtě a podá ho poradce. Plnou moc přesto podepiš na jaře, ať se s tebou poradce počítá.
 - Podklady posílej dřív než v červnu. Rozumný termín je březen až duben. Na vyúčtování služeb od SVJ nečekej. Zálohy, které nájemníkům vyúčtováváš, do přiznání stejně nevstupují.
 
-Lhůty si pro jistotu ověř v daňovém kalendáři Finanční správy. Kdy co přichází na přelomu roku, je v článku o uzávěrce roku pronajímatele, výpočet paušálu proti skutečným výdajům v článku o daních z pronájmu a v kalkulačce daně z pronájmu.
+Lhůty si pro jistotu ověř v daňovém kalendáři Finanční správy. Kdy co přichází na přelomu roku, je v článku o uzávěrce roku pronajímatele, výpočet paušálu proti skutečným výdajům v článku o daních z pronájmu a v kalkulačce daně z pronájmu. Které výdaje si můžeš odečíst, rozebírá článek o skutečných výdajích, jak nastavit zálohy na další rok článek o zálohách na služby.
 
 Co napsat
 
@@ -3309,7 +3311,7 @@ Pokuta funguje oběma směry: stejně tak ji platí nájemník, když neoznámí
 
 ## Změna záloh na příští rok
 
-Vyúčtování je nejlepší chvíle zálohy srovnat s realitou. Zálohy můžeš změnit při změně ceny služby, spotřeby nebo počtu osob v bytě. Změnu písemně oznam a odůvodni — stačí odkaz na poslední vyúčtování. Novou výši zapiš do evidenčního listu, pokud na něj smlouva odkazuje; pak nepotřebuješ dodatek.
+Vyúčtování je nejlepší chvíle zálohy srovnat s realitou. Zálohy můžeš změnit při změně ceny služby, spotřeby nebo počtu osob v bytě. Změnu písemně oznam a odůvodni — stačí odkaz na poslední vyúčtování. Novou výši zapiš do evidenčního listu, pokud na něj smlouva odkazuje; pak nepotřebuješ dodatek. Jak novou zálohu spočítat, je v článku o zálohách na služby.
 
 Nájemné je jiná věc a mění se vlastním postupem — viz článek o zvýšení nájemného.
 
@@ -3968,7 +3970,7 @@ Nejcennější dokument ale vzniká dřív, než nějaká plíseň je. Je to př
 
 ## Sleva z nájemného a oprava na tvůj účet
 
-Když jde o vadu, kterou máš odstranit ty, a neodstraníš ji bez zbytečného odkladu a řádně, může ji nájemník odstranit sám a chtít náhradu odůvodněných nákladů, případně slevu z nájemného. To neplatí, pokud vada není podstatná (§ 2265 odst. 2).
+Když jde o vadu, kterou máš odstranit ty, a neodstraníš ji bez zbytečného odkladu a řádně, může ji nájemník odstranit sám a chtít náhradu odůvodněných nákladů, případně slevu z nájemného. To neplatí, pokud vada není podstatná (§ 2265 odst. 2). Obecný postup u hlášených vad je v článku o závadách a opravách.
 
 - Započtení. Nájemník si může to, co po tobě žádá, započíst proti nájemnému, nejvýš do výše jednoho měsíčního nájmu (§ 2208 odst. 2).
 - Šest měsíců. Nárok musí nájemník uplatnit do šesti měsíců od chvíle, kdy vadu zjistil nebo mohl zjistit. Pokud to nestihne a ty opožděné uplatnění namítneš, soud mu ho nepřizná (§ 2208 odst. 3).
@@ -4149,7 +4151,7 @@ Pokud u příjmů z nájmu uplatňuješ skutečné výdaje, je pojistné na pron
 - Pojistka pro víc věcí najednou, třeba byt k pronájmu i vlastní bydlení nebo odpovědnost i v běžném životě: do výdajů patří jen část týkající se pronájmu. Jak ji určit, nech posoudit účetní.
 - Pojistné plnění: když ti pojišťovna za škodu na bytě zaplatila, pošli účetní kromě faktury za opravu i doklad o plnění, ať ví, jak s tím naložit.
 
-Víc o výdajích u pronájmu je v článku o daních z pronájmu a v hesle pojištění pronajímané nemovitosti.
+Víc o výdajích u pronájmu je v článku o skutečných výdajích, o daních z pronájmu a v hesle pojištění pronajímané nemovitosti.
 
 V Housiu
 
